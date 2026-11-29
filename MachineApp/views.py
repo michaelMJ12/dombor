@@ -1213,7 +1213,7 @@ PRODUCTS = {
     'model': 'AG-EK90',
     'category': 'Multipurpose Drilling Rig',
     'badge': 'MULTIPURPOSE DRILLING RIG',
-    'image': 'images/JW1.jpeg',
+    'image': 'images/baby9.jpeg',
 
     'description': (
         'The AG-EK90 is a versatile multipurpose drilling rig '
