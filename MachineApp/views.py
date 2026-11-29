@@ -249,7 +249,7 @@ PRODUCTS = {
     'model': 'ICS32230-TGI321',
     'category': 'Industrial Cabinet Saw',
     'badge': 'INDUSTRIAL CABINET SAW',
-    'image': 'images/m8.webp',
+    'image': 'images/baby2.jpeg',
 
     'description': (
         'The AGequipment® Industrial Cabinet Saw is the definition of '
