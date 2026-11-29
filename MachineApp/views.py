@@ -1,3 +1,5 @@
+import logging
+logger = logging.getLogger(__name__)
 from django.shortcuts import render
 from django.http import HttpResponse, JsonResponse
 
@@ -243,38 +245,39 @@ PRODUCTS = {
 }
 
 
-
 def product_detail(request, slug):
-    product = PRODUCTS.get(slug)
+    try:
+        logger.info("Product requested: %s", slug)
 
-    if not product:
-        raise Http404('Product not found')
+        product = PRODUCTS.get(slug)
 
-    # Flatten specification groups for the top specifications section
-    specs = [
-        item
-        for group in product.get('specification_groups', [])
-        for item in group.get('items', [])
-    ]
+        if not product:
+            raise Http404('Product not found')
 
-    # Prepare the product data for the existing template
-    product_data = {
-        **product,
-        'specs': specs,
-        'features': product.get('standard_equipment', []),
-    }
+        specs = [
+            item
+            for group in product.get('specification_groups', [])
+            for item in group.get('items', [])
+        ]
 
-    return render(
-        request,
-        'product_detail.html',
-        {
-            'product': product_data,
-            'slug': slug,
+        product_data = {
+            **product,
+            'specs': specs,
+            'features': product.get('standard_equipment', []),
         }
-    )
 
+        return render(
+            request,
+            'product_detail.html',
+            {
+                'product': product_data,
+                'slug': slug,
+            }
+        )
 
-
+    except Exception:
+        logger.exception("Product detail error for slug: %s", slug)
+        raise
 
 
         
