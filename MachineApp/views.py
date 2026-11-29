@@ -398,6 +398,191 @@ PRODUCTS = {
     ),
 },
 
+
+
+'ag-sliding-table-saw': {
+    'name': 'AG Sliding Table Saw',
+    'model': 'AG-SCMSI400',
+    'category': 'Sliding Table Saw',
+    'badge': 'SLIDING TABLE SAW',
+    'image': 'images/mp2.webp',
+
+    'sku': 'AG-SCMSI400',
+
+    'description': (
+        'The AGequipment Nova SI 400 is AGequipment’s best-selling '
+        'sliding table saw, known for its precision, efficiency, and '
+        'compact design—ideal for small spaces without compromising '
+        'reliability. Equipped with a powerful 11 HP three-phase motor '
+        '(220V), it effortlessly handles thick solid wood and '
+        'melamine-faced panels with accuracy. The saw unit supports a '
+        '350mm (14-inch) main blade, with a maximum capacity of 400mm '
+        '(15.75 inches) when the scoring blade is mounted, and features '
+        'a split scoring blade for flawless, chip-free cuts. Its '
+        'anodized aluminum sliding table with hardened steel guides '
+        'provides a smooth 10.5-foot squaring stroke, ensuring stability '
+        'and ease of use. Designed for professionals who demand high '
+        'performance and durability, the AGequipment Nova SI 400 is a '
+        'trusted choice for precision and productivity.'
+    ),
+
+    'specification_groups': [
+
+        {
+            'title': 'Motor and Power',
+            'items': [
+                {
+                    'label': 'Motor power',
+                    'value': '11 HP',
+                },
+                {
+                    'label': 'Motor configuration',
+                    'value': 'Three-phase',
+                },
+                {
+                    'label': 'Voltage',
+                    'value': '220 V',
+                },
+            ],
+        },
+
+        {
+            'title': 'Saw Blade and Scoring Unit',
+            'items': [
+                {
+                    'label': 'Main saw blade diameter',
+                    'value': '350 mm (14 inches)',
+                },
+                {
+                    'label': 'Maximum blade capacity with scoring blade',
+                    'value': '400 mm (15.75 inches)',
+                },
+                {
+                    'label': 'Scoring blade',
+                    'value': 'Expandable split scoring blade',
+                },
+                {
+                    'label': 'Scoring unit',
+                    'value': 'Independent powered scoring unit',
+                },
+            ],
+        },
+
+        {
+            'title': 'Sliding Table and Fence',
+            'items': [
+                {
+                    'label': 'Sliding table construction',
+                    'value': 'Anodized aluminum alloy',
+                },
+                {
+                    'label': 'Guide system',
+                    'value': 'Hardened steel guides',
+                },
+                {
+                    'label': 'Squaring stroke',
+                    'value': '10.5 feet',
+                },
+                {
+                    'label': 'Parallel fence ripping capacity',
+                    'value': '1,270 mm',
+                },
+                {
+                    'label': 'Squaring fence',
+                    'value': 'Telescopic squaring fence with 2 flip-over stops',
+                },
+            ],
+        },
+
+        {
+            'title': 'Dust Extraction',
+            'items': [
+                {
+                    'label': 'Overhead saw guard',
+                    'value': 'Integrated dust extraction',
+                },
+                {
+                    'label': 'Dust outlet diameter',
+                    'value': '80 mm',
+                },
+            ],
+        },
+
+    ],
+
+    'standard_equipment': [
+
+        'Anodized aluminum alloy carriage on hardened steel guides',
+        'Mechanical bending system for securing carriage guides',
+        '10 years of AGequipment guarantee for the carriage sliding system',
+
+        'AGequipment Thundercut Optimizer/Sequencer App for compatible tablets',
+        'Machine stock, material and panel magazine management',
+        'Project creation and modification',
+        'Import projects from compatible furniture design software using cpout files',
+        'Import cutting lists',
+        'Cutting list optimization with integrated optimization software',
+        '3D cutting sequencer to guide machine setup',
+        'Barcode label printing through compatible Bluetooth label printers',
+
+        'Overhead saw guard with incorporated dust extraction',
+        'Saw unit lifting and tilting through front-mounted hand wheels',
+        'Mechanical readout of saw unit tilt',
+        'Independent powered scoring unit',
+        'External scoring blade setup and positioning stops',
+        'Mechanical vertical and horizontal scoring adjustments',
+        'Front-access scoring adjustment levers',
+
+        'Squaring frame',
+        'Telescopic squaring fence with two flip-over stops',
+        'Metric rule tilted towards the operator',
+        'Swinging arm support',
+        'Idle roller for easier panel loading and unloading',
+        'Outfeed table extensions',
+
+        'Manual rip fence with metric/imperial position reading',
+        'Micrometric rip fence adjustment',
+        'Rectified 45 mm diameter steel guide bar',
+        'Aluminum fence extrusion included',
+        '1,270 mm ripping capacity on parallel fence',
+    ],
+
+    'tooling_included': [
+        'Qty. 1 saw blade 350 mm (57.04.16)',
+        'Qty. 1 expandable scoring blade (53.03.40)',
+        'Push stick and push handle',
+        'Toolbox',
+        'Wrenches',
+        'Allen wrenches',
+        'User manual',
+        'Spare parts catalog',
+    ],
+
+    'safety_protections': [
+        'Emergency pushbutton located on the front machine side',
+        'Overload protection',
+        'Overhead saw guard with incorporated dust extraction',
+        '80 mm dust extraction outlet',
+        'Automatic brake on main blade',
+        'Main power switch can be locked in the off position with a padlock',
+        'Auxiliary low voltage circuit (110V)',
+        'CSA-rated electrical components, including cables',
+    ],
+
+    'electrical_note': (
+        'The machine is equipped with an 11 HP three-phase motor '
+        'rated at 220V. Verify the electrical supply requirements '
+        'before installation.'
+    ),
+
+    'accessory_note': (
+        'The AGequipment Thundercut Optimizer/Sequencer App is '
+        'available for compatible iPadOS and Android tablets. '
+        'Activation is through the QR code supplied with the machine.'
+    ),
+},
+
+
 }
 
 
