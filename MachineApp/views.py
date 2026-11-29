@@ -1655,49 +1655,74 @@ PRODUCTS = {
 },
 
 
- "ag-cr25-micropile-drilling-rig": {
-        "name": "AG-CR18 Micropile Drilling Rig",
-        "slug": "ag-cr18-micropile-drilling-rig",
-        "category": "Drilling Equipment",
-        "image": "images/baby11.jpeg",
+"ag-cr25-micropile-drilling-rig": {
+    "name": "AGequipment CR25 Micropile Drilling Rig",
+    "slug": "ag-cr25-micropile-drilling-rig",
+    "category": "Drilling Equipment",
+    "image": "images/baby11.jpeg",
 
-        "short_description": (
-            "A compact and efficient drilling rig "
-            "designed for micropile foundation applications."
-        ),
+    "short_description": (
+        "The AGequipment CR25 is a powerful micropile "
+        "drilling rig engineered for demanding foundation, "
+        "geotechnical and construction applications."
+    ),
 
-        "description": """
-            The AG-CR18 Micropile Drilling Rig is designed
-            for foundation engineering, micropiling and
-            geotechnical drilling operations.
-        """,
+    "description": """
+        The AGequipment CR25 Micropile Drilling Rig is a
+        high-performance drilling machine designed for
+        demanding foundation engineering and geotechnical
+        drilling operations.
 
-        "features": [
-            "Compact drilling design",
-            "High drilling efficiency",
-            "Suitable for restricted-access sites",
-            "Versatile drilling applications",
-        ],
+        Powered by a Cummins B6.7 engine with an installed
+        power output of 310 hp (231 kW), the CR25 delivers
+        reliable performance and drilling power.
 
-        "specifications": {
-            "model": "AG-CR18",
-            "equipment_type": "Micropile Drilling Rig",
-        },
+        With a standard rotary torque of 23,600 lb-in and
+        an operating weight of 28,750 kg, it is suitable
+        for professional drilling and foundation projects.
+    """,
 
-        "applications": [
-            "Micropile foundation construction",
-            "Geotechnical investigation",
-            "Foundation reinforcement",
-        ],
+    "features": [
+        "Powerful Cummins B6.7 diesel engine",
+        "310 hp (231 kW) installed power",
+        "High rotary torque performance",
+        "Heavy-duty drilling capability",
+        "Engineered for demanding foundation projects",
+        "Suitable for professional geotechnical applications",
+    ],
 
-        "seo_title": "AG-CR18 Micropile Drilling Rig",
-        "meta_description": (
-            "Explore the AG-CR18 Micropile Drilling Rig "
-            "for professional foundation drilling applications."
-        ),
-
-        "cta": "Request a Quote",
+    "specifications": {
+        "model": "AGequipment CR25",
+        "equipment_type": "Micropile Drilling Rig",
+        "standard_engine": "Cummins B6.7",
+        "installed_power_hp": "310 hp",
+        "installed_power_kw": "231 kW",
+        "standard_rotary_torque": "23,600 lb-in",
+        "operation_weight_lb": "63,930 lb",
+        "operation_weight_kg": "28,750 kg",
     },
+
+    "applications": [
+        "Micropile foundation construction",
+        "Geotechnical drilling",
+        "Foundation reinforcement",
+        "Ground engineering",
+        "Infrastructure construction",
+        "Heavy-duty foundation projects",
+    ],
+
+    "seo_title": (
+        "AGequipment CR25 Micropile Drilling Rig | AG Equipment"
+    ),
+
+    "meta_description": (
+        "Discover the AGequipment CR25 Micropile Drilling Rig, "
+        "powered by a Cummins B6.7 engine delivering 310 hp "
+        "with 28,750 kg operating weight."
+    ),
+
+    "cta": "Request a Quote",
+},
 
 
 
