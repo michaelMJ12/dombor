@@ -788,36 +788,73 @@
 
 
                     <!-- Product 2 -->
+
+                    <!-- Product 2: Industrial Cabinet Saw -->
                     <div class="flex-shrink-0 w-80 mx-4">
-                        <div
-                            class="product-card bg-gradient-to-b from-gray-800/50 to-gray-900/50 rounded-2xl overflow-hidden border border-gray-700/50">
-                            <div class="relative h-56 overflow-hidden">
-                                <img src="../static/images/m8.webp"
-                                    class="product-img w-full h-full object-cover transition-transform duration-500">
-                                <div
-                                    class="absolute top-4 left-4 px-3 py-1 bg-green-500/90 text-white text-xs font-bold rounded-full">
-                                    PANEL SAW MACHINE</div>
+
+                        <a href="{% url 'product_detail' 'industrial-cabinet-saw' %}" class="block group">
+
+                            <div
+                                class="product-card bg-gradient-to-b from-gray-800/50 to-gray-900/50 rounded-2xl overflow-hidden border border-gray-700/50 hover:border-primary/70 transition-all duration-300">
+
+                                <div class="relative h-56 overflow-hidden">
+
+                                    <img src="{% static 'images/m8.webp' %}" alt="AGequipment Industrial Cabinet Saw"
+                                        class="product-img w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+
+                                    <div
+                                        class="absolute top-4 left-4 px-3 py-1 bg-green-500/90 text-white text-xs font-bold rounded-full">
+                                        INDUSTRIAL CABINET SAW
+                                    </div>
+
+                                </div>
+
+                                <div class="p-6">
+
+                                    <h3 class="text-lg font-bold text-white mb-2">
+                                        AGequipment Industrial Cabinet Saw
+                                    </h3>
+
+                                    <p class="text-xs text-gray-400 mb-4">
+                                        Model: ICS32230-TGI321
+                                    </p>
+
+                                    <ul class="text-sm text-gray-300 space-y-2 mb-5">
+
+                                        <li class="flex items-start gap-2">
+                                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                                            Heavy-duty industrial construction
+                                        </li>
+
+                                        <li class="flex items-start gap-2">
+                                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                                            Patented blade safety system
+                                        </li>
+
+                                        <li class="flex items-start gap-2">
+                                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                                            99% dust collection system
+                                        </li>
+
+                                        <li class="flex items-start gap-2">
+                                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                                            36-inch Industrial T-Glide Fence
+                                        </li>
+
+                                    </ul>
+
+                                    <div
+                                        class="w-full py-3 bg-gradient-to-r from-secondary to-orange-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all text-center">
+                                        <i class="fas fa-search mr-2"></i>
+                                        View Product Details
+                                    </div>
+
+                                </div>
+
                             </div>
-                            <div class="p-6">
-                                <h3 class="text-lg font-bold text-white mb-2">AG Equipment Loading Computer Beam Saw
-                                </h3>
-                                <ul class="text-sm text-gray-300 space-y-1 mb-4">
-                                    <li class="flex items-start gap-2"><i
-                                            class="fas fa-check text-primary text-xs mt-1"></i>Automatic loading system
-                                    </li>
-                                    <li class="flex items-start gap-2"><i
-                                            class="fas fa-check text-primary text-xs mt-1"></i>High-speed continuous
-                                        cutting</li>
-                                    <li class="flex items-start gap-2"><i
-                                            class="fas fa-check text-primary text-xs mt-1"></i>Perfect for cabinet &
-                                        wardrobe factories</li>
-                                </ul>
-                                <button
-                                    class="w-full py-3 bg-gradient-to-r from-secondary to-orange-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all">
-                                    <i class="fas fa-search mr-2"></i>Get Quote
-                                </button>
-                            </div>
-                        </div>
+
+                        </a>
+
                     </div>
 
                     <!-- Product 3 -->

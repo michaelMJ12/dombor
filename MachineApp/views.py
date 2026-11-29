@@ -242,6 +242,162 @@ PRODUCTS = {
             'Main power switch can be locked in the off position with a padlock',
         ],
     },
+
+
+'industrial-cabinet-saw': {
+    'name': 'AGequipment Industrial Cabinet Saw',
+    'model': 'ICS32230-TGI321',
+    'category': 'Industrial Cabinet Saw',
+    'badge': 'INDUSTRIAL CABINET SAW',
+    'image': 'images/m8.webp',
+
+    'description': (
+        'The AGequipment® Industrial Cabinet Saw is the definition of '
+        'industrial grade. The heaviest, most powerful and highest-quality '
+        '10-inch cabinet saw available, with peace of mind provided by '
+        'AGequipment’s patented safety system. Designed for maximum safety '
+        'and performance in industrial and heavy-duty-cycle environments. '
+        'The machine features approximately 700 lbs of iron and steel, '
+        'advanced dust collection, and a high-performance blade safety system.'
+    ),
+
+    'sku': 'ICS32230-TGI321',
+
+    'power': '3PH, 1PH, 230V, 60Hz',
+
+    'fence': '36-inch Industrial T-Glide',
+
+    'specification_groups': [
+
+        {
+            'title': 'General Information',
+            'items': [
+                {
+                    'label': 'Machine type',
+                    'value': 'Industrial Cabinet Saw',
+                },
+                {
+                    'label': 'Model',
+                    'value': 'ICS32230-TGI321',
+                },
+                {
+                    'label': 'SKU',
+                    'value': 'ICS32230-TGI321',
+                },
+                {
+                    'label': 'Blade size',
+                    'value': '10 inches',
+                },
+                {
+                    'label': 'Machine weight',
+                    'value': 'Approximately 700 lbs',
+                },
+            ],
+        },
+
+        {
+            'title': 'Electrical Requirements',
+            'items': [
+                {
+                    'label': 'Power supply',
+                    'value': '3PH, 1PH, 230V, 60Hz',
+                },
+            ],
+        },
+
+        {
+            'title': 'Fence, Rail and Table',
+            'items': [
+                {
+                    'label': 'Fence system',
+                    'value': '36-inch Industrial T-Glide',
+                },
+                {
+                    'label': 'Industrial 36-inch rip capacity',
+                    'value': '36 inches',
+                },
+                {
+                    'label': 'Industrial 36-inch dimensions',
+                    'value': '69 1/4" W × 36 1/2" D × 34" H',
+                },
+                {
+                    'label': 'Industrial 52-inch rip capacity',
+                    'value': '52 inches',
+                },
+                {
+                    'label': 'Industrial 52-inch dimensions',
+                    'value': '85 1/4" W × 36 1/2" D × 34" H',
+                },
+            ],
+        },
+
+        {
+            'title': 'Dust Collection',
+            'items': [
+                {
+                    'label': 'Dust collection efficiency',
+                    'value': '99%',
+                },
+                {
+                    'label': 'Upper dust collection',
+                    'value': 'Dust collection blade guard',
+                },
+                {
+                    'label': 'Lower dust collection',
+                    'value': 'Advanced blade shrouding',
+                },
+            ],
+        },
+
+    ],
+
+    'standard_equipment': [
+        'Heavy-duty industrial iron and steel construction',
+        'Industrial 36-inch T-Glide Fence Assembly',
+        '36-inch rip capacity',
+        'Patented blade safety system',
+        'Automatic blade stopping on skin contact',
+        'Blade retracts below the table during safety activation',
+        'Advanced dust collection system',
+        'Dust collection blade guard',
+        'Heavy-duty cabinet saw construction',
+    ],
+
+    'tooling_included': [
+        '(2) Cast Iron Extension Wings',
+        '(1) Miter Gauge',
+        '(1) Dust Collection Blade Guard',
+        '(1) Riving Knife',
+        '(2) Blade Wrenches',
+        '(1) Push Stick',
+        '(1) 10-inch Blade',
+        '(1) Standard Brake Cartridge',
+        '(1) Owner’s Manual',
+        '(2) Hardware Packs',
+        '(1) 3mm Hex Key',
+        '(1) 5mm Hex Key',
+        '(1) 8mm Hex Key',
+        '(1) Blade Spacing Adjustment Gauge',
+    ],
+
+    'safety_protections': [
+        'AGequipment patented blade safety system',
+        'Blade stops in less than 5 milliseconds upon skin contact',
+        'Blade drops below the table during safety activation',
+        'Standard Brake Cartridge included',
+    ],
+
+    'accessory_note': (
+        'Available configurations include Industrial 36-inch and '
+        'Industrial 52-inch rip capacity options.'
+    ),
+
+    'electrical_note': (
+        'Available power configuration: 3PH, 1PH, 230V, 60Hz. '
+        'Verify the required electrical configuration before installation.'
+    ),
+},
+
 }
 
 
