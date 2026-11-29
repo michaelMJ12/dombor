@@ -405,7 +405,7 @@ PRODUCTS = {
     'model': 'AG-SCMSI400',
     'category': 'Sliding Table Saw',
     'badge': 'SLIDING TABLE SAW',
-    'image': 'images/mp2.webp',
+    'image': 'images/baby3.jpeg',
 
     'sku': 'AG-SCMSI400',
 
