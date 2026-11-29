@@ -1438,6 +1438,224 @@ PRODUCTS = {
 
 
 
+'ag-cr18-micropile-drilling-rig': {
+    'name': 'AG-CR18 Micropile Drilling Rig',
+    'model': 'AG-CR18',
+    'category': 'Micropile Drilling Rig',
+    'badge': 'ADVANCED DRILLING RIG',
+    'image': 'images/baby9.jpeg',
+
+    'description': (
+        'The AG-CR18 is an advanced drilling rig engineered to '
+        'deliver exceptional reliability, robustness and productivity '
+        'for demanding drilling operations. Developed through the '
+        'expertise of CZM designers, the CR18 represents an evolution '
+        'in micropile drilling machine technology, combining powerful '
+        'engine performance, advanced hydraulic optimization and '
+        'intelligent power management. Equipped with a Cummins B6.7 '
+        'engine delivering 310 HP, the machine provides impressive '
+        'rotary torque, variable rotary speed and powerful feed and '
+        'extraction capabilities. Its advanced Power Management System '
+        '(PMS) and optimized hydraulic system are designed to improve '
+        'operational efficiency, productivity and performance. With '
+        'radio-controlled operation, optional double or triple clamps '
+        'and a compact yet robust design, the AG-CR18 is built to '
+        'meet the demanding requirements of micropile drilling '
+        'applications.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {
+                    'label': 'Product name',
+                    'value': 'AG-CR18 Micropile Drilling Rig',
+                },
+                {
+                    'label': 'Model',
+                    'value': 'AG-CR18',
+                },
+                {
+                    'label': 'Machine type',
+                    'value': 'Advanced Micropile Drilling Rig',
+                },
+                {
+                    'label': 'Primary application',
+                    'value': 'Micropile Drilling',
+                },
+                {
+                    'label': 'Design focus',
+                    'value': 'Reliability, Robustness and Productivity',
+                },
+                {
+                    'label': 'Control system',
+                    'value': 'Radio Control',
+                },
+            ],
+        },
+        {
+            'title': 'Engine & Power System',
+            'items': [
+                {
+                    'label': 'Standard engine',
+                    'value': 'Cummins B6.7',
+                },
+                {
+                    'label': 'Installed power',
+                    'value': '310 HP / 231 kW',
+                },
+                {
+                    'label': 'Power management',
+                    'value': 'Power Management System (PMS)',
+                },
+                {
+                    'label': 'Hydraulic system',
+                    'value': 'Optimized Hydraulic System',
+                },
+                {
+                    'label': 'System advantage',
+                    'value': 'Optimized power utilization and operational efficiency',
+                },
+            ],
+        },
+        {
+            'title': 'Rotary System',
+            'items': [
+                {
+                    'label': 'Standard rotary torque',
+                    'value': '23,600 ft-lbs',
+                },
+                {
+                    'label': 'Rotary torque (metric)',
+                    'value': '32,000 Nm',
+                },
+                {
+                    'label': 'Rotary speed',
+                    'value': '82–168 rpm',
+                },
+                {
+                    'label': 'Rotary performance',
+                    'value': 'High torque and variable rotary speed',
+                },
+            ],
+        },
+        {
+            'title': 'Drilling & Feed System',
+            'items': [
+                {
+                    'label': 'Single pass stroke',
+                    'value': '23 ft 6 in / 7,200 mm',
+                },
+                {
+                    'label': 'Feed force',
+                    'value': '27,000 lbf',
+                },
+                {
+                    'label': 'Feed / Extraction force',
+                    'value': '12,000 daN',
+                },
+                {
+                    'label': 'Drilling capability',
+                    'value': 'Micropile drilling applications',
+                },
+            ],
+        },
+        {
+            'title': 'Clamp Configuration',
+            'items': [
+                {
+                    'label': 'Clamp options',
+                    'value': 'Optional Double or Triple Clamps',
+                },
+                {
+                    'label': 'Available clamp diameter',
+                    'value': '9.4 in / 240 mm',
+                },
+                {
+                    'label': 'Available clamp diameter',
+                    'value': '14 in / 355 mm',
+                },
+                {
+                    'label': 'Available clamp diameter',
+                    'value': '18.5 in / 470 mm',
+                },
+                {
+                    'label': 'Available clamp diameter',
+                    'value': '24.4 in / 620 mm',
+                },
+                {
+                    'label': 'Configuration',
+                    'value': 'Double or Triple Clamp Options',
+                },
+            ],
+        },
+        {
+            'title': 'Control & Operation',
+            'items': [
+                {
+                    'label': 'Operating control',
+                    'value': 'Radio Control',
+                },
+                {
+                    'label': 'Machine operation',
+                    'value': 'Radio-controlled drilling operations',
+                },
+                {
+                    'label': 'Operational advantage',
+                    'value': 'Enhanced control and operational flexibility',
+                },
+            ],
+        },
+        {
+            'title': 'Transport Specifications',
+            'items': [
+                {
+                    'label': 'Transport weight',
+                    'value': '53,131 lb / 24,100 kg',
+                },
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'Cummins B6.7 Engine',
+        '310 HP / 231 kW Installed Power',
+        'Power Management System (PMS)',
+        'Optimized Hydraulic System',
+        '23,600 ft-lbs Standard Rotary Torque',
+        '82–168 rpm Rotary Speed',
+        '23 ft 6 in / 7,200 mm Single Pass Stroke',
+        '27,000 lbf Feed / Extraction Force',
+        'Radio Control System',
+    ],
+
+    'tooling_included': [],
+
+    'safety_protections': [
+        'Radio-controlled machine operation',
+    ],
+
+    'electrical_note': (
+        'The AG-CR18 is equipped with a Cummins B6.7 engine '
+        'delivering 310 HP (231 kW). Detailed auxiliary electrical '
+        'specifications were not provided in the supplied product '
+        'information. Confirm electrical requirements and machine '
+        'configuration with the manufacturer.'
+    ),
+
+    'accessory_note': (
+        'The AG-CR18 is available with optional double or triple '
+        'clamp configurations. Available clamp diameters include '
+        '9.4 inches (240 mm), 14 inches (355 mm), 18.5 inches '
+        '(470 mm) and 24.4 inches (620 mm). Confirm the selected '
+        'clamp configuration, tooling and accessories when '
+        'requesting a quotation.'
+    ),
+},
+
+
+
 }
 
 
