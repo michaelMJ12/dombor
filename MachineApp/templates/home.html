@@ -120,13 +120,60 @@
             margin-bottom: 1.5rem;
         }
 
-        .infinite-track {
+        /* .infinite-track {
             display: flex;
             width: max-content;
         }
 
         .infinite-track:hover {
             animation-play-state: paused;
+        } */
+
+
+        /* INFINITE PRODUCT SLIDER */
+        .infinite-track {
+            display: flex;
+            flex-wrap: nowrap;
+            width: max-content;
+            gap: 0;
+            will-change: transform;
+            animation: product-slide 55s linear infinite;
+        }
+
+        /* Keep every product card at its original width */
+        .infinite-track>* {
+            flex: 0 0 auto;
+        }
+
+        /* Pause when the mouse hovers over the slider */
+        .infinite-track:hover {
+            animation-play-state: paused;
+        }
+
+        /* Continuous scrolling */
+        @keyframes product-slide {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* Slightly faster on mobile */
+        @media (max-width: 768px) {
+            .infinite-track {
+                animation-duration: 40s;
+            }
+        }
+
+        /* Respect users who prefer reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            .infinite-track {
+                animation: none;
+                overflow-x: auto;
+            }
         }
 
         .customer-card {
@@ -699,7 +746,7 @@
             </div>
 
             <div class="overflow-hidden">
-                <div class="infinite-track animate-slide-left" id="product-track">
+                <div class="infinite-track " id="product-track">
                     <!-- Product 1 -->
 
                     <a href="{% url 'product_detail' 'tf130' %}" class="block flex-shrink-0 w-80 mx-4 group"
@@ -2951,6 +2998,31 @@
                 console.log(error);
                 alert("Something went wrong!");
             }
+        });
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const track = document.getElementById("product-track");
+
+            if (!track || track.dataset.cloned === "true") return;
+
+            const products = Array.from(track.children);
+
+            if (products.length === 0) return;
+
+            products.forEach((product) => {
+                const clone = product.cloneNode(true);
+
+                clone.setAttribute("aria-hidden", "true");
+
+                clone.querySelectorAll("a, button").forEach((element) => {
+                    element.setAttribute("tabindex", "-1");
+                });
+
+                track.appendChild(clone);
+            });
+
+            track.dataset.cloned = "true";
         });
     </script>
 </body>
