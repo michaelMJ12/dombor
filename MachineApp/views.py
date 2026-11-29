@@ -696,7 +696,7 @@ PRODUCTS = {
     'sku': 'AGSCM-F410TP',
     'category': 'Surface Planer / Jointer',
     'badge': 'HEAVY DUTY JOINTER',
-    'image': 'images/T.png',
+    'image': 'images/baby5.jpeg',
 
     'description': (
         'The AGSCM Nova F 410 is a heavy-duty, long-bed 16-inch jointer '
