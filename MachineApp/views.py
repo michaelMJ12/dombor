@@ -96,4 +96,170 @@ def ag_nova_si400(request):
 
 
 
+# views.py
+
+from django.shortcuts import render
+from django.http import Http404
+
+
+PRODUCTS = {
+    'tf130': {
+        'name': 'AG Class TF130 Fixed Spindle Shaper',
+        'model': 'AG CLASS TF130',
+        'category': 'Fixed Spindle Shaper',
+        'badge': 'FIXED SPINDLE SHAPER',
+        'image': 'images/baby1.jpeg',
+
+        'description': (
+            'The AG Class TF 130 is a powerful and precise fixed spindle shaper, '
+            'built for professionals who demand accuracy, durability, and versatility '
+            'in their woodworking operations. Equipped with an 11 HP, 3-phase motor '
+            '(220V), it delivers exceptional performance across five spindle speeds '
+            'ranging from 3,000 to 10,000 RPM, ensuring optimal results for a variety '
+            'of shaping applications. The spacious 47.19” x 28.69” worktable provides '
+            'a stable foundation, while the manually adjustable spindle, complete '
+            'with a mechanical readout, allows for precise height control. The spindle '
+            'fence features mechanical adjustments with memory pins for repeatable '
+            'positioning, along with easy front-access handwheel controls for seamless '
+            'operation. Designed to accommodate tools up to 250mm in diameter, the '
+            'TF 130 also includes reverse spindle rotation for added flexibility. '
+            'With its rugged construction, intuitive adjustments, and high-end '
+            'features, this shaper is the perfect solution for workshops seeking '
+            'efficiency, precision, and long-term reliability.'
+        ),
+
+        'accessory_note': (
+            'Cast-iron table extensions available as an accessory.'
+        ),
+
+        'specification_groups': [
+            {
+                'title': 'Motor and Worktable',
+                'items': [
+                    {
+                        'label': 'Motor power',
+                        'value': '11 HP (8 kW)',
+                    },
+                    {
+                        'label': 'Worktable dimensions',
+                        'value': '1200 × 730 mm (47.19" × 28.69")',
+                    },
+                ],
+            },
+            {
+                'title': 'Spindle and Tooling',
+                'items': [
+                    {
+                        'label': 'Working length of spindle (dia. 1¼")',
+                        'value': '180 mm (7")',
+                    },
+                    {
+                        'label': 'Spindle base projection from table with interchangeable spindle',
+                        'value': '92 mm (3.56")',
+                    },
+                    {
+                        'label': 'Max. tool diameter retractable under worktable with rings',
+                        'value': '320 × 85 mm (12.56" × 3.31")',
+                    },
+                    {
+                        'label': 'Same, with "Fast" section table',
+                        'value': '300 × 85 mm (11.75" × 3.31")',
+                    },
+                ],
+            },
+            {
+                'title': 'Exhaust Outlet Diameters',
+                'items': [
+                    {
+                        'label': 'Spindle hood',
+                        'value': '120 mm (4.69")',
+                    },
+                    {
+                        'label': 'Machine base',
+                        'value': '120 mm (4.69")',
+                    },
+                ],
+            },
+            {
+                'title': 'Installation Requirements',
+                'items': [
+                    {
+                        'label': 'Nominal extraction air consumption',
+                        'value': '1700 m³/h (986 CFM)',
+                    },
+                    {
+                        'label': 'Air exhaust speed',
+                        'value': '20 m/s (66 ft/s)',
+                    },
+                ],
+            },
+            {
+                'title': 'Electrical Requirements',
+                'items': [
+                    {
+                        'label': 'Power supply',
+                        'value': '220 V, 60 Hz, three-phase, 25 A',
+                    },
+                ],
+            },
+        ],
+
+        'electrical_note': (
+            'Electrical requirements are subject to change and must be verified '
+            'before installation.'
+        ),
+
+        'standard_equipment': [
+            'Manual spindle lifting, complete with mechanical readout of spindle height',
+            '5 spindle speeds: 3000 / 4500 / 6000 / 7000 / 10000 rpm',
+            'Reverse spindle rotation with electrical interlocking for reverse operation',
+            'Spindle fence with mechanical adjustment',
+            'Memory pins for accurate and repeatable positioning',
+            'Continuous linear adjustment by handwheels accessible from the front of the machine',
+            'Maximum tool diameter of 250 mm',
+            'Mechanical readout for the adjustments',
+            'Adjustment of entire fence (in respect of tool diameter)',
+            'Adjustment of infeed fence (thickness to remove)',
+        ],
+
+        'tooling_included': [
+            'Qty. 1 MK5 1¼” spindle',
+            'Toolbox containing wrenches and Allen wrenches',
+            'User manual',
+            'Spare parts catalog',
+        ],
+
+        'safety_protections': [
+            'Emergency pushbutton',
+            'Safety microswitch on motor access door',
+            'Overload switch protection',
+            'Auxiliary low voltage circuit (110 volt)',
+            'Mechanical brake on main motor',
+            'Foot pedal lock',
+            '"CSA" rated electrical components, including cables',
+            'Main power switch can be locked in the off position with a padlock',
+        ],
+    },
+}
+
+
+def product_detail(request, slug):
+    product = PRODUCTS.get(slug)
+
+    if not product:
+        raise Http404('Product not found')
+
+    return render(
+        request,
+        'product_detail.html',
+        {
+            'product': product,
+            'slug': slug,
+        }
+    )
+
+
+
+
+
         

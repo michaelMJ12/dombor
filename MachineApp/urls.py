@@ -17,6 +17,8 @@ urlpatterns = [
         views.ag_nova_si400,
         name="ag_nova_si400"
     ),
+    # urls.py
+    path('product/<slug:slug>/', views.product_detail, name='product_detail'),
    
 
 ]
