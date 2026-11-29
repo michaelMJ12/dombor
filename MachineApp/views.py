@@ -1655,6 +1655,52 @@ PRODUCTS = {
 },
 
 
+ "ag-cr18-micropile-drilling-rig": {
+        "name": "AG-CR18 Micropile Drilling Rig",
+        "slug": "ag-cr18-micropile-drilling-rig",
+        "category": "Drilling Equipment",
+        "image": "images/baby11.jpeg",
+
+        "short_description": (
+            "A compact and efficient drilling rig "
+            "designed for micropile foundation applications."
+        ),
+
+        "description": """
+            The AG-CR18 Micropile Drilling Rig is designed
+            for foundation engineering, micropiling and
+            geotechnical drilling operations.
+        """,
+
+        "features": [
+            "Compact drilling design",
+            "High drilling efficiency",
+            "Suitable for restricted-access sites",
+            "Versatile drilling applications",
+        ],
+
+        "specifications": {
+            "model": "AG-CR18",
+            "equipment_type": "Micropile Drilling Rig",
+        },
+
+        "applications": [
+            "Micropile foundation construction",
+            "Geotechnical investigation",
+            "Foundation reinforcement",
+        ],
+
+        "seo_title": "AG-CR18 Micropile Drilling Rig",
+        "meta_description": (
+            "Explore the AG-CR18 Micropile Drilling Rig "
+            "for professional foundation drilling applications."
+        ),
+
+        "cta": "Request a Quote",
+    },
+
+
+
 
 }
 
