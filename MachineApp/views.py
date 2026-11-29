@@ -268,7 +268,7 @@ def product_detail(request, slug):
 
         return render(
             request,
-            'product_detail.html',
+            'details.html',
             {
                 'product': product_data,
                 'slug': slug,
