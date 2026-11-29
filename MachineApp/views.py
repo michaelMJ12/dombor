@@ -1655,7 +1655,7 @@ PRODUCTS = {
 },
 
 
- "ag-cr18-micropile-drilling-rig": {
+ "ag-cr25-micropile-drilling-rig": {
         "name": "AG-CR18 Micropile Drilling Rig",
         "slug": "ag-cr18-micropile-drilling-rig",
         "category": "Drilling Equipment",
