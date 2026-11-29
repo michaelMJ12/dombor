@@ -701,37 +701,86 @@
             <div class="overflow-hidden">
                 <div class="infinite-track animate-slide-left" id="product-track">
                     <!-- Product 1 -->
-                    <div class="flex-shrink-0 w-80 mx-4">
+
+                    <a href="{% url 'product_details' %}" class="block flex-shrink-0 w-80 mx-4 group"
+                        aria-label="View Entry-Level AG Equipment Beam Saw specifications">
+
                         <div
-                            class="product-card bg-gradient-to-b from-gray-800/50 to-gray-900/50 rounded-2xl overflow-hidden border border-gray-700/50 glow">
+                            class="product-card bg-gradient-to-b from-gray-800/50 to-gray-900/50 rounded-2xl overflow-hidden border border-gray-700/50 glow transition-all duration-300 group-hover:border-primary group-hover:-translate-y-2">
+
+                            <!-- Product Image -->
                             <div class="relative h-56 overflow-hidden">
-                                <img src="../static/images/mp1.webp" alt="Entry-Level Beam Saw"
-                                    class="product-img w-full h-full object-cover transition-transform duration-500">
+
+                                <img src="../static/images/baby1.jpeg" alt="Entry-Level AG Equipment Beam Saw"
+                                    class="product-img w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+
                                 <div
                                     class="absolute top-4 left-4 px-3 py-1 bg-primary/90 text-white text-xs font-bold rounded-full">
-                                    PANEL SAW MACHINE</div>
+                                    PANEL SAW MACHINE
+                                </div>
+
+                                <div
+                                    class="absolute bottom-4 right-4 px-3 py-1 bg-black/70 text-white text-xs rounded-full">
+                                    11 HP / 8 kW
+                                </div>
+
                             </div>
+
+                            <!-- Product Information -->
                             <div class="p-6">
-                                <h3 class="text-lg font-bold text-white mb-2">Entry-Level AG Equipment Beam Saw</h3>
-                                <p class="text-sm text-gray-400 mb-1">Standard Model</p>
-                                <ul class="text-sm text-gray-300 space-y-1 mb-4">
-                                    <li class="flex items-start gap-2"><i
-                                            class="fas fa-check text-primary text-xs mt-1"></i>Max cutting length:
-                                        2800mm-4200mm</li>
-                                    <li class="flex items-start gap-2"><i
-                                            class="fas fa-check text-primary text-xs mt-1"></i>Suitable: MDF / Plywood /
-                                        Particle Board</li>
-                                    <li class="flex items-start gap-2"><i
-                                            class="fas fa-check text-primary text-xs mt-1"></i>Ideal for medium
-                                        furniture factories</li>
+
+                                <h3
+                                    class="text-lg font-bold text-white mb-2 group-hover:text-primary transition-colors">
+                                    Entry-Level AG Equipment Beam Saw
+                                </h3>
+
+                                <p class="text-sm text-gray-400 mb-4">
+                                    Standard Model
+                                </p>
+
+                                <!-- Key Specifications -->
+                                <ul class="text-sm text-gray-300 space-y-2 mb-5">
+
+                                    <li class="flex items-start gap-2">
+                                        <i class="fas fa-check text-primary text-xs mt-1"></i>
+                                        <span>Motor power: 11 HP (8 kW)</span>
+                                    </li>
+
+                                    <li class="flex items-start gap-2">
+                                        <i class="fas fa-check text-primary text-xs mt-1"></i>
+                                        <span>Worktable: 1200 × 730 mm</span>
+                                    </li>
+
+                                    <li class="flex items-start gap-2">
+                                        <i class="fas fa-check text-primary text-xs mt-1"></i>
+                                        <span>Spindle working length: 180 mm</span>
+                                    </li>
+
+                                    <li class="flex items-start gap-2">
+                                        <i class="fas fa-check text-primary text-xs mt-1"></i>
+                                        <span>Maximum tool diameter: 320 mm</span>
+                                    </li>
+
+                                    <li class="flex items-start gap-2">
+                                        <i class="fas fa-check text-primary text-xs mt-1"></i>
+                                        <span>Power supply: 220 V, three-phase</span>
+                                    </li>
+
                                 </ul>
-                                <button
-                                    class="w-full py-3 bg-gradient-to-r from-secondary to-orange-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all">
-                                    <i class="fas fa-search mr-2"></i>Get Quote
-                                </button>
+
+                                <!-- Product Link -->
+                                <div
+                                    class="w-full py-3 bg-gradient-to-r from-secondary to-orange-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all text-center">
+                                    <i class="fas fa-search mr-2"></i>
+                                    View Product Details
+                                    <i
+                                        class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                                </div>
+
                             </div>
                         </div>
-                    </div>
+                    </a>
+
 
                     <!-- Product 2 -->
                     <div class="flex-shrink-0 w-80 mx-4">
