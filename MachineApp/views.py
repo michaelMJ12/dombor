@@ -952,6 +952,492 @@ PRODUCTS = {
 
 
 
+
+'ag-industrial-panel-saw-ag2': {
+    'name': 'AG Industrial Panel Saw AG2',
+    'model': 'AG2 115 / AG2 130',
+    'category': 'Industrial Panel Saw',
+    'badge': 'INDUSTRIAL PANEL SAW',
+    'image': 'images/baby8.jpeg',
+
+    'description': (
+        'The AG Industrial Panel Saw AG2 series is designed for '
+        'high-performance industrial panel cutting, delivering '
+        'exceptional cutting precision, speed and productivity. '
+        'Available in AG2 115 and AG2 130 models, the machine '
+        'combines advanced electronic blade control, high-speed '
+        'carriage movement and intelligent cutting technologies '
+        'to achieve excellent finishing standards. The AG2 115 '
+        '(3800) configuration features a 12-foot front-loading '
+        'system, 4.52-inch blade projection, 30HP main motor, '
+        'servo-controlled double-side aligner, THK carriage guides, '
+        'trim management and an air cushion base. Its advanced '
+        'HI-TRONIC technology, FLEXCUT system and electronic '
+        'SAW-SET device provide increased operational flexibility, '
+        'faster machining cycles and precise tool adjustments.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {
+                    'label': 'Product name',
+                    'value': 'AG Industrial Panel Saw AG2',
+                },
+                {
+                    'label': 'Machine type',
+                    'value': 'Industrial Panel Saw',
+                },
+                {
+                    'label': 'Available models',
+                    'value': 'AG2 115 / AG2 130',
+                },
+                {
+                    'label': 'AG2 115 configuration',
+                    'value': 'AG2 115 (3800)',
+                },
+                {
+                    'label': 'Loading configuration',
+                    'value': '12-foot Front Load',
+                },
+                {
+                    'label': 'Blade projection',
+                    'value': '4.52 inches',
+                },
+                {
+                    'label': 'Main motor',
+                    'value': '30 HP',
+                },
+                {
+                    'label': 'Installation',
+                    'value': 'Included',
+                },
+            ],
+        },
+        {
+            'title': 'Carriage & Alignment System',
+            'items': [
+                {
+                    'label': 'Carriage technology',
+                    'value': 'HI-TRONIC Vertical Stroke Device',
+                },
+                {
+                    'label': 'Carriage guides',
+                    'value': 'THK Guides on Carriage',
+                },
+                {
+                    'label': 'Guide system',
+                    'value': 'Prismatic Guides with Recirculating Spheres',
+                },
+                {
+                    'label': 'Alignment system',
+                    'value': 'Double Side Aligner',
+                },
+                {
+                    'label': 'Aligner control',
+                    'value': 'Servo-controlled',
+                },
+                {
+                    'label': 'Guide system advantage',
+                    'value': 'Maximum linearity and minimum friction',
+                },
+            ],
+        },
+        {
+            'title': 'Cutting Performance & Productivity',
+            'items': [
+                {
+                    'label': 'Cutting quality',
+                    'value': 'High-quality finishing and precision cutting',
+                },
+                {
+                    'label': 'Blade control',
+                    'value': 'Total electronic control of the blades',
+                },
+                {
+                    'label': 'Maximum carriage speed',
+                    'value': 'Up to 170 m/min',
+                },
+                {
+                    'label': 'Feeding operation',
+                    'value': 'High-speed feeding and return strokes',
+                },
+                {
+                    'label': 'Lubrication system',
+                    'value': 'Centralised lubrication with control verification',
+                },
+                {
+                    'label': 'Maintenance advantage',
+                    'value': 'Centralised lubrication designed to minimise maintenance',
+                },
+                {
+                    'label': 'Trim management',
+                    'value': 'Integrated Trim Management',
+                },
+            ],
+        },
+        {
+            'title': 'FLEXCUT 1/D and 1/S Technology',
+            'items': [
+                {
+                    'label': 'Technology',
+                    'value': 'FLEXCUT 1/D and FLEXCUT 1/S',
+                },
+                {
+                    'label': 'Pusher configuration',
+                    'value': 'Two pushers with completely independent strokes',
+                },
+                {
+                    'label': 'Processing capability',
+                    'value': 'Simultaneous processing of several bars with different cuts',
+                },
+                {
+                    'label': 'Productivity advantage',
+                    'value': 'Reduced machining cycle times and more cuts in less time',
+                },
+                {
+                    'label': '1/S configuration',
+                    'value': 'Single gripper with two independent cutting axes',
+                },
+                {
+                    'label': '1/D configuration',
+                    'value': 'Two grippers with double fingers',
+                },
+                {
+                    'label': 'Gripper flexibility',
+                    'value': 'Second gripper can be excluded in the 1/D configuration',
+                },
+                {
+                    'label': 'Cutting flexibility',
+                    'value': 'Supports varying widths of gripped strips',
+                },
+            ],
+        },
+        {
+            'title': 'SAW-SET Electronic Tool Adjustment',
+            'items': [
+                {
+                    'label': 'Tool adjustment system',
+                    'value': 'Electronic SAW-SET Device',
+                },
+                {
+                    'label': 'Adjustment method',
+                    'value': 'Fast and precise electronic tool setting',
+                },
+                {
+                    'label': 'Adjustment time',
+                    'value': 'Tool adjustment in a few seconds',
+                },
+                {
+                    'label': 'Operational advantage',
+                    'value': 'Simplified tool changing and increased productivity',
+                },
+                {
+                    'label': 'User experience',
+                    'value': 'Intuitive machine operation',
+                },
+            ],
+        },
+        {
+            'title': 'Machine Base & Equipment',
+            'items': [
+                {
+                    'label': 'Base system',
+                    'value': 'Air Cushion Base',
+                },
+                {
+                    'label': 'Saw adjustment',
+                    'value': 'SAW-SET Electronic Setting',
+                },
+                {
+                    'label': 'Alignment equipment',
+                    'value': 'Servo Double Side Aligner',
+                },
+                {
+                    'label': 'Carriage equipment',
+                    'value': 'THK Guides',
+                },
+                {
+                    'label': 'Waste management',
+                    'value': 'Trim Management System',
+                },
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        '12-foot Front Load configuration (AG2 115 - 3800)',
+        '4.52-inch Blade Projection',
+        '30HP Main Motor',
+        'Electronic SAW-SET tool adjustment system',
+        'Servo-controlled Double Side Aligner',
+        'THK Guides on Carriage',
+        'HI-TRONIC Vertical Stroke Device',
+        'Prismatic Guides with Recirculating Spheres',
+        'Centralised Lubrication System',
+        'FLEXCUT 1/D and 1/S technology',
+        'Independent dual-pusher system',
+        'Air Cushion Base',
+        'Trim Management System',
+        'Installation Included',
+    ],
+
+    'tooling_included': [
+        'SAW-SET electronic tool adjustment system',
+    ],
+
+    'safety_protections': [],
+
+    'electrical_note': (
+        'The AG2 115 configuration is specified with a 30HP main '
+        'motor. Detailed electrical requirements, including voltage, '
+        'frequency, phase and auxiliary motor specifications, '
+        'were not provided. Confirm the electrical configuration '
+        'with the manufacturer before installation.'
+    ),
+
+    'accessory_note': (
+        'The AG2 series offers FLEXCUT 1/D and 1/S configurations. '
+        'The 1/S version uses a single gripper with two independent '
+        'cutting axes, while the 1/D version features two double-finger '
+        'grippers, with the second gripper capable of being excluded. '
+        'Confirm the selected configuration and available options '
+        'when requesting a quotation.'
+    ),
+},
+
+
+'ag-ek90-multipurpose-drilling-rig': {
+    'name': 'AG-EK90 Multipurpose Drilling Rig',
+    'model': 'AG-EK90',
+    'category': 'Multipurpose Drilling Rig',
+    'badge': 'MULTIPURPOSE DRILLING RIG',
+    'image': 'images/JW1.jpeg',
+
+    'description': (
+        'The AG-EK90 is a versatile multipurpose drilling rig '
+        'designed to handle a wide range of demanding drilling '
+        'applications. Mounted on a Cat® 323 Next Gen excavator '
+        'base, this advanced drilling machine supports micropile '
+        'installation, jet grouting, segmented flight auger '
+        'drilling and tieback operations. Its innovative design '
+        'allows simple conversion between different drilling '
+        'applications, providing flexibility and operational '
+        'efficiency. Equipped with radio remote control, the '
+        'machine offers fast and safe operation from either '
+        'the remote control or the excavator cab. Its integrated '
+        'parallelogram, mast vertical slide and rotary shift '
+        'slide provide enhanced positioning flexibility for '
+        'multiple drilling processes.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {
+                    'label': 'Product name',
+                    'value': 'AG-EK90',
+                },
+                {
+                    'label': 'Machine type',
+                    'value': 'Multipurpose Drilling Rig',
+                },
+                {
+                    'label': 'Standard chassis',
+                    'value': 'Cat® 323 Next Gen',
+                },
+                {
+                    'label': 'Machine configuration',
+                    'value': 'Excavator-mounted drilling rig',
+                },
+                {
+                    'label': 'Applications',
+                    'value': 'Micropile, Jet Grouting, Segmented Flight Auger and Tiebacks',
+                },
+                {
+                    'label': 'Application conversion',
+                    'value': 'Simple conversion between drilling applications',
+                },
+            ],
+        },
+        {
+            'title': 'Engine & Power System',
+            'items': [
+                {
+                    'label': 'Base machine',
+                    'value': 'Cat® 323 Next Gen Excavator',
+                },
+                {
+                    'label': 'Engine',
+                    'value': 'Cat® C7.1 ACERT',
+                },
+                {
+                    'label': 'Emission standard',
+                    'value': 'Tier 4 Final',
+                },
+                {
+                    'label': 'Installed power',
+                    'value': '172 HP / 128 kW',
+                },
+                {
+                    'label': 'Maximum torque',
+                    'value': '34,000 ft-lbs / 4,700 kg.m',
+                },
+                {
+                    'label': 'Engine advantage',
+                    'value': 'Fuel-efficient engine performance',
+                },
+            ],
+        },
+        {
+            'title': 'Undercarriage System',
+            'items': [
+                {
+                    'label': 'Undercarriage model',
+                    'value': 'Caterpillar® VH4830/3675/600',
+                },
+                {
+                    'label': 'Undercarriage type',
+                    'value': 'Variable Undercarriage',
+                },
+                {
+                    'label': 'Frame construction',
+                    'value': 'Reinforced H-Style Frame',
+                },
+                {
+                    'label': 'Design advantage',
+                    'value': 'Variable undercarriage configuration for operational stability',
+                },
+            ],
+        },
+        {
+            'title': 'Mast & Drilling System',
+            'items': [
+                {
+                    'label': 'Mast construction',
+                    'value': 'Reinforced Mast',
+                },
+                {
+                    'label': 'Mast material',
+                    'value': 'High-resistance Weldox 700 Steel',
+                },
+                {
+                    'label': 'Mast positioning',
+                    'value': 'Vertical Mast Slide',
+                },
+                {
+                    'label': 'Rotary positioning',
+                    'value': 'Rotary Shift Slide',
+                },
+                {
+                    'label': 'Positioning system',
+                    'value': 'Integrated Parallelogram System',
+                },
+                {
+                    'label': 'Operational flexibility',
+                    'value': 'Multiple drilling process positioning',
+                },
+            ],
+        },
+        {
+            'title': 'Drilling Performance',
+            'items': [
+                {
+                    'label': 'Double clamp maximum diameter',
+                    'value': '18 inches / 457 mm',
+                },
+                {
+                    'label': 'Single pass stroke',
+                    'value': '53 ft 2 in / 16,200 mm',
+                },
+                {
+                    'label': 'Crowd extraction force',
+                    'value': '44,000 lbf / 20,000 kgf',
+                },
+                {
+                    'label': 'Maximum torque',
+                    'value': '34,000 ft-lbs / 4,700 kg.m',
+                },
+            ],
+        },
+        {
+            'title': 'Weight Specifications',
+            'items': [
+                {
+                    'label': 'Operation / Transport Weight',
+                    'value': '72,500 lbf / 33,000 kg',
+                },
+            ],
+        },
+        {
+            'title': 'Control & Monitoring System',
+            'items': [
+                {
+                    'label': 'Control system',
+                    'value': 'Radio Remote Control',
+                },
+                {
+                    'label': 'Operation methods',
+                    'value': 'Remote Control or Excavator Cab',
+                },
+                {
+                    'label': 'Machine monitoring',
+                    'value': 'Cat® VisionLink',
+                },
+                {
+                    'label': 'Monitoring capability',
+                    'value': 'Online machine operation and maintenance data monitoring',
+                },
+                {
+                    'label': 'Safety advantage',
+                    'value': 'Fast and safe remote operation',
+                },
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'Cat® 323 Next Gen Excavator Base',
+        'Cat® C7.1 ACERT Tier 4 Final Engine',
+        '172 HP / 128 kW Installed Power',
+        'Caterpillar® Variable Undercarriage VH4830/3675/600',
+        'Reinforced H-Style Undercarriage Frame',
+        'Reinforced Weldox 700 Steel Mast',
+        'Vertical Mast Slide',
+        'Rotary Shift Slide',
+        'Integrated Parallelogram System',
+        'Radio Remote Control',
+        'Cat® VisionLink Monitoring System',
+    ],
+
+    'tooling_included': [],
+
+    'safety_protections': [
+        'Radio Remote Control for safe machine operation',
+        'Operation available from remote control or excavator cab',
+    ],
+
+    'electrical_note': (
+        'The machine is powered by the Cat® C7.1 ACERT Tier 4 '
+        'Final engine, with an installed power rating of 172 HP '
+        '(128 kW). Detailed auxiliary electrical requirements '
+        'were not provided in the supplied specifications.'
+    ),
+
+    'accessory_note': (
+        'The AG-EK90 supports multiple drilling configurations, '
+        'including micropile, jet grouting, segmented flight '
+        'auger and tieback applications. Its design allows '
+        'conversion between applications. Confirm the required '
+        'drilling configuration, tooling and accessories with '
+        'the manufacturer when requesting a quotation.'
+    ),
+},
+
+
+
 }
 
 
