@@ -583,6 +583,227 @@ PRODUCTS = {
 },
 
 
+'ag-bandsaw-18': {
+    'name': 'AG Equipment 18" Bandsaw',
+    'model': 'AGWS-18SFX',
+    'sku': 'AG1-549',
+    'category': 'Bandsaw',
+    'badge': 'PREMIUM BANDSAW',
+    'image': 'images/D.png',
+
+    'description': (
+        'The AGWS-18SFX 18-inch Bandsaw is designed for efficient and '
+        'reliable woodworking performance in both home and professional '
+        'workshops. Its 1.75 HP motor provides ample power for a variety '
+        'of woodworking tasks. It features a safety foot brake for '
+        'immediate blade stoppage, ergonomic adjustment knobs and '
+        'handwheels, and a blade tracking window for accurate blade '
+        'alignment. Dual 4-inch dust collection ports help remove dust '
+        'and chips at the source. A heavy-duty blade tensioning system '
+        'with a visible scale, rigid four-sided guide post, and durable '
+        'cast iron trunnion provide stability and precision during cutting.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'Motor and Electrical Requirements',
+            'items': [
+                {'label': 'Motor power', 'value': '1.75 HP'},
+                {'label': 'Motor voltage', 'value': '115V'},
+                {'label': 'Motor phase', 'value': 'Single-phase (1PH)'},
+                {'label': 'Prewired voltage', 'value': '115V'},
+                {'label': 'Motor amps', 'value': '15/7.5'},
+                {'label': 'Recommended circuit size', 'value': '20 Amps'},
+                {'label': 'Blade speed', 'value': '3100 SFPM'},
+            ],
+        },
+        {
+            'title': 'Cutting Capacity and Blade',
+            'items': [
+                {'label': 'Bandsaw size / wheel diameter', 'value': '18-1/2 inches'},
+                {'label': 'Cutting capacity width', 'value': '18 inches'},
+                {'label': 'Cutting capacity height', 'value': '16 inches'},
+                {'label': 'Blade length', 'value': '150 inches'},
+                {'label': 'Blade width range', 'value': '1/8" to 1-1/4"'},
+                {'label': 'Minimum saw blade width', 'value': '1/8 inch'},
+                {'label': 'Maximum saw blade width', 'value': '1-1/4 inches'},
+            ],
+        },
+        {
+            'title': 'Worktable',
+            'items': [
+                {'label': 'Table size', 'value': '27-1/4" × 20" × 1-5/8"'},
+                {'label': 'Table height from floor', 'value': '37 inches'},
+                {'label': 'Table tilt', 'value': '-5° to 45°'},
+                {'label': 'Table T-slot', 'value': '3/4 inch'},
+            ],
+        },
+        {
+            'title': 'Dust Collection',
+            'items': [
+                {'label': 'Dust collection ports', 'value': '2 ports'},
+                {'label': 'Dust port outside diameter', 'value': '4 inches each'},
+                {'label': 'Minimum required dust collection', 'value': '600 CFM'},
+            ],
+        },
+        {
+            'title': 'Machine Dimensions and Weight',
+            'items': [
+                {'label': 'Height', 'value': '79 inches'},
+                {'label': 'Length', 'value': '32 inches'},
+                {'label': 'Width', 'value': '38 inches'},
+                {'label': 'Gross weight', 'value': '470 lbs'},
+                {'label': 'Net weight', 'value': '383 lbs'},
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        '1.75 HP motor for woodworking applications',
+        'Safety foot brake for immediate blade stoppage',
+        'Ergonomically designed adjustment knobs and handwheels',
+        'Blade tracking window',
+        'Dual 4-inch dust collection ports',
+        'Heavy-duty blade tensioning system with visible scale',
+        'Rigid four-sided guide post',
+        'Rack and pinion guide post adjustment',
+        'Durable cast iron trunnion',
+    ],
+
+    'tooling_included': [],
+
+    'safety_protections': [
+        'Safety foot brake for immediate blade stoppage',
+    ],
+
+    'electrical_note': (
+        'The machine is specified with a 1.75 HP single-phase motor '
+        'and 115V prewired voltage. The recommended circuit size is '
+        '20 Amps. Confirm electrical compatibility before installation.'
+    ),
+
+    'accessory_note': (
+        'The machine includes dual 4-inch dust collection ports. '
+        'A dust collection system capable of providing at least '
+        '600 CFM is specified.'
+    ),
+},
+
+
+'ag-nova-f410-xylent-jointer': {
+    'name': 'AG Nova F 410 Xylent Jointer',
+    'model': 'AGSCM-F410TP',
+    'sku': 'AGSCM-F410TP',
+    'category': 'Surface Planer / Jointer',
+    'badge': 'HEAVY DUTY JOINTER',
+    'image': 'images/T.png',
+
+    'description': (
+        'The AGSCM Nova F 410 is a heavy-duty, long-bed 16-inch jointer '
+        'built for precision and durability in demanding woodworking '
+        'environments. Featuring robust cast iron tables and an '
+        'adjustable tilting fence, this machine provides exceptional '
+        'stability and accuracy. Equipped with the advanced Xylent '
+        'helical cutterhead, it ensures a flawless finish while '
+        'significantly reducing noise levels. With a spacious 102-3/4-inch '
+        'total table length, including a 57-inch infeed and 45-1/2-inch '
+        'outfeed, the Nova F 410 offers ample support for large workpieces. '
+        'Powered by an 8 HP, three-phase motor at 220V, it delivers the '
+        'strength and reliability professionals require. Additional '
+        'features include a quick-change cutterhead system and a tilting '
+        'fence from 0 to 45 degrees.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {'label': 'Machine name', 'value': 'Nova F 410 Xylent Surface Planer (Jointer)'},
+                {'label': 'Model', 'value': 'AGSCM-F410TP'},
+                {'label': 'Machine type', 'value': '16-inch Surface Planer / Jointer'},
+                {'label': 'Cutterhead technology', 'value': 'XYLENT Silent Helical Cutterhead'},
+                {'label': 'Cutterhead knives', 'value': '66 knives'},
+            ],
+        },
+        {
+            'title': 'Motor and Electrical Requirements',
+            'items': [
+                {'label': 'Motor power', 'value': '8 HP'},
+                {'label': 'Motor phase', 'value': 'Three-phase (3PH)'},
+                {'label': 'Voltage', 'value': '220V'},
+                {'label': 'Frequency', 'value': '60Hz'},
+            ],
+        },
+        {
+            'title': 'Tables and Working Capacity',
+            'items': [
+                {'label': 'Total table length', 'value': '102.75 inches'},
+                {'label': 'Infeed table length', 'value': '57 inches'},
+                {'label': 'Outfeed table length', 'value': '45.5 inches'},
+                {'label': 'Table construction', 'value': 'Ribbed cast iron tables'},
+                {'label': 'Table movement', 'value': 'Parallelogram movement'},
+            ],
+        },
+        {
+            'title': 'Fence and Cutterhead',
+            'items': [
+                {'label': 'Fence type', 'value': 'Heavy anodized aluminum jointer fence'},
+                {'label': 'Fence adjustment', 'value': 'Tilting from 0° to 45°'},
+                {'label': 'Cutterhead', 'value': 'XYLENT Technology Silent Cutterhead'},
+                {'label': 'Cutterhead knife system', 'value': '66 knives'},
+                {'label': 'Additional knives', 'value': '10 additional knives and tools'},
+                {'label': 'Cutterhead system', 'value': 'Quick-change cutterhead system'},
+            ],
+        },
+        {
+            'title': 'Packing and Accessories',
+            'items': [
+                {'label': 'Spare inserts kit', 'value': '10 spare inserts, 15 × 15 × 2.5 mm'},
+                {'label': 'Spindle compatibility', 'value': 'XYLENT spindle'},
+                {'label': 'Packing', 'value': 'Seaworthy packing'},
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'XYLENT Technology Silent Cutterhead with 66 knives',
+        'Magnetic starter with overload protection',
+        'Heavy anodized aluminum jointer fence',
+        'Spring-type American cutterhead guard',
+        '102.75-inch long table with ribbed cast iron tables',
+        'Parallelogram movement of tables',
+        '10 additional knives and tools',
+        'Dust hood',
+        'Quick-change cutterhead system',
+        'Adjustable tilting fence from 0° to 45°',
+    ],
+
+    'tooling_included': [
+        '10 additional knives and tools',
+        '10 spare inserts kit (15 × 15 × 2.5 mm) for XYLENT spindle',
+    ],
+
+    'safety_protections': [
+        'Spring-type American cutterhead guard',
+        'Magnetic starter with overload protection',
+    ],
+
+    'electrical_note': (
+        'The Nova F 410 is powered by an 8 HP, three-phase motor '
+        'operating at 220V and 60Hz. Confirm electrical supply '
+        'compatibility before installation.'
+    ),
+
+    'accessory_note': (
+        'The European guard and additional overturning fence attachment '
+        'are not standard equipment. The Nova F 410 comes standard with '
+        'an American guard and fence that meet U.S. OSHA requirements.'
+    ),
+},
+
+
+
+
 }
 
 
