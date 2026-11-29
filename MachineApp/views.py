@@ -589,7 +589,7 @@ PRODUCTS = {
     'sku': 'AG1-549',
     'category': 'Bandsaw',
     'badge': 'PREMIUM BANDSAW',
-    'image': 'images/D.png',
+    'image': 'images/baby7.jpeg',
 
     'description': (
         'The AGWS-18SFX 18-inch Bandsaw is designed for efficient and '
