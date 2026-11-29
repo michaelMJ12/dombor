@@ -1443,7 +1443,7 @@ PRODUCTS = {
     'model': 'AG-CR18',
     'category': 'Micropile Drilling Rig',
     'badge': 'ADVANCED DRILLING RIG',
-    'image': 'images/baby9.jpeg',
+    'image': 'images/baby10.jpeg',
 
     'description': (
         'The AG-CR18 is an advanced drilling rig engineered to '
