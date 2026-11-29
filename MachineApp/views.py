@@ -803,6 +803,154 @@ PRODUCTS = {
 
 
 
+'ag-balestrini-power': {
+    'name': 'AG Balestrini Power Machining Centre',
+    'model': 'Balestrini Power',
+    'category': 'Woodworking Machining Centre',
+    'badge': 'COMPACT MACHINING CENTRE',
+    'image': 'images/baby6.jpeg',
+
+    'description': (
+        'The Balestrini Power is an innovative range of AGequipment '
+        'machining centres designed for high operating flexibility, '
+        'meeting the increasingly demanding requirements of the '
+        'woodworking industry. It can be configured into various '
+        'specific solutions to achieve maximum productivity. Its '
+        'compact dimensions make bench handling easier during setup '
+        'for machining turnover without limiting the potential of '
+        'the machining centre. Different models are available with '
+        'varying gantry dimensions, allowing the machine to process '
+        'larger and more voluminous workpieces.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {
+                    'label': 'Product name',
+                    'value': 'Balestrini Power',
+                },
+                {
+                    'label': 'Machine type',
+                    'value': 'Woodworking Machining Centre',
+                },
+                {
+                    'label': 'Machine configuration',
+                    'value': 'Multiple configurable solutions',
+                },
+                {
+                    'label': 'Design',
+                    'value': 'Compact dimensions',
+                },
+                {
+                    'label': 'Gantry configuration',
+                    'value': 'Various gantry dimensions available',
+                },
+            ],
+        },
+        {
+            'title': 'Operating Unit',
+            'items': [
+                {
+                    'label': 'Electrospindles',
+                    'value': 'Liquid-cooled electrospindles',
+                },
+                {
+                    'label': 'Balancing system',
+                    'value': 'Available with closed-circuit balancing system',
+                },
+                {
+                    'label': 'System benefit',
+                    'value': 'Reduces waste and increases savings',
+                },
+            ],
+        },
+        {
+            'title': 'COMBI Tables',
+            'items': [
+                {
+                    'label': 'Workpiece alignment',
+                    'value': 'Tables designed for proper alignment of workpieces',
+                },
+                {
+                    'label': 'Clamping system',
+                    'value': 'Pneumatic clamping or vacuum',
+                },
+                {
+                    'label': 'Table positioning',
+                    'value': 'Horizontal or vertical operation',
+                },
+            ],
+        },
+        {
+            'title': 'PORTAL Configuration',
+            'items': [
+                {
+                    'label': 'Machining capability',
+                    'value': 'Five-sided machining',
+                },
+                {
+                    'label': 'Operating head',
+                    'value': 'Can be positioned in any direction',
+                },
+            ],
+        },
+        {
+            'title': 'Worktable',
+            'items': [
+                {
+                    'label': 'Worktable design',
+                    'value': 'Mobile and modular worktable',
+                },
+                {
+                    'label': 'Worktable components',
+                    'value': 'Equipped with crossbars',
+                },
+                {
+                    'label': 'Setup',
+                    'value': 'Easy setup and high flexibility',
+                },
+                {
+                    'label': 'Two-worktable version',
+                    'value': 'Supports pendulum machining',
+                },
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'Liquid-cooled electrospindles',
+        'Available closed-circuit balancing system',
+        'COMBI tables for proper workpiece alignment',
+        'Pneumatic clamping or vacuum workpiece holding',
+        'Tables suitable for horizontal and vertical operation',
+        'PORTAL configuration for five-sided machining',
+        'Operating head positionable in any direction',
+        'Mobile and modular worktable',
+        'Worktable equipped with crossbars',
+        'Two-worktable version for pendulum machining',
+    ],
+
+    'tooling_included': [],
+
+    'safety_protections': [],
+
+    'electrical_note': (
+        'Specific motor power, voltage, phase and electrical '
+        'requirements were not provided in the supplied product '
+        'information. Confirm the required configuration with '
+        'the manufacturer before installation.'
+    ),
+
+    'accessory_note': (
+        'The Balestrini Power can be configured into different '
+        'machining solutions. Available configurations include '
+        'different gantry dimensions and worktable arrangements.'
+    ),
+},
+
+
 
 }
 
