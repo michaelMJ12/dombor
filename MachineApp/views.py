@@ -1810,6 +1810,572 @@ PRODUCTS = {
 },
 
 
+
+'ag-ek200-drilling-rig': {
+    'name': 'AGequipment EK200 Drilling Rig',
+    'model': 'EK200',
+    'category': 'Heavy-Duty Drilling Rig',
+    'badge': 'HEAVY-DUTY DRILLING RIG',
+    'image': 'images/baby12.jpeg',
+
+    'description': (
+        'The AGequipment EK200 is a heavy-duty drilling rig '
+        'engineered for demanding drilling, foundation and '
+        'large-scale construction applications. Built on the '
+        'Cat® 340 Next Gen standard chassis, the EK200 combines '
+        'powerful engine performance, exceptional torque and '
+        'substantial drilling capacity. Its engine delivers '
+        'an installed power output of 346 HP (258 kW), while '
+        'its maximum torque reaches 193,360 ft-lbs '
+        '(26,700 kg.m). Designed for demanding drilling '
+        'operations, the machine offers a maximum drilling '
+        'diameter of 11 ft (3,350 mm) and a standard drilling '
+        'depth of 130 ft (39,000 mm). With a substantial '
+        'operating weight, the EK200 is engineered to support '
+        'heavy-duty drilling and large-scale foundation '
+        'engineering projects.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {
+                    'label': 'Product name',
+                    'value': 'AGequipment EK200 Drilling Rig',
+                },
+                {
+                    'label': 'Model',
+                    'value': 'EK200',
+                },
+                {
+                    'label': 'Machine type',
+                    'value': 'Heavy-Duty Drilling Rig',
+                },
+                {
+                    'label': 'Standard chassis',
+                    'value': 'Cat® 340 Next Gen',
+                },
+                {
+                    'label': 'Primary application',
+                    'value': 'Heavy-Duty Drilling and Foundation Engineering',
+                },
+            ],
+        },
+        {
+            'title': 'Engine & Power System',
+            'items': [
+                {
+                    'label': 'Standard chassis',
+                    'value': 'Cat® 340 Next Gen',
+                },
+                {
+                    'label': 'Installed power',
+                    'value': '346 HP / 258 kW',
+                },
+                {
+                    'label': 'Power performance',
+                    'value': 'High-Power Drilling Performance',
+                },
+            ],
+        },
+        {
+            'title': 'Torque Performance',
+            'items': [
+                {
+                    'label': 'Maximum torque',
+                    'value': '193,360 ft-lbs',
+                },
+                {
+                    'label': 'Maximum torque (metric)',
+                    'value': '26,700 kg.m',
+                },
+                {
+                    'label': 'Torque performance',
+                    'value': 'High-Torque Drilling Capability',
+                },
+            ],
+        },
+        {
+            'title': 'Drilling Capacity',
+            'items': [
+                {
+                    'label': 'Maximum drilling diameter',
+                    'value': '11 ft / 3,350 mm',
+                },
+                {
+                    'label': 'Standard drilling depth',
+                    'value': '130 ft / 39,000 mm',
+                },
+                {
+                    'label': 'Drilling capability',
+                    'value': 'Large-Diameter Drilling Applications',
+                },
+            ],
+        },
+        {
+            'title': 'Machine Weight',
+            'items': [
+                {
+                    'label': 'Operating weight',
+                    'value': '138,000 lb / 67,200 kg',
+                },
+                {
+                    'label': 'Machine classification',
+                    'value': 'Heavy-Duty Drilling Equipment',
+                },
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'Cat® 340 Next Gen Standard Chassis',
+        '346 HP / 258 kW Installed Power',
+        '193,360 ft-lbs Maximum Torque',
+        '26,700 kg.m Maximum Torque (Metric)',
+        '11 ft / 3,350 mm Maximum Drilling Diameter',
+        '130 ft / 39,000 mm Standard Drilling Depth',
+        'Heavy-Duty Drilling Configuration',
+    ],
+
+    'tooling_included': [],
+
+    'safety_protections': [],
+
+    'electrical_note': (
+        'The AGequipment EK200 delivers an installed power '
+        'output of 346 HP (258 kW). Detailed auxiliary '
+        'electrical specifications were not provided in '
+        'the supplied product information. Confirm electrical '
+        'requirements and machine configuration with the '
+        'manufacturer.'
+    ),
+
+    'accessory_note': (
+        'Specific optional tooling, accessories and drilling '
+        'configurations were not included in the supplied '
+        'EK200 specifications. Contact AG Equipment to confirm '
+        'available tooling, accessories and machine configurations '
+        'when requesting a quotation.'
+    ),
+},
+
+
+
+'ag-ek160usm-drilling-rig': {
+    'name': 'AG-EK160USM Drilling Rig',
+    'model': 'AG-EK160USM',
+    'category': 'Heavy-Duty Drilling Rig',
+    'badge': 'HEAVY-DUTY DRILLING RIG',
+    'image': 'images/baby13.jpeg',
+
+    'description': (
+        'The AGequipment AG-EK160USM is a heavy-duty drilling '
+        'rig engineered for demanding foundation engineering, '
+        'drilling and large-scale construction applications. '
+        'Built on the Cat® 330 Next Gen standard chassis, the '
+        'machine combines reliable power, high torque and '
+        'substantial drilling capability. With an installed '
+        'power output of 273 HP and maximum torque of '
+        '167,340 ft-lbs, the AG-EK160USM is designed to handle '
+        'demanding drilling operations. It offers a maximum '
+        'drilling diameter of 10 ft and a maximum drilling '
+        'depth of 60 ft. With an operating weight of 103,500 lb, '
+        'this machine is engineered for professional foundation '
+        'and heavy-duty drilling projects.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {
+                    'label': 'Product name',
+                    'value': 'AG-EK160USM Drilling Rig',
+                },
+                {
+                    'label': 'Model',
+                    'value': 'AG-EK160USM',
+                },
+                {
+                    'label': 'Machine type',
+                    'value': 'Heavy-Duty Drilling Rig',
+                },
+                {
+                    'label': 'Standard chassis',
+                    'value': 'Cat® 330 Next Gen',
+                },
+                {
+                    'label': 'Primary application',
+                    'value': 'Foundation and Heavy-Duty Drilling',
+                },
+            ],
+        },
+        {
+            'title': 'Engine & Power System',
+            'items': [
+                {
+                    'label': 'Standard chassis',
+                    'value': 'Cat® 330 Next Gen',
+                },
+                {
+                    'label': 'Installed power',
+                    'value': '273 HP',
+                },
+            ],
+        },
+        {
+            'title': 'Torque Performance',
+            'items': [
+                {
+                    'label': 'Maximum torque',
+                    'value': '167,340 ft-lbs',
+                },
+            ],
+        },
+        {
+            'title': 'Drilling Capacity',
+            'items': [
+                {
+                    'label': 'Maximum drilling diameter',
+                    'value': '10 ft',
+                },
+                {
+                    'label': 'Maximum drilling depth',
+                    'value': '60 ft',
+                },
+            ],
+        },
+        {
+            'title': 'Machine Weight',
+            'items': [
+                {
+                    'label': 'Operating weight',
+                    'value': '103,500 lb',
+                },
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'Cat® 330 Next Gen Standard Chassis',
+        '273 HP Installed Power',
+        '167,340 ft-lbs Maximum Torque',
+        '10 ft Maximum Drilling Diameter',
+        '60 ft Maximum Drilling Depth',
+        '103,500 lb Operating Weight',
+        'Heavy-Duty Drilling Configuration',
+    ],
+
+    'tooling_included': [],
+
+    'safety_protections': [],
+
+    'electrical_note': (
+        'The AG-EK160USM is specified with an installed power '
+        'output of 273 HP. Detailed auxiliary electrical '
+        'specifications were not provided in the supplied '
+        'product information. Confirm electrical requirements '
+        'and machine configuration with the manufacturer.'
+    ),
+
+    'accessory_note': (
+        'Specific optional tooling, accessories and drilling '
+        'configurations were not included in the supplied '
+        'AG-EK160USM specifications. Contact AG Equipment to '
+        'confirm available tooling, accessories and machine '
+        'configurations when requesting a quotation.'
+    ),
+},
+
+
+'ag-ek90m-drilling-rig': {
+    'name': 'AG-EK90M Drilling Rig',
+    'model': 'AG-EK90M',
+    'category': 'Heavy-Duty Drilling Rig',
+    'badge': 'HEAVY-DUTY DRILLING RIG',
+    'image': 'images/baby15.jpeg',
+
+    'description': (
+        'The AG-EK90M is a heavy-duty drilling rig engineered for '
+        'reliable performance and efficient drilling operations. '
+        'Built on the CAT 323 Next Gen standard chassis, the machine '
+        'features an installed power output of 164 HP (122 kW), '
+        'providing dependable power for demanding drilling tasks. '
+        'With a maximum torque of 34,000 ft.lbs (4,700 kg.m) and '
+        'a maximum drilling diameter of 18 inches (457 mm), the '
+        'AG-EK90M is designed to deliver strong drilling capability '
+        'in a robust machine configuration. Its operating weight '
+        'of 72,500 lb (33,000 kg) provides a substantial platform '
+        'for demanding site operations.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {'label': 'Product name', 'value': 'AG-EK90M Drilling Rig'},
+                {'label': 'Model', 'value': 'AG-EK90M'},
+                {'label': 'Machine type', 'value': 'Heavy-Duty Drilling Rig'},
+                {'label': 'Standard chassis', 'value': 'CAT 323 Next Gen'},
+            ],
+        },
+        {
+            'title': 'Engine & Power System',
+            'items': [
+                {'label': 'Standard chassis', 'value': 'CAT 323 Next Gen'},
+                {'label': 'Installed power', 'value': '164 HP'},
+                {'label': 'Installed power (metric)', 'value': '122 kW'},
+            ],
+        },
+        {
+            'title': 'Torque Performance',
+            'items': [
+                {'label': 'Maximum torque', 'value': '34,000 ft.lbs'},
+                {'label': 'Maximum torque (metric)', 'value': '4,700 kg.m'},
+            ],
+        },
+        {
+            'title': 'Drilling Capacity',
+            'items': [
+                {'label': 'Maximum drilling diameter', 'value': '18 inches'},
+                {'label': 'Maximum drilling diameter (metric)', 'value': '457 mm'},
+            ],
+        },
+        {
+            'title': 'Machine Weight',
+            'items': [
+                {'label': 'Operating weight', 'value': '72,500 lb'},
+                {'label': 'Operating weight (metric)', 'value': '33,000 kg'},
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'CAT 323 Next Gen Standard Chassis',
+        '164 HP / 122 kW Installed Power',
+        '34,000 ft.lbs Maximum Torque',
+        '18 inches / 457 mm Maximum Drilling Diameter',
+    ],
+
+    'tooling_included': [],
+
+    'safety_protections': [],
+
+    'electrical_note': (
+        'The AG-EK90M is specified with an installed power output '
+        'of 164 HP (122 kW). Detailed auxiliary electrical system '
+        'specifications were not provided. Confirm the electrical '
+        'requirements and machine configuration with the manufacturer.'
+    ),
+
+    'accessory_note': (
+        'Specific drilling tools, accessories and optional equipment '
+        'were not included in the supplied specifications. Contact '
+        'AG Equipment to confirm available tooling, attachments and '
+        'machine configurations when requesting a quotation.'
+    ),
+},
+
+'ag-ek240-drilling-rig': {
+    'name': 'AG-EK240 Drilling Rig',
+    'model': 'AG-EK240',
+    'category': 'Heavy-Duty Drilling Rig',
+    'badge': 'HEAVY-DUTY DRILLING RIG',
+    'image': 'images/baby16.jpeg',
+
+    'description': (
+        'The AG-EK240 is a high-performance drilling rig engineered '
+        'for demanding drilling operations requiring substantial power, '
+        'high torque and deep drilling capability. Built on the '
+        'Cat® 340 Next Gen standard chassis, the machine delivers '
+        'an installed power output of 346 HP (258 kW) and maximum '
+        'torque of 209,000 ft.lbs (29,000 kg.m). With a standard '
+        'drilling depth of 13 ft (4,000 mm) and a maximum drilling '
+        'depth of 130 ft (39,000 mm), the AG-EK240 is designed to '
+        'support a wide range of heavy-duty drilling applications. '
+        'Its operating weight of 165,000 lb (75,000 kg) provides '
+        'a substantial machine platform for demanding site operations.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {'label': 'Product name', 'value': 'AG-EK240 Drilling Rig'},
+                {'label': 'Model', 'value': 'AG-EK240'},
+                {'label': 'Machine type', 'value': 'Heavy-Duty Drilling Rig'},
+                {'label': 'Standard chassis', 'value': 'Cat® 340 Next Gen'},
+            ],
+        },
+        {
+            'title': 'Engine & Power System',
+            'items': [
+                {'label': 'Standard chassis', 'value': 'Cat® 340 Next Gen'},
+                {'label': 'Installed power', 'value': '346 HP'},
+                {'label': 'Installed power (metric)', 'value': '258 kW'},
+            ],
+        },
+        {
+            'title': 'Torque Performance',
+            'items': [
+                {'label': 'Maximum torque', 'value': '209,000 ft.lbs'},
+                {'label': 'Maximum torque (metric)', 'value': '29,000 kg.m'},
+            ],
+        },
+        {
+            'title': 'Drilling Capacity',
+            'items': [
+                {'label': 'Standard drilling depth', 'value': '13 ft'},
+                {'label': 'Standard drilling depth (metric)', 'value': '4,000 mm'},
+                {'label': 'Maximum drilling depth', 'value': '130 ft'},
+                {'label': 'Maximum drilling depth (metric)', 'value': '39,000 mm'},
+            ],
+        },
+        {
+            'title': 'Machine Weight',
+            'items': [
+                {'label': 'Operating weight', 'value': '165,000 lb'},
+                {'label': 'Operating weight (metric)', 'value': '75,000 kg'},
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'Cat® 340 Next Gen Standard Chassis',
+        '346 HP / 258 kW Installed Power',
+        '209,000 ft.lbs Maximum Torque',
+        '13 ft / 4,000 mm Standard Drilling Depth',
+        '130 ft / 39,000 mm Maximum Drilling Depth',
+    ],
+
+    'tooling_included': [],
+
+    'safety_protections': [],
+
+    'electrical_note': (
+        'The AG-EK240 is specified with an installed power output '
+        'of 346 HP (258 kW). Detailed auxiliary electrical system '
+        'specifications were not provided. Confirm electrical '
+        'requirements and machine configuration with the manufacturer.'
+    ),
+
+    'accessory_note': (
+        'Specific drilling tools, accessories and optional equipment '
+        'were not included in the supplied specifications. Contact '
+        'AG Equipment to confirm available tooling, attachments and '
+        'machine configurations when requesting a quotation.'
+    ),
+},
+
+
+'ag-celaschi-p30-double-end-tenoner': {
+    'name': 'AG Celaschi P30 Automatic Double-End Tenoner',
+    'model': 'AG-P30',
+    'category': 'Industrial Woodworking Machine',
+    'badge': 'INDUSTRIAL WOODWORKING MACHINE',
+    'image': 'images/baby17.jpeg',
+
+    'description': (
+        'The AG Celaschi P30 is an automatic double-end tenoner and '
+        'profiling machine designed for high-quality squaring, '
+        'profiling and grooving operations on wood-based panels and '
+        'solid wood components. Positioned as an entry-level industrial '
+        'solution, it offers the processing accuracy and reliability '
+        'associated with high-performance double-end tenoners while '
+        'maintaining an excellent price-quality ratio. The machine is '
+        'offered in a standard configuration for squaring and profiling '
+        'without chipping, as well as performing pass-through and blind '
+        'grooves on different material types. It is suitable for '
+        'furniture, doors, panels, tables and other woodworking '
+        'components. Compatible material applications include veneered '
+        'panels, solid wood, PVC and composite materials. The AG P30 '
+        'features the Eye-M Prime operator console and Maestro Active '
+        'Square software for intuitive machine management and operation.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {'label': 'Product name', 'value': 'AG Celaschi P30 Automatic Double-End Tenoner'},
+                {'label': 'Model / SKU', 'value': 'AG-P30'},
+                {'label': 'Machine type', 'value': 'Automatic Double-End Tenoner and Profiling Machine'},
+                {'label': 'Product category', 'value': 'Industrial Woodworking Machine'},
+                {'label': 'Machine classification', 'value': 'Entry-Level Industrial Solution'},
+                {'label': 'Primary application', 'value': 'Squaring, Profiling and Grooving'},
+            ],
+        },
+        {
+            'title': 'Processing Capabilities',
+            'items': [
+                {'label': 'Squaring', 'value': 'High-Precision Panel Squaring'},
+                {'label': 'Profiling', 'value': 'Profiling Without Chipping'},
+                {'label': 'Grooving operations', 'value': 'Pass-Through and Blind Grooves'},
+                {'label': 'Processing accuracy', 'value': 'High-Quality Precision Processing'},
+                {'label': 'Material processing', 'value': 'Wood-Based Panels and Solid Wood Components'},
+            ],
+        },
+        {
+            'title': 'Control & Operation',
+            'items': [
+                {'label': 'Machine operation', 'value': 'Automatic'},
+                {'label': 'Operator console', 'value': 'Eye-M Prime'},
+                {'label': 'Control software', 'value': 'Maestro Active Square'},
+                {'label': 'Machine management', 'value': 'Intuitive Software-Based Machine Management'},
+            ],
+        },
+        {
+            'title': 'Compatible Materials',
+            'items': [
+                {'label': 'Veneered panels', 'value': 'Supported'},
+                {'label': 'Solid wood', 'value': 'Supported'},
+                {'label': 'PVC', 'value': 'Supported'},
+                {'label': 'Composite materials', 'value': 'Supported'},
+                {'label': 'Wood-based panels', 'value': 'Supported'},
+            ],
+        },
+        {
+            'title': 'Industrial Applications',
+            'items': [
+                {'label': 'Furniture manufacturing', 'value': 'Furniture Components and Panels'},
+                {'label': 'Door manufacturing', 'value': 'Door Components'},
+                {'label': 'Panel processing', 'value': 'Panel Squaring and Profiling'},
+                {'label': 'Table manufacturing', 'value': 'Table Components'},
+                {'label': 'Other applications', 'value': 'General Woodworking Components'},
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'Automatic Double-End Tenoner Configuration',
+        'Standard Squaring and Profiling Configuration',
+        'Pass-Through Grooving Capability',
+        'Blind Grooving Capability',
+        'Eye-M Prime Operator Console',
+        'Maestro Active Square Control Software',
+    ],
+
+    'tooling_included': [],
+
+    'safety_protections': [],
+
+    'electrical_note': (
+        'Detailed electrical specifications, including installed power, '
+        'voltage, frequency, phase requirements and motor configuration, '
+        'were not included in the supplied product information. Confirm '
+        'the electrical requirements with AG Equipment before installation.'
+    ),
+
+    'accessory_note': (
+        'Specific cutting tools, profiling heads, grooving tools and '
+        'optional accessories were not specified. Contact AG Equipment '
+        'to confirm available tooling configurations, processing options '
+        'and accessories for the intended woodworking applications.'
+    ),
+},
+
+
 }
 
 
