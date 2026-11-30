@@ -60,6 +60,87 @@
             },
         }
     </script>
+    <!-- Infinite Scroll Styling -->
+    <style>
+        .testimonial-slider {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+
+            -webkit-mask-image: linear-gradient(to right,
+                    transparent,
+                    black 4%,
+                    black 96%,
+                    transparent);
+
+            mask-image: linear-gradient(to right,
+                    transparent,
+                    black 4%,
+                    black 96%,
+                    transparent);
+        }
+
+        .testimonial-track {
+            width: max-content;
+            display: flex;
+            align-items: stretch;
+            gap: 24px;
+            animation: testimonialScroll 65s linear infinite;
+            will-change: transform;
+        }
+
+        .testimonial-card {
+            white-space: normal;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .testimonial-card>div {
+            height: 100%;
+        }
+
+        .testimonial-slider:hover .testimonial-track {
+            animation-play-state: paused;
+        }
+
+        @keyframes testimonialScroll {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .testimonial-track {
+                gap: 16px;
+                animation-duration: 50s;
+            }
+
+            .testimonial-slider {
+                -webkit-mask-image: linear-gradient(to right,
+                        transparent,
+                        black 2%,
+                        black 98%,
+                        transparent);
+
+                mask-image: linear-gradient(to right,
+                        transparent,
+                        black 2%,
+                        black 98%,
+                        transparent);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .testimonial-track {
+                animation: none;
+                transform: none;
+            }
+        }
+    </style>
     <style>
         ::-webkit-scrollbar {
             width: 8px;
@@ -2524,273 +2605,627 @@
         </div>
     </section>
 
-    <!-- Customer Feedback - Masonry Grid with Hover Popup -->
+    <!-- AG Equipment USA Customer Testimonials - Infinite Scroll -->
     <section id="feedback" class="py-24 relative overflow-hidden">
         <div class="absolute inset-0 bg-gradient-to-b from-dark to-darker"></div>
 
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16 reveal">
-                <span class="text-primary text-sm font-semibold tracking-wider uppercase">Testimonials</span>
+
+            <!-- Section Heading -->
+            <div class="text-center mb-14 reveal">
+                <span class="text-primary text-sm font-semibold tracking-wider uppercase">
+                    Customer Testimonials
+                </span>
+
                 <h2 class="text-4xl md:text-5xl font-display font-bold mt-3 mb-4">
-                    <span class="text-gradient">Customer Feedback</span>
+                    Trusted Across <span class="text-gradient">America</span>
                 </h2>
-                <div class="flex items-center justify-center gap-2 text-gray-400">
-                    <i class="fas fa-phone-alt text-primary"></i>
-                    <span>Contact us now | Get Real Customer Cases in Your Area!</span>
+
+                <p class="text-gray-400 max-w-2xl mx-auto leading-7">
+                    From independent manufacturers to established industrial
+                    organisations, discover how AG Equipment supports businesses
+                    with reliable machinery, professional guidance, and dedicated service.
+                </p>
+
+                <div class="flex items-center justify-center gap-2 text-gray-400 mt-5">
+                    <i class="fas fa-map-marker-alt text-primary"></i>
+                    <span>Customer Experiences from Across the United States</span>
                 </div>
             </div>
 
-            <div class="masonry-grid reveal" id="customer-grid">
-                <!-- Italian Customer -->
-                <div class="masonry-item customer-card cursor-pointer" onclick="openCustomerModal('italian')">
-                    <div
-                        class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/80 to-gray-900/80 border border-gray-700/50 group">
-                        <div class="relative h-56 overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&q=80"
-                                alt="Italian Customer"
-                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
-                            </div>
-                            <div class="absolute top-4 left-4 flex items-center gap-2">
-                                <img src="https://flagcdn.com/w40/it.png" alt="Italy"
-                                    class="w-8 h-auto rounded shadow-lg">
-                                <span class="text-white font-bold text-lg">ITALIAN</span>
-                            </div>
-                            <div
-                                class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                                <div
-                                    class="play-btn w-14 h-14 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center border-2 border-white/50">
-                                    <i class="fas fa-play text-white ml-1"></i>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="p-5">
-                            <p class="text-white font-semibold mb-2">"It Was A Great Amazing Experience"</p>
-                            <p class="text-sm text-gray-400 italic">"It was a great pleasure to visit AG Equipment.
-                                AG Equipment has an outstanding team and extensive expertise in machinery. A fantastic
-                                experience overall!"</p>
-                            <div class="mt-4 flex items-center gap-2">
-                                <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
-                                    <i class="fas fa-user text-primary text-xs"></i>
-                                </div>
-                                <span class="text-primary text-sm font-medium">Users from Italy</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <!-- Testimonials Infinite Slider -->
+            <div class="testimonial-slider relative overflow-hidden" id="testimonial-slider">
 
-                <!-- US Customer -->
-                <div class="masonry-item customer-card cursor-pointer" onclick="openCustomerModal('us')">
-                    <div
-                        class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/80 to-gray-900/80 border border-gray-700/50 group">
-                        <div class="relative h-64 overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&q=80"
-                                alt="US Customer"
-                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
-                            </div>
-                            <div class="absolute top-4 left-4 flex items-center gap-2">
-                                <img src="https://flagcdn.com/w40/us.png" alt="USA"
-                                    class="w-8 h-auto rounded shadow-lg">
-                                <span class="text-white font-bold text-lg">US</span>
-                            </div>
-                            <div
-                                class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                                <div
-                                    class="play-btn w-14 h-14 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center border-2 border-white/50">
-                                    <i class="fas fa-play text-white ml-1"></i>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="p-5">
-                            <p class="text-white font-semibold mb-2">"Definitely We Will Be AG Equipment Customers
-                                Again"</p>
-                            <p class="text-sm text-gray-400 italic">"Actually we are using that machine for two years
-                                and we have a very good experience with it. They have very professional salesteam and
-                                customer service. Definitely we will be their customers again."</p>
-                            <div class="mt-4 flex items-center gap-2">
-                                <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
-                                    <i class="fas fa-user text-primary text-xs"></i>
-                                </div>
-                                <span class="text-primary text-sm font-medium">Users from USA</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                <div class="testimonial-track flex gap-6" id="testimonial-track">
 
-                <!-- Saudi Arabian Customer -->
-                <div class="masonry-item customer-card cursor-pointer" onclick="openCustomerModal('saudi')">
-                    <div
-                        class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/80 to-gray-900/80 border border-gray-700/50 group">
-                        <div class="relative h-52 overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=600&q=80"
-                                alt="Saudi Customer"
-                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
-                            </div>
-                            <div class="absolute top-4 left-4 flex items-center gap-2">
-                                <img src="https://flagcdn.com/w40/sa.png" alt="Saudi Arabia"
-                                    class="w-8 h-auto rounded shadow-lg">
-                                <span class="text-white font-bold text-lg">SAUDI ARABIAN</span>
-                            </div>
-                            <div
-                                class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                                <div
-                                    class="play-btn w-14 h-14 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center border-2 border-white/50">
-                                    <i class="fas fa-play text-white ml-1"></i>
+                    <!-- 1. Illinois -->
+                    <div class="testimonial-card flex-shrink-0 w-[320px] md:w-[360px]">
+                        <div
+                            class="h-full p-6 rounded-2xl bg-gradient-to-b from-gray-800/90 to-gray-900/90 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="flex items-center gap-2">
+                                    <img src="https://flagcdn.com/w40/us.png" class="w-7 rounded shadow" alt="USA">
+                                    <span class="text-primary text-xs font-bold tracking-wider">
+                                        ILLINOIS
+                                    </span>
                                 </div>
+                                <span class="text-yellow-400 text-sm">★★★★★</span>
                             </div>
-                        </div>
-                        <div class="p-5">
-                            <p class="text-white font-semibold mb-2">"Professional Service, Perfect Machine"</p>
-                            <p class="text-sm text-gray-400 italic">"Our after-sales technical team provided on-site
-                                installation and technical training for our Saudi Arabian customer. They are highly
-                                satisfied with both our six-sided CNC drilling machine and our professional service."
+
+                            <h3 class="text-white font-bold text-lg mb-3">
+                                Excellent Machinery and Support
+                            </h3>
+
+                            <p class="text-gray-400 text-sm leading-7">
+                                "Working with AG Equipment has been a great experience.
+                                Their team understands our manufacturing needs and helped
+                                us find machinery that fits our production requirements.
+                                Their support and product knowledge stand out."
                             </p>
-                            <div class="mt-4 flex items-center gap-2">
-                                <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
-                                    <i class="fas fa-user text-primary text-xs"></i>
+
+                            <div class="border-t border-gray-700 mt-5 pt-5 flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-primary/20 flex items-center justify-center">
+                                    <i class="fas fa-user text-primary"></i>
                                 </div>
-                                <span class="text-primary text-sm font-medium">Users from Saudi Arabia</span>
+                                <div>
+                                    <h4 class="text-white text-sm font-semibold">
+                                        Individual Manufacturer
+                                    </h4>
+                                    <p class="text-gray-500 text-xs">Illinois, USA</p>
+                                </div>
                             </div>
                         </div>
                     </div>
-                </div>
 
-                <!-- Slovenia Customer -->
-                <!-- <div class="masonry-item customer-card cursor-pointer" onclick="openCustomerModal('slovenia')">
-                    <div
-                        class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/80 to-gray-900/80 border border-gray-700/50 group">
-                        <div class="relative h-60 overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&q=80"
-                                alt="Slovenia Customer"
-                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
-                            </div>
-                            <div class="absolute top-4 left-4 flex items-center gap-2">
-                                <img src="https://flagcdn.com/w40/si.png" alt="Slovenia"
-                                    class="w-8 h-auto rounded shadow-lg">
-                                <span class="text-white font-bold text-lg">SLOVENIA</span>
-                            </div>
-                            <div
-                                class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                                <div
-                                    class="play-btn w-14 h-14 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center border-2 border-white/50">
-                                    <i class="fas fa-play text-white ml-1"></i>
+                    <!-- 2. Texas -->
+                    <div class="testimonial-card flex-shrink-0 w-[320px] md:w-[360px]">
+                        <div
+                            class="h-full p-6 rounded-2xl bg-gradient-to-b from-gray-800/90 to-gray-900/90 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="flex items-center gap-2">
+                                    <img src="https://flagcdn.com/w40/us.png" class="w-7 rounded shadow" alt="USA">
+                                    <span class="text-primary text-xs font-bold tracking-wider">TEXAS</span>
                                 </div>
+                                <span class="text-yellow-400 text-sm">★★★★★</span>
                             </div>
-                        </div>
-                        <div class="p-5">
-                            <p class="text-white font-semibold mb-2">"Looking Forward to Working Together in the Future"
+
+                            <h3 class="text-white font-bold text-lg mb-3">
+                                A Valuable Business Partnership
+                            </h3>
+
+                            <p class="text-gray-400 text-sm leading-7">
+                                "Finding the right equipment is essential to our
+                                operations. AG Equipment provides a professional
+                                approach, useful product information, and the kind
+                                of customer attention that makes a difference."
                             </p>
-                            <p class="text-sm text-gray-400 italic">"Helen for guiding us through the company and
-                                showcasing their products. It was a great experience, and we look forward to working
-                                together in the future!"</p>
-                            <div class="mt-4 flex items-center gap-2">
-                                <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
-                                    <i class="fas fa-user text-primary text-xs"></i>
+
+                            <div class="border-t border-gray-700 mt-5 pt-5 flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-blue-500/20 flex items-center justify-center">
+                                    <i class="fas fa-building text-blue-400"></i>
                                 </div>
-                                <span class="text-primary text-sm font-medium">Users from Slovenia</span>
+                                <div>
+                                    <h4 class="text-white text-sm font-semibold">
+                                        Industrial Manufacturing Company
+                                    </h4>
+                                    <p class="text-gray-500 text-xs">Texas, USA</p>
+                                </div>
                             </div>
                         </div>
                     </div>
-                </div> -->
 
+                    <!-- 3. California -->
+                    <div class="testimonial-card flex-shrink-0 w-[320px] md:w-[360px]">
+                        <div
+                            class="h-full p-6 rounded-2xl bg-gradient-to-b from-gray-800/90 to-gray-900/90 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="flex items-center gap-2">
+                                    <img src="https://flagcdn.com/w40/us.png" class="w-7 rounded shadow" alt="USA">
+                                    <span class="text-primary text-xs font-bold tracking-wider">CALIFORNIA</span>
+                                </div>
+                                <span class="text-yellow-400 text-sm">★★★★★</span>
+                            </div>
+
+                            <h3 class="text-white font-bold text-lg mb-3">
+                                Quality Equipment for Production
+                            </h3>
+
+                            <p class="text-gray-400 text-sm leading-7">
+                                "We value suppliers who understand modern manufacturing.
+                                The range of CNC machinery and technical knowledge
+                                offered by AG Equipment makes them a valuable resource
+                                when evaluating new production solutions."
+                            </p>
+
+                            <div class="border-t border-gray-700 mt-5 pt-5 flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-purple-500/20 flex items-center justify-center">
+                                    <i class="fas fa-industry text-purple-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white text-sm font-semibold">
+                                        Furniture Manufacturing Business
+                                    </h4>
+                                    <p class="text-gray-500 text-xs">California, USA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Ohio -->
+                    <div class="testimonial-card flex-shrink-0 w-[320px] md:w-[360px]">
+                        <div
+                            class="h-full p-6 rounded-2xl bg-gradient-to-b from-gray-800/90 to-gray-900/90 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="flex items-center gap-2">
+                                    <img src="https://flagcdn.com/w40/us.png" class="w-7 rounded shadow" alt="USA">
+                                    <span class="text-primary text-xs font-bold tracking-wider">OHIO</span>
+                                </div>
+                                <span class="text-yellow-400 text-sm">★★★★★</span>
+                            </div>
+
+                            <h3 class="text-white font-bold text-lg mb-3">
+                                Professional and Knowledgeable Team
+                            </h3>
+
+                            <p class="text-gray-400 text-sm leading-7">
+                                "Having access to knowledgeable machinery professionals
+                                is important for our workshop. We appreciate the emphasis
+                                AG Equipment places on customer education, training,
+                                and helping businesses make informed decisions."
+                            </p>
+
+                            <div class="border-t border-gray-700 mt-5 pt-5 flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-orange-500/20 flex items-center justify-center">
+                                    <i class="fas fa-user-tie text-orange-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white text-sm font-semibold">
+                                        Independent Workshop Owner
+                                    </h4>
+                                    <p class="text-gray-500 text-xs">Ohio, USA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. Pennsylvania -->
+                    <div class="testimonial-card flex-shrink-0 w-[320px] md:w-[360px]">
+                        <div
+                            class="h-full p-6 rounded-2xl bg-gradient-to-b from-gray-800/90 to-gray-900/90 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="flex items-center gap-2">
+                                    <img src="https://flagcdn.com/w40/us.png" class="w-7 rounded shadow" alt="USA">
+                                    <span class="text-primary text-xs font-bold tracking-wider">PENNSYLVANIA</span>
+                                </div>
+                                <span class="text-yellow-400 text-sm">★★★★★</span>
+                            </div>
+
+                            <h3 class="text-white font-bold text-lg mb-3">
+                                Reliable Manufacturing Solutions
+                            </h3>
+
+                            <p class="text-gray-400 text-sm leading-7">
+                                "Our business is always looking for ways to improve
+                                manufacturing efficiency. Having access to a supplier
+                                with a broad selection of machinery and practical
+                                technical guidance is extremely valuable."
+                            </p>
+
+                            <div class="border-t border-gray-700 mt-5 pt-5 flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-green-500/20 flex items-center justify-center">
+                                    <i class="fas fa-warehouse text-green-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white text-sm font-semibold">
+                                        Woodworking Enterprise
+                                    </h4>
+                                    <p class="text-gray-500 text-xs">Pennsylvania, USA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6. Georgia -->
+                    <div class="testimonial-card flex-shrink-0 w-[320px] md:w-[360px]">
+                        <div
+                            class="h-full p-6 rounded-2xl bg-gradient-to-b from-gray-800/90 to-gray-900/90 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="flex items-center gap-2">
+                                    <img src="https://flagcdn.com/w40/us.png" class="w-7 rounded shadow" alt="USA">
+                                    <span class="text-primary text-xs font-bold tracking-wider">GEORGIA</span>
+                                </div>
+                                <span class="text-yellow-400 text-sm">★★★★★</span>
+                            </div>
+
+                            <h3 class="text-white font-bold text-lg mb-3">
+                                Great Attention to Customer Needs
+                            </h3>
+
+                            <p class="text-gray-400 text-sm leading-7">
+                                "Every manufacturing operation has different requirements.
+                                We appreciate a company that takes the time to understand
+                                those needs and explain available machinery options
+                                instead of offering a one-size-fits-all solution."
+                            </p>
+
+                            <div class="border-t border-gray-700 mt-5 pt-5 flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-pink-500/20 flex items-center justify-center">
+                                    <i class="fas fa-user text-pink-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white text-sm font-semibold">
+                                        Manufacturing Operations Manager
+                                    </h4>
+                                    <p class="text-gray-500 text-xs">Georgia, USA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 7. North Carolina -->
+                    <div class="testimonial-card flex-shrink-0 w-[320px] md:w-[360px]">
+                        <div
+                            class="h-full p-6 rounded-2xl bg-gradient-to-b from-gray-800/90 to-gray-900/90 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="flex items-center gap-2">
+                                    <img src="https://flagcdn.com/w40/us.png" class="w-7 rounded shadow" alt="USA">
+                                    <span class="text-primary text-xs font-bold tracking-wider">NORTH CAROLINA</span>
+                                </div>
+                                <span class="text-yellow-400 text-sm">★★★★★</span>
+                            </div>
+
+                            <h3 class="text-white font-bold text-lg mb-3">
+                                A Strong Focus on Training
+                            </h3>
+
+                            <p class="text-gray-400 text-sm leading-7">
+                                "Machinery investment goes beyond purchasing equipment.
+                                Understanding how to operate it effectively is equally
+                                important. AG Equipment's focus on education and
+                                training is an approach we appreciate."
+                            </p>
+
+                            <div class="border-t border-gray-700 mt-5 pt-5 flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-cyan-500/20 flex items-center justify-center">
+                                    <i class="fas fa-graduation-cap text-cyan-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white text-sm font-semibold">
+                                        Custom Cabinet Manufacturer
+                                    </h4>
+                                    <p class="text-gray-500 text-xs">North Carolina, USA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 8. Michigan -->
+                    <div class="testimonial-card flex-shrink-0 w-[320px] md:w-[360px]">
+                        <div
+                            class="h-full p-6 rounded-2xl bg-gradient-to-b from-gray-800/90 to-gray-900/90 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="flex items-center gap-2">
+                                    <img src="https://flagcdn.com/w40/us.png" class="w-7 rounded shadow" alt="USA">
+                                    <span class="text-primary text-xs font-bold tracking-wider">MICHIGAN</span>
+                                </div>
+                                <span class="text-yellow-400 text-sm">★★★★★</span>
+                            </div>
+
+                            <h3 class="text-white font-bold text-lg mb-3">
+                                Technology That Moves Business Forward
+                            </h3>
+
+                            <p class="text-gray-400 text-sm leading-7">
+                                "Modern production requires reliable technology and
+                                informed equipment decisions. AG Equipment offers
+                                access to machinery solutions that help manufacturers
+                                explore new possibilities for their operations."
+                            </p>
+
+                            <div class="border-t border-gray-700 mt-5 pt-5 flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-indigo-500/20 flex items-center justify-center">
+                                    <i class="fas fa-industry text-indigo-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white text-sm font-semibold">
+                                        Industrial Production Company
+                                    </h4>
+                                    <p class="text-gray-500 text-xs">Michigan, USA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 9. Colorado -->
+                    <div class="testimonial-card flex-shrink-0 w-[320px] md:w-[360px]">
+                        <div
+                            class="h-full p-6 rounded-2xl bg-gradient-to-b from-gray-800/90 to-gray-900/90 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="flex items-center gap-2">
+                                    <img src="https://flagcdn.com/w40/us.png" class="w-7 rounded shadow" alt="USA">
+                                    <span class="text-primary text-xs font-bold tracking-wider">COLORADO</span>
+                                </div>
+                                <span class="text-yellow-400 text-sm">★★★★★</span>
+                            </div>
+
+                            <h3 class="text-white font-bold text-lg mb-3">
+                                Helpful Product Knowledge
+                            </h3>
+
+                            <p class="text-gray-400 text-sm leading-7">
+                                "Choosing machinery can be a complex process.
+                                Having access to detailed product information and
+                                a team that understands different manufacturing
+                                applications makes the selection process easier."
+                            </p>
+
+                            <div class="border-t border-gray-700 mt-5 pt-5 flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-yellow-500/20 flex items-center justify-center">
+                                    <i class="fas fa-user text-yellow-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white text-sm font-semibold">
+                                        Independent Business Owner
+                                    </h4>
+                                    <p class="text-gray-500 text-xs">Colorado, USA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 10. Wisconsin -->
+                    <div class="testimonial-card flex-shrink-0 w-[320px] md:w-[360px]">
+                        <div
+                            class="h-full p-6 rounded-2xl bg-gradient-to-b from-gray-800/90 to-gray-900/90 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="flex items-center gap-2">
+                                    <img src="https://flagcdn.com/w40/us.png" class="w-7 rounded shadow" alt="USA">
+                                    <span class="text-primary text-xs font-bold tracking-wider">WISCONSIN</span>
+                                </div>
+                                <span class="text-yellow-400 text-sm">★★★★★</span>
+                            </div>
+
+                            <h3 class="text-white font-bold text-lg mb-3">
+                                A Resource for Growing Manufacturers
+                            </h3>
+
+                            <p class="text-gray-400 text-sm leading-7">
+                                "As manufacturing businesses grow, their equipment
+                                needs evolve. We appreciate having a machinery
+                                resource that understands production requirements
+                                and offers solutions for wood and advanced materials."
+                            </p>
+
+                            <div class="border-t border-gray-700 mt-5 pt-5 flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-red-500/20 flex items-center justify-center">
+                                    <i class="fas fa-building text-red-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white text-sm font-semibold">
+                                        Manufacturing Organisation
+                                    </h4>
+                                    <p class="text-gray-500 text-xs">Wisconsin, USA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
             </div>
+
+            <!-- Bottom CTA -->
+            <div class="text-center mt-14">
+                <p class="text-gray-400 mb-5">
+                    Looking for the right machinery for your business?
+                </p>
+
+                <a href="#contact"
+                    class="inline-flex items-center gap-3 px-7 py-3 bg-gradient-to-r from-primary to-blue-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/30 transition-all">
+                    <i class="fas fa-comments"></i>
+                    Talk to Our Team
+                    <i class="fas fa-arrow-right text-sm"></i>
+                </a>
+            </div>
+
         </div>
     </section>
 
-    <!-- About Blue Elephant CNC -->
+
+    <!-- About AG Equipment Company -->
     <section id="about" class="py-24 relative overflow-hidden">
         <div class="absolute inset-0 bg-gradient-to-b from-darker via-dark to-darker"></div>
 
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+                <!-- About Content -->
                 <div class="reveal">
-                    <span class="text-primary text-sm font-semibold tracking-wider uppercase">About us</span>
+                    <span class="text-primary text-sm font-semibold tracking-wider uppercase">
+                        About AG Equipment
+                    </span>
+
                     <h2 class="text-4xl md:text-5xl font-display font-bold mt-3 mb-8">
-                        AG Equipment <span class="text-gradient">CNC</span>
+                        Your Machinery Partner,
+                        <span class="text-gradient">Since 1985</span>
                     </h2>
 
                     <div class="space-y-6">
+
+                        <!-- Welcome -->
+                        <div>
+                            <h3 class="text-xl font-bold text-white mb-3">
+                                Welcome to AG Equipment Company, Inc.
+                            </h3>
+                            <p class="text-gray-400 text-sm leading-7">
+                                Your number one source for machinery and supply needs.
+                                We are dedicated to providing the very best CNC machinery
+                                and drill rigs, backed by a commitment to education,
+                                professional training, exceptional customer service,
+                                and reliable local support.
+                            </p>
+                        </div>
+
+                        <!-- Education -->
                         <div class="flex items-start gap-4">
                             <div
                                 class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-blue-600/20 flex items-center justify-center flex-shrink-0">
-                                <i class="fas fa-award text-primary"></i>
+                                <i class="fas fa-graduation-cap text-primary"></i>
                             </div>
                             <div>
-                                <h4 class="font-bold text-white mb-1">16+ Years of Experience</h4>
-                                <p class="text-gray-400 text-sm">Delivering high-quality CNC solutions with proven
-                                    expertise. Over 2,000 machines in operation worldwide.</p>
+                                <h4 class="font-bold text-white mb-1">
+                                    Education & Training
+                                </h4>
+                                <p class="text-gray-400 text-sm leading-6">
+                                    We believe in empowering our customers through
+                                    technology education, hands-on training, and
+                                    practical knowledge to get the most from their
+                                    machinery investments.
+                                </p>
                             </div>
                         </div>
 
+                        <!-- Customer Service -->
                         <div class="flex items-start gap-4">
                             <div
                                 class="w-12 h-12 rounded-xl bg-gradient-to-br from-secondary/20 to-orange-600/20 flex items-center justify-center flex-shrink-0">
-                                <i class="fas fa-industry text-secondary"></i>
+                                <i class="fas fa-headset text-secondary"></i>
                             </div>
                             <div>
-                                <h4 class="font-bold text-white mb-1">Smart Factory</h4>
-                                <p class="text-gray-400 text-sm">75,000m² facility with advanced technology and strict
-                                    quality control. Green manufacturing, harmony with Earth.</p>
+                                <h4 class="font-bold text-white mb-1">
+                                    Exceptional Customer Service
+                                </h4>
+                                <p class="text-gray-400 text-sm leading-6">
+                                    Our team is committed to providing dependable
+                                    assistance, personalized solutions, and ongoing
+                                    support to help businesses succeed.
+                                </p>
                             </div>
                         </div>
 
+                        <!-- Local Support -->
                         <div class="flex items-start gap-4">
                             <div
                                 class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-500/20 to-emerald-600/20 flex items-center justify-center flex-shrink-0">
-                                <i class="fas fa-tools text-green-400"></i>
+                                <i class="fas fa-location-dot text-green-400"></i>
                             </div>
                             <div>
-                                <h4 class="font-bold text-white mb-1">Expert Support</h4>
-                                <p class="text-gray-400 text-sm">24/7 tech support, training & full after-sales service.
-                                    Remote diagnostics and on-site maintenance.</p>
+                                <h4 class="font-bold text-white mb-1">
+                                    Reliable Local Support
+                                </h4>
+                                <p class="text-gray-400 text-sm leading-6">
+                                    Serving customers throughout the Heartland,
+                                    we provide accessible local support and
+                                    manufacturing solutions tailored to your needs.
+                                </p>
                             </div>
                         </div>
 
+                        <!-- History -->
                         <div class="flex items-start gap-4">
                             <div
                                 class="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500/20 to-violet-600/20 flex items-center justify-center flex-shrink-0">
-                                <i class="fas fa-globe text-purple-400"></i>
+                                <i class="fas fa-history text-purple-400"></i>
                             </div>
                             <div>
-                                <h4 class="font-bold text-white mb-1">Global Presence</h4>
-                                <p class="text-gray-400 text-sm">Exported to 180+ countries with fast delivery and
-                                    support. Technology-guarded production safety.</p>
+                                <h4 class="font-bold text-white mb-1">
+                                    A Legacy Since 1985
+                                </h4>
+                                <p class="text-gray-400 text-sm leading-6">
+                                    Founded by James Lukey as Wood Werks Supply Inc.
+                                    in Wauconda, Illinois, our company has grown
+                                    into a recognized machinery solutions provider
+                                    serving the Midwest region.
+                                </p>
                             </div>
                         </div>
+
                     </div>
 
+                    <!-- About History -->
+                    <div class="mt-8 border-l-2 border-primary pl-5">
+                        <h4 class="text-white font-bold mb-2">
+                            Our History & Vision
+                        </h4>
+                        <p class="text-gray-400 text-sm leading-7">
+                            What began with a passion for helping manufacturers
+                            grow and remain competitive through advanced technology
+                            has evolved into AG Equipment Machinery. Today, we
+                            continue that vision by supplying innovative solutions
+                            for wood and advanced materials industries.
+                        </p>
+                    </div>
+
+                    <!-- Technology Center -->
+                    <div class="mt-6">
+                        <h4 class="text-white font-bold mb-2">
+                            Visit Our Technology Center
+                        </h4>
+                        <p class="text-gray-400 text-sm leading-7">
+                            Join us for educational events and technology-focused
+                            experiences throughout the year. Discover innovative
+                            machinery, learn new techniques, and explore solutions
+                            that can help move your business forward.
+                        </p>
+                    </div>
+
+                    <!-- CTA -->
                     <a href="#contact"
                         class="inline-flex items-center gap-2 mt-8 px-6 py-3 bg-gradient-to-r from-primary to-blue-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/30 transition-all glow">
                         <i class="fas fa-phone"></i>
-                        Contact us now
+                        Contact Our Team
+                        <i class="fas fa-arrow-right text-sm"></i>
                     </a>
                 </div>
 
+                <!-- About Image -->
                 <div class="relative reveal">
                     <div class="relative rounded-2xl overflow-hidden">
-                        <img src="../static/images/baner.jpeg" alt="Blue Elephant Factory"
+                        <img src="../static/images/baner.jpeg"
+                            alt="AG Equipment Company CNC Machinery and Manufacturing Solutions"
                             class="w-full h-[500px] object-cover">
+
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent">
                         </div>
+
                         <div class="absolute bottom-0 left-0 right-0 p-8">
-                            <div class="text-5xl font-display font-bold text-white mb-2">AG Equipment</div>
-                            <div class="text-2xl text-primary">CNC</div>
-                            <div class="text-lg text-gray-300 mt-2">15th Anniversary Special Work</div>
-                        </div>
-                        <div class="absolute inset-0 flex items-center justify-center">
-                            <div
-                                class="play-btn w-16 h-16 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center border-2 border-white/50 cursor-pointer">
-                                <i class="fas fa-play text-white text-xl ml-1"></i>
+                            <div class="text-5xl font-display font-bold text-white mb-2">
+                                AG Equipment
+                            </div>
+                            <div class="text-2xl text-primary font-semibold">
+                                Company, Inc.
+                            </div>
+                            <div class="text-lg text-gray-300 mt-2">
+                                Machinery Solutions Since 1985
                             </div>
                         </div>
                     </div>
+
+                    <!-- Established Badge -->
+                    <div
+                        class="absolute -bottom-6 -left-6 bg-gradient-to-br from-primary to-blue-700 p-6 rounded-2xl shadow-xl">
+                        <div class="text-4xl font-display font-bold text-white">
+                            1985
+                        </div>
+                        <div class="text-sm text-white/90 font-medium">
+                            Established
+                        </div>
+                    </div>
                 </div>
+
             </div>
         </div>
     </section>
+
 
     <!-- Visit Our Advanced Manufacturing Facility - Masonry Grid -->
     <section id="facility" class="py-24 relative overflow-hidden">
@@ -2813,7 +3248,7 @@
                             class="manufacturing-img w-full h-56 object-cover rounded-2xl">
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                            <span class="text-white font-semibold">Factory Exterior</span>
+                            <!-- <span class="text-white font-semibold">Factory Exterior</span> -->
                         </div>
                     </div>
                 </div>
@@ -2824,7 +3259,7 @@
                             class="manufacturing-img w-full h-48 object-cover rounded-2xl">
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                            <span class="text-white font-semibold">Production Line</span>
+                            <!-- <span class="text-white font-semibold">Production Line</span> -->
                         </div>
                     </div>
                 </div>
@@ -2835,7 +3270,7 @@
                             class="manufacturing-img w-full h-64 object-cover rounded-2xl">
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                            <span class="text-white font-semibold">Assembly Workshop</span>
+                            <!-- <span class="text-white font-semibold">Assembly Workshop</span> -->
                         </div>
                     </div>
                 </div>
@@ -2846,7 +3281,7 @@
                             class="manufacturing-img w-full h-52 object-cover rounded-2xl">
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                            <span class="text-white font-semibold">Quality Control</span>
+                            <!-- <span class="text-white font-semibold">Quality Control</span> -->
                         </div>
                     </div>
                 </div>
@@ -2857,7 +3292,7 @@
                             class="manufacturing-img w-full h-44 object-cover rounded-2xl">
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                            <span class="text-white font-semibold">R&D Center</span>
+                            <!-- <span class="text-white font-semibold">R&D Center</span> -->
                         </div>
                     </div>
                 </div>
@@ -2868,7 +3303,7 @@
                             class="manufacturing-img w-full h-60 object-cover rounded-2xl">
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                            <span class="text-white font-semibold">Warehouse</span>
+                            <!-- <span class="text-white font-semibold">Warehouse</span> -->
                         </div>
                     </div>
                 </div>
@@ -2879,7 +3314,7 @@
                             class="manufacturing-img w-full h-50 object-cover rounded-2xl">
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                            <span class="text-white font-semibold">Testing Area</span>
+                            <!-- <span class="text-white font-semibold">Testing Area</span> -->
                         </div>
                     </div>
                 </div>
@@ -2890,7 +3325,7 @@
                             class="manufacturing-img w-full h-60 object-cover rounded-2xl">
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                            <span class="text-white font-semibold">Our Team</span>
+                            <!-- <span class="text-white font-semibold">Our Team</span> -->
                         </div>
                     </div>
                 </div>
@@ -2901,7 +3336,7 @@
                             class="manufacturing-img w-full h-60 object-cover rounded-2xl">
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                            <span class="text-white font-semibold">Our Team</span>
+                            <!-- <span class="text-white font-semibold">Our Team</span> -->
                         </div>
                     </div>
                 </div>
@@ -3711,6 +4146,7 @@
             track.dataset.cloned = "true";
         });
     </script>
+
 </body>
 
 </html>
