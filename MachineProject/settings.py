@@ -56,9 +56,9 @@ INSTALLED_APPS = [
 ]
 
 CLOUDINARY_STORAGE = {
-    'CLOUD_NAME': os.environ.get('CLOUDINARY_CLOUD_NAME'),
-    'API_KEY': os.environ.get('CLOUDINARY_API_KEY'),
-    'API_SECRET': os.environ.get('CLOUDINARY_API_SECRET'),
+    'CLOUD_NAME': os.environ.get('CLOUDINARY_CLOUD_NAME' , 'djovn7g8q'),
+    'API_KEY': os.environ.get('CLOUDINARY_API_KEY', '793158267527214'),
+    'API_SECRET': os.environ.get('CLOUDINARY_API_SECRET', '-1lW34khvqYRImNxxo4wmeRNYzM'),
 }
 
 MIDDLEWARE = [
@@ -192,13 +192,13 @@ ADMIN_EMAIL = EMAIL_HOST_USER
 
 # Authentication and session settings
 
-LOGIN_URL = '/admin'
+# LOGIN_URL = '/admin'
 # LOGIN_REDIRECT_URL = '/admin/'
-LOGOUT_REDIRECT_URL = '/admin'
+# LOGOUT_REDIRECT_URL = '/admin'
 
-SESSION_ENGINE = 'django.contrib.sessions.backends.db'
-SESSION_COOKIE_AGE = 1209600  # 2 weeks
-SESSION_SAVE_EVERY_REQUEST = True
+# SESSION_ENGINE = 'django.contrib.sessions.backends.db'
+# SESSION_COOKIE_AGE = 1209600  
+# SESSION_SAVE_EVERY_REQUEST = True
 
-SESSION_COOKIE_HTTPONLY = True
-CSRF_COOKIE_HTTPONLY = True
+# SESSION_COOKIE_HTTPONLY = True
+# CSRF_COOKIE_HTTPONLY = True
