@@ -1,17 +1,99 @@
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ product.name }} | AGequipments</title>
+
+    <!-- Dynamic SEO Title -->
+    <title>
+        {{ product.model|default:product.sku }} - {{ product.name }} | AG Equipment Company
+    </title>
+
+    <!-- Dynamic Meta Description -->
+    <meta name="description"
+        content="{{ product.description|striptags|truncatechars:155 }}">
+
+    <!-- Product Keywords -->
+    <meta name="keywords"
+        content="{{ product.model }}, {{ product.sku }}, {{ product.name }}, {{ product.category }}, industrial machinery, AG Equipment Company">
+
+    <!-- Search Engine Instructions -->
+    <meta name="robots" content="index, follow, max-image-preview:large">
+
+    <!-- Canonical URL: current product page without query parameters -->
+    <link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="product">
+    <meta property="og:site_name" content="AG Equipment Company, Inc.">
+
+    <meta property="og:title"
+        content="{{ product.model|default:product.sku }} - {{ product.name }} | AG Equipment">
+
+    <meta property="og:description"
+        content="{{ product.description|striptags|truncatechars:200 }}">
+
+    <meta property="og:url"
+        content="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+
+    <meta property="og:image"
+        content="{{ request.scheme }}://{{ request.get_host }}{% static product.image %}">
+
+    <meta property="og:image:alt"
+        content="{{ product.name }} - {{ product.model }}">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="twitter:title"
+        content="{{ product.model }} - {{ product.name }}">
+
+    <meta name="twitter:description"
+        content="{{ product.description|striptags|truncatechars:200 }}">
+
+    <meta name="twitter:image"
+        content="{{ request.scheme }}://{{ request.get_host }}{% static product.image %}">
+
+    <!-- Product Structured Data for Google -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org/",
+        "@type": "Product",
+        "name": "{{ product.name|escapejs }}",
+        "model": "{{ product.model|default:product.sku|escapejs }}",
+        "sku": "{{ product.sku|default:product.model|escapejs }}",
+        "description": "{{ product.description|striptags|escapejs }}",
+        "category": "{{ product.category|escapejs }}",
+        "image": [
+            "{{ request.scheme }}://{{ request.get_host }}{% static product.image %}"
+        ],
+        "brand": {
+            "@type": "Brand",
+            "name": "AG Equipment"
+        },
+        "manufacturer": {
+            "@type": "Organization",
+            "name": "AG Equipment Company, Inc."
+        },
+        "url": "{{ request.scheme }}://{{ request.get_host }}{{ request.path }}"
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Keep your existing Tailwind configuration and CSS below -->
+     <script>
         tailwind.config = {
             theme: {
                 extend: {
@@ -95,7 +177,7 @@
             background: rgba(255, 255, 255, 0.03);
         }
     </style>
-    <base target="_blank">
+   
 </head>
 
 <body class="bg-darker text-white font-sans overflow-x-hidden">
