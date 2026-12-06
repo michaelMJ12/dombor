@@ -31,6 +31,7 @@ SECRET_KEY = os.environ.get('SECRET_KEY', 'django-insecure-*_pwr8odnf1*o^#d$m(x8
 DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 # DEBUG = True
 
+
 ALLOWED_HOSTS = [
     "agequipments.com",
     "www.agequipments.com",
@@ -39,7 +40,9 @@ ALLOWED_HOSTS = [
     "www.domborglobalmachine.com",
     "127.0.0.1",
     "localhost",
+    ".vercel.app",
 ]
+
 
 CSRF_TRUSTED_ORIGINS = [
     "https://agequipments.com",
