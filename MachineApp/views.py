@@ -5,6 +5,8 @@ from django.http import HttpResponse, JsonResponse
 
 from MachineApp.services.email_service import QuoteEmailService
 from .models import Quote, Video
+import json
+from django.templatetags.static import static
 
 # Create your views here.
 
@@ -2411,12 +2413,29 @@ def product_detail(request, slug):
             'features': product.get('standard_equipment', []),
         }
 
+        image_url = request.build_absolute_uri(static(product_data.get('image', '')))
+        product_schema = {
+             "@context": "https://schema.org",
+             "@type": "Product",
+             "name": product_data.get("name"),
+             "image": [image_url],
+             "description": product_data.get("description"),
+             "sku": product_data.get("sku") or slug.upper(),
+             "mpn": product_data.get("model"),
+             "brand": {
+                  "@type": "Brand",
+                  "name": "AG Equipment"
+                  }
+        }
+        product_schema_json = json.dumps(product_schema).replace("<", "\\u003C")
+
         return render(
             request,
             'details.html',
             {
                 'product': product_data,
                 'slug': slug,
+                'product_schema_json': product_schema_json,
             }
         )
 
