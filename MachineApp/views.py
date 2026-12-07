@@ -406,6 +406,7 @@ PRODUCTS = {
     'category': 'Sliding Table Saw',
     'badge': 'SLIDING TABLE SAW',
     'image': 'images/baby3.jpeg',
+
     'sku': 'AG-SCMSI400',
 
     'description': (
@@ -689,7 +690,7 @@ PRODUCTS = {
 },
 
 
-'agscm-f410tp': {
+'ag-nova-f410-xylent-jointer': {
     'name': 'AG Nova F 410 Xylent Jointer',
     'model': 'AGSCM-F410TP',
     'sku': 'AGSCM-F410TP',
@@ -952,7 +953,7 @@ PRODUCTS = {
 
 
 
-'ag2-115': {
+'ag-115': {
     'name': 'AG Industrial Panel Saw AG2',
     'model': 'AG2 115 / AG2 130',
     'category': 'Industrial Panel Saw',
@@ -1812,7 +1813,7 @@ PRODUCTS = {
 
 'ag-ek200': {
     'name': 'AGequipment EK200 Drilling Rig',
-    'model': 'AG-EK200',
+    'model': 'AG EK200',
     'category': 'Heavy-Duty Drilling Rig',
     'badge': 'HEAVY-DUTY DRILLING RIG',
     'image': 'images/baby12.jpeg',
@@ -2090,7 +2091,7 @@ PRODUCTS = {
 
 'ag-ek90m': {
     'name': 'AG-EK90M Drilling Rig',
-    'model': 'AG-EK90M',
+    'model': 'AG EK90M',
     'category': 'Heavy-Duty Drilling Rig',
     'badge': 'HEAVY-DUTY DRILLING RIG',
     'image': 'images/baby15.jpeg',
@@ -2178,7 +2179,7 @@ PRODUCTS = {
 
 'ag-ek240': {
     'name': 'AG-EK240 Drilling Rig',
-    'model': 'AG-EK240',
+    'model': 'AG EK240',
     'category': 'Heavy-Duty Drilling Rig',
     'badge': 'HEAVY-DUTY DRILLING RIG',
     'image': 'images/baby16.jpeg',
