@@ -400,7 +400,7 @@ PRODUCTS = {
 
 
 
-'ag-scmsi400': {
+'ag-sliding-table-saw': {
     'name': 'AG Sliding Table Saw',
     'model': 'AG-SCMSI400',
     'category': 'Sliding Table Saw',
