@@ -1,9 +1,6 @@
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
-<script type="application/ld+json">
-    {{ product_schema_json|safe }}
-</script>
 
 <head>
     <meta charset="UTF-8">
@@ -50,15 +47,19 @@
 
     <meta name="twitter:image" content="{{ request.scheme }}://{{ request.get_host }}{% static product.image %}">
 
-    <meta property="og:type" content="product">
+    <!-- <meta property="og:type" content="product">
     <meta property="og:title" content="{{ product.name }} | AG Equipment">
     <meta property="og:description" content="{{ product.description|striptags|truncatechars:200 }}">
     <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static product.image %}">
     <meta property="og:url" content="{{ request.build_absolute_uri }}">
-    <meta property="og:site_name" content="AG Equipment">
+    <meta property="og:site_name" content="AG Equipment"> -->
+
+    <script type="application/ld+json">
+    {{ product_schema_json|safe }}
+    </script>
 
     <!-- Product Structured Data for Google -->
-    <script type="application/ld+json">
+    <!-- <script type="application/ld+json">
     {
         "@context": "https://schema.org/",
         "@type": "Product",
@@ -80,7 +81,7 @@
         },
         "url": "{{ request.scheme }}://{{ request.get_host }}{{ request.path }}"
     }
-    </script>
+    </script> -->
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
