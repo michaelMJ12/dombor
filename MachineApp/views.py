@@ -105,7 +105,7 @@ from django.http import Http404
 
 
 PRODUCTS = {
-    'tf130': {
+    'ag-class-tf130': {
         'name': 'AG Class TF130 Fixed Spindle Shaper',
         'model': 'AG CLASS TF130',
         'category': 'Fixed Spindle Shaper',
@@ -244,7 +244,7 @@ PRODUCTS = {
     },
 
 
-'industrial-cabinet-saw': {
+'ics32230-tgi321': {
     'name': 'AGequipment Industrial Cabinet Saw',
     'model': 'ICS32230-TGI321',
     'category': 'Industrial Cabinet Saw',
@@ -400,13 +400,12 @@ PRODUCTS = {
 
 
 
-'ag-sliding-table-saw': {
+'ag-scmsi400': {
     'name': 'AG Sliding Table Saw',
     'model': 'AG-SCMSI400',
     'category': 'Sliding Table Saw',
     'badge': 'SLIDING TABLE SAW',
     'image': 'images/baby3.jpeg',
-
     'sku': 'AG-SCMSI400',
 
     'description': (
@@ -583,7 +582,7 @@ PRODUCTS = {
 },
 
 
-'ag-bandsaw-18': {
+'agws-18sfx': {
     'name': 'AG Equipment 18" Bandsaw',
     'model': 'AGWS-18SFX',
     'sku': 'AG1-549',
@@ -690,7 +689,7 @@ PRODUCTS = {
 },
 
 
-'ag-nova-f410-xylent-jointer': {
+'agscm-f410tp': {
     'name': 'AG Nova F 410 Xylent Jointer',
     'model': 'AGSCM-F410TP',
     'sku': 'AGSCM-F410TP',
@@ -805,7 +804,7 @@ PRODUCTS = {
 
 'ag-balestrini-power': {
     'name': 'AG Balestrini Power Machining Centre',
-    'model': 'Balestrini Power',
+    'model': 'AG Balestrini Power',
     'category': 'Woodworking Machining Centre',
     'badge': 'COMPACT MACHINING CENTRE',
     'image': 'images/baby6.jpeg',
@@ -953,7 +952,7 @@ PRODUCTS = {
 
 
 
-'ag-industrial-panel-saw-ag2': {
+'ag2-115': {
     'name': 'AG Industrial Panel Saw AG2',
     'model': 'AG2 115 / AG2 130',
     'category': 'Industrial Panel Saw',
@@ -1208,7 +1207,7 @@ PRODUCTS = {
 },
 
 
-'ag-ek90-multipurpose-drilling-rig': {
+'ag-ek90': {
     'name': 'AG-EK90 Multipurpose Drilling Rig',
     'model': 'AG-EK90',
     'category': 'Multipurpose Drilling Rig',
@@ -1436,7 +1435,7 @@ PRODUCTS = {
     ),
 },
 
-'ag-cr18-micropile-drilling-rig': {
+'ag-cr18': {
     'name': 'AG-CR18 Micropile Drilling Rig',
     'model': 'AG-CR18',
     'category': 'Micropile Drilling Rig',
@@ -1653,7 +1652,7 @@ PRODUCTS = {
 },
 
 
-'ag-cr25-micropile-drilling-rig': {
+'ag-cr25': {
     'name': 'AG-CR25 Micropile Drilling Rig',
     'model': 'AG-CR25',
     'category': 'Micropile Drilling Rig',
@@ -1811,9 +1810,9 @@ PRODUCTS = {
 
 
 
-'ag-ek200-drilling-rig': {
+'ag-ek200': {
     'name': 'AGequipment EK200 Drilling Rig',
-    'model': 'EK200',
+    'model': 'AG-EK200',
     'category': 'Heavy-Duty Drilling Rig',
     'badge': 'HEAVY-DUTY DRILLING RIG',
     'image': 'images/baby12.jpeg',
@@ -1962,7 +1961,7 @@ PRODUCTS = {
 
 
 
-'ag-ek160usm-drilling-rig': {
+'ag-ek160usm': {
     'name': 'AG-EK160USM Drilling Rig',
     'model': 'AG-EK160USM',
     'category': 'Heavy-Duty Drilling Rig',
@@ -2089,7 +2088,7 @@ PRODUCTS = {
 },
 
 
-'ag-ek90m-drilling-rig': {
+'ag-ek90m': {
     'name': 'AG-EK90M Drilling Rig',
     'model': 'AG-EK90M',
     'category': 'Heavy-Duty Drilling Rig',
@@ -2177,7 +2176,7 @@ PRODUCTS = {
     ),
 },
 
-'ag-ek240-drilling-rig': {
+'ag-ek240': {
     'name': 'AG-EK240 Drilling Rig',
     'model': 'AG-EK240',
     'category': 'Heavy-Duty Drilling Rig',
@@ -2269,7 +2268,7 @@ PRODUCTS = {
 },
 
 
-'ag-celaschi-p30-double-end-tenoner': {
+'ag-p30': {
     'name': 'AG Celaschi P30 Automatic Double-End Tenoner',
     'model': 'AG-P30',
     'category': 'Industrial Woodworking Machine',
