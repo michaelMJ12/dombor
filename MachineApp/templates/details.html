@@ -1,6 +1,7 @@
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,8 +12,7 @@
     </title>
 
     <!-- Dynamic Meta Description -->
-    <meta name="description"
-        content="{{ product.description|striptags|truncatechars:155 }}">
+    <meta name="description" content="{{ product.description|striptags|truncatechars:155 }}">
 
     <!-- Product Keywords -->
     <meta name="keywords"
@@ -28,32 +28,24 @@
     <meta property="og:type" content="product">
     <meta property="og:site_name" content="AG Equipment Company, Inc.">
 
-    <meta property="og:title"
-        content="{{ product.model|default:product.sku }} - {{ product.name }} | AG Equipment">
+    <meta property="og:title" content="{{ product.model|default:product.sku }} - {{ product.name }} | AG Equipment">
 
-    <meta property="og:description"
-        content="{{ product.description|striptags|truncatechars:200 }}">
+    <meta property="og:description" content="{{ product.description|striptags|truncatechars:200 }}">
 
-    <meta property="og:url"
-        content="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+    <meta property="og:url" content="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
 
-    <meta property="og:image"
-        content="{{ request.scheme }}://{{ request.get_host }}{% static product.image %}">
+    <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static product.image %}">
 
-    <meta property="og:image:alt"
-        content="{{ product.name }} - {{ product.model }}">
+    <meta property="og:image:alt" content="{{ product.name }} - {{ product.model }}">
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image">
 
-    <meta name="twitter:title"
-        content="{{ product.model }} - {{ product.name }}">
+    <meta name="twitter:title" content="{{ product.model }} - {{ product.name }}">
 
-    <meta name="twitter:description"
-        content="{{ product.description|striptags|truncatechars:200 }}">
+    <meta name="twitter:description" content="{{ product.description|striptags|truncatechars:200 }}">
 
-    <meta name="twitter:image"
-        content="{{ request.scheme }}://{{ request.get_host }}{% static product.image %}">
+    <meta name="twitter:image" content="{{ request.scheme }}://{{ request.get_host }}{% static product.image %}">
 
     <!-- Product Structured Data for Google -->
     <script type="application/ld+json">
@@ -89,11 +81,10 @@
         rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <!-- Keep your existing Tailwind configuration and CSS below -->
-     <script>
+    <script>
         tailwind.config = {
             theme: {
                 extend: {
@@ -177,7 +168,7 @@
             background: rgba(255, 255, 255, 0.03);
         }
     </style>
-   
+
 </head>
 
 <body class="bg-darker text-white font-sans overflow-x-hidden">
@@ -188,7 +179,7 @@
             <div class="flex items-center justify-between h-20">
                 <a href="{% url 'home' %}" class="flex items-center gap-3 group">
                     <div class="w-25 h-12 flex-shrink-0 flex items-center justify-center">
-                        <img src="../static/images/logo2.jpeg" alt="AG Equipment Logo"
+                        <img src="{% static 'images/logo2.jpeg' %}" alt="AG"
                             class="w-25 h-12 object-contain rounded-full">
                     </div>
                     <!-- <div>

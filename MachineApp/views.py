@@ -2396,7 +2396,18 @@ def product_detail(request, slug):
 
         product_data = {
             **product,
+
+            # Ensure SKU is always available in the template
+            'sku': (
+                product.get('sku')
+                or product.get('model')
+                or slug.upper()
+            ),
+
+            # Flatten specification groups
             'specs': specs,
+
+            # Standard equipment displayed as features
             'features': product.get('standard_equipment', []),
         }
 
@@ -2409,9 +2420,11 @@ def product_detail(request, slug):
             }
         )
 
-    except Exception:
-        logger.exception("Product detail error for slug: %s", slug)
+    except Http404:
         raise
 
-
-        
+    except Exception:
+        logger.exception(
+            "Product detail error for slug: %s", slug
+        )
+        raise

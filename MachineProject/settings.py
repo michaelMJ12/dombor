@@ -35,9 +35,6 @@ DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 ALLOWED_HOSTS = [
     "agequipments.com",
     "www.agequipments.com",
-    "domborglobalmachine.onrender.com",
-    "domborglobalmachine.com",
-    "www.domborglobalmachine.com",
     "127.0.0.1",
     "localhost",
     ".vercel.app",
@@ -47,9 +44,6 @@ ALLOWED_HOSTS = [
 CSRF_TRUSTED_ORIGINS = [
     "https://agequipments.com",
     "https://www.agequipments.com",
-    "https://domborglobalmachine.onrender.com",
-    "https://domborglobalmachine.com",
-    "https://www.domborglobalmachine.com",
 ]
 
 
