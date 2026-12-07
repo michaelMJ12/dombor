@@ -2430,7 +2430,7 @@ def product_detail(request, slug):
                  "@type": "Offer",
                  "url": request.build_absolute_uri(),
                  "priceCurrency": "USD",
-                 "price": "ACTUAL_PRODUCT_PRICE",
+                 "price": "0.0",
                  "availability": "https://schema.org/InStock",
                  "itemCondition": "https://schema.org/NewCondition"
               }     
