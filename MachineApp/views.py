@@ -2425,7 +2425,15 @@ def product_detail(request, slug):
              "brand": {
                   "@type": "Brand",
                   "name": "AG Equipment"
-                  }
+                  },
+             "offers": {
+                 "@type": "Offer",
+                 "url": request.build_absolute_uri(),
+                 "priceCurrency": "USD",
+                 "price": "",
+                 "availability": "https://schema.org/InStock",
+                 "itemCondition": "https://schema.org/NewCondition"
+              }     
         }
         product_schema_json = json.dumps(product_schema).replace("<", "\\u003C")
 
