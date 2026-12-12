@@ -5,6 +5,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <!-- Website Favicon -->
+    <link rel="icon" type="image/png" href="../static/images/logo1.png">
+    <link rel="shortcut icon" type="image/png" href="../static/images/logo1.png">
+    <link rel="apple-touch-icon" href="../static/images/logo1.png">
     <title>About Us - AGequipments</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link
@@ -196,6 +200,444 @@
         }
     </style>
 <!-- <base target="_blank"> -->
+
+ <style>
+        .testimonial-slider {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+
+            -webkit-mask-image: linear-gradient(to right,
+                    transparent,
+                    black 4%,
+                    black 96%,
+                    transparent);
+
+            mask-image: linear-gradient(to right,
+                    transparent,
+                    black 4%,
+                    black 96%,
+                    transparent);
+        }
+
+        .testimonial-track {
+            width: max-content;
+            display: flex;
+            align-items: stretch;
+            gap: 24px;
+            animation: testimonialScroll 65s linear infinite;
+            will-change: transform;
+        }
+
+        .testimonial-card {
+            white-space: normal;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .testimonial-card>div {
+            height: 100%;
+        }
+
+        .testimonial-slider:hover .testimonial-track {
+            animation-play-state: paused;
+        }
+
+        @keyframes testimonialScroll {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .testimonial-track {
+                gap: 16px;
+                animation-duration: 50s;
+            }
+
+            .testimonial-slider {
+                -webkit-mask-image: linear-gradient(to right,
+                        transparent,
+                        black 2%,
+                        black 98%,
+                        transparent);
+
+                mask-image: linear-gradient(to right,
+                        transparent,
+                        black 2%,
+                        black 98%,
+                        transparent);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .testimonial-track {
+                animation: none;
+                transform: none;
+            }
+        }
+    </style>
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #0ea5e9;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0284c7;
+        }
+
+        .hero-slider {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .hero-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out, transform 8s ease-out;
+            transform: scale(1.1);
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .hero-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .masonry-grid {
+            column-count: 3;
+            column-gap: 1.5rem;
+        }
+
+        @media (max-width: 1024px) {
+            .masonry-grid {
+                column-count: 2;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .masonry-grid {
+                column-count: 1;
+            }
+        }
+
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 1.5rem;
+        }
+
+        /* .infinite-track {
+            display: flex;
+            width: max-content;
+        }
+
+        .infinite-track:hover {
+            animation-play-state: paused;
+        } */
+
+
+        /* INFINITE PRODUCT SLIDER */
+        .infinite-track {
+            display: flex;
+            flex-wrap: nowrap;
+            width: max-content;
+            gap: 0;
+            will-change: transform;
+            animation: product-slide 55s linear infinite;
+        }
+
+        /* Keep every product card at its original width */
+        .infinite-track>* {
+            flex: 0 0 auto;
+        }
+
+        /* Pause when the mouse hovers over the slider */
+        .infinite-track:hover {
+            animation-play-state: paused;
+        }
+
+        /* Continuous scrolling */
+        @keyframes product-slide {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* Slightly faster on mobile */
+        @media (max-width: 768px) {
+            .infinite-track {
+                animation-duration: 40s;
+            }
+        }
+
+        /* Respect users who prefer reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            .infinite-track {
+                animation: none;
+                overflow-x: auto;
+            }
+        }
+
+        .customer-card {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            transform-style: preserve-3d;
+        }
+
+        .customer-card:hover {
+            transform: translateY(-15px) scale(1.05);
+            z-index: 50;
+            box-shadow: 0 25px 50px -12px rgba(14, 165, 233, 0.25);
+        }
+
+        .glass {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glass-light {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glow {
+            box-shadow: 0 0 20px rgba(14, 165, 233, 0.3), 0 0 40px rgba(14, 165, 233, 0.1);
+        }
+
+        .glow-orange {
+            box-shadow: 0 0 20px rgba(249, 115, 22, 0.3), 0 0 40px rgba(249, 115, 22, 0.1);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #0ea5e9, #f97316);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        #particles-canvas {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #0ea5e9, #f97316);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .product-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-card:hover .product-img {
+            transform: scale(1.05);
+        }
+
+        .feature-card {
+            transition: all 0.4s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(14, 165, 233, 0.5);
+        }
+
+        .manufacturing-img {
+            transition: all 0.5s ease;
+            filter: grayscale(30%);
+        }
+
+        .manufacturing-img:hover {
+            filter: grayscale(0%);
+            transform: scale(1.05);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .whatsapp-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .play-btn {
+            transition: all 0.3s ease;
+        }
+
+        .play-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 30px rgba(14, 165, 233, 0.5);
+        }
+
+        .progress-bar {
+            height: 3px;
+            background: linear-gradient(90deg, #0ea5e9, #f97316);
+            width: 0%;
+            transition: width 0.1s linear;
+        }
+
+        .modal-overlay {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            transform: scale(0.9) translateY(20px);
+            transition: all 0.3s ease;
+        }
+
+        .modal-overlay.active .modal-content {
+            transform: scale(1) translateY(0);
+        }
+    </style>
+    <!-- <base target="_blank"> -->
+    <style>
+        .video-card {
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+
+        /* ACTIVE (PLAYING) STATE */
+        .video-card.active-card {
+            transform: scale(1.08) !important;
+            z-index: 50;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        /* OPTIONAL: pause animation container if using marquee/slider */
+        .paused-slider {
+            animation-play-state: paused !important;
+        }
+
+
+        /* HERO SLIDER */
+        #home.hero-slider {
+            position: relative;
+            width: 100%;
+            min-height: 700px;
+            overflow: hidden;
+        }
+
+        /* Individual slides */
+        .hero-slide {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            z-index: 0;
+            transition: opacity 1s ease, visibility 1s ease;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            z-index: 2;
+        }
+
+        /* Background image */
+        .hero-slide>img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Hero text animation */
+        .hero-slide .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition:
+                opacity 0.7s ease,
+                transform 0.7s ease;
+        }
+
+        .hero-slide .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Particle canvas */
+        #particles-canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        /* Responsive height */
+        @media (max-width: 768px) {
+            #home.hero-slider {
+                min-height: 750px;
+            }
+        }
+    </style>
 </head>
 
 <body class="bg-darker text-white font-sans overflow-x-hidden">
@@ -305,60 +747,191 @@
         </div>
     </section>
 
-    <!-- Our Story -->
-    <section id="story" class="py-24 relative overflow-hidden">
+   <!-- About AG Equipment Company -->
+    <section id="about" class="py-24 relative overflow-hidden">
         <div class="absolute inset-0 bg-gradient-to-b from-darker via-dark to-darker"></div>
-        <div class="absolute top-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
-        <div class="absolute bottom-0 right-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl"></div>
 
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+                <!-- About Content -->
                 <div class="reveal">
-                    <span class="text-primary text-sm font-semibold tracking-wider uppercase">Our Story</span>
+                    <span class="text-primary text-sm font-semibold tracking-wider uppercase">
+                        About AG Equipment
+                    </span>
+
                     <h2 class="text-4xl md:text-5xl font-display font-bold mt-3 mb-8">
-                        Building <span class="text-gradient">Precision</span><br>Since 2010
+                        Your Machinery Partner,
+                        <span class="text-gradient">Since 1985</span>
                     </h2>
-                    <div class="space-y-6 text-gray-400">
-                        <p class="leading-relaxed">
-                            AG Equipment was founded with a simple mission: to provide furniture manufacturers with cutting-edge beam saw technology that combines precision, speed, and reliability. What started as a small workshop in USA, has grown into a global enterprise serving over 9,000 customers across 80+ countries.
-                        </p>
-                        <p class="leading-relaxed">
-                            Our 75,000 square meter smart factory is equipped with advanced automation and strict quality control systems. Every machine that leaves our facility undergoes rigorous testing to ensure it meets our exacting standards for cutting accuracy of plusmn;0.1mm.
-                        </p>
-                        <p class="leading-relaxed">
-                            We believe in green manufacturing and harmony with Earth. Our production processes are designed to minimize waste and environmental impact, while maximizing efficiency and output for our customers.
+
+                    <div class="space-y-6">
+
+                        <!-- Welcome -->
+                        <div>
+                            <h3 class="text-xl font-bold text-white mb-3">
+                                Welcome to AG Equipment Company, Inc.
+                            </h3>
+                            <p class="text-gray-400 text-sm leading-7">
+                                Your number one source for machinery and supply needs.
+                                We are dedicated to providing the very best CNC machinery
+                                and drill rigs, backed by a commitment to education,
+                                professional training, exceptional customer service,
+                                and reliable local support.
+                            </p>
+                        </div>
+
+                        <!-- Education -->
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-blue-600/20 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-graduation-cap text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white mb-1">
+                                    Education & Training
+                                </h4>
+                                <p class="text-gray-400 text-sm leading-6">
+                                    We believe in empowering our customers through
+                                    technology education, hands-on training, and
+                                    practical knowledge to get the most from their
+                                    machinery investments.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Customer Service -->
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-gradient-to-br from-secondary/20 to-orange-600/20 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-headset text-secondary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white mb-1">
+                                    Exceptional Customer Service
+                                </h4>
+                                <p class="text-gray-400 text-sm leading-6">
+                                    Our team is committed to providing dependable
+                                    assistance, personalized solutions, and ongoing
+                                    support to help businesses succeed.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Local Support -->
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-500/20 to-emerald-600/20 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-location-dot text-green-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white mb-1">
+                                    Reliable Local Support
+                                </h4>
+                                <p class="text-gray-400 text-sm leading-6">
+                                    Serving customers throughout the Heartland,
+                                    we provide accessible local support and
+                                    manufacturing solutions tailored to your needs.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- History -->
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500/20 to-violet-600/20 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-history text-purple-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white mb-1">
+                                    A Legacy Since 1985
+                                </h4>
+                                <p class="text-gray-400 text-sm leading-6">
+                                    Founded by James Lukey as Wood Werks Supply Inc.
+                                    in Wauconda, Illinois, our company has grown
+                                    into a recognized machinery solutions provider
+                                    serving the Midwest region.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- About History -->
+                    <div class="mt-8 border-l-2 border-primary pl-5">
+                        <h4 class="text-white font-bold mb-2">
+                            Our History & Vision
+                        </h4>
+                        <p class="text-gray-400 text-sm leading-7">
+                            What began with a passion for helping manufacturers
+                            grow and remain competitive through advanced technology
+                            has evolved into AG Equipment Machinery. Today, we
+                            continue that vision by supplying innovative solutions
+                            for wood and advanced materials industries.
                         </p>
                     </div>
-                    <div class="mt-8 flex gap-4">
-                        <a href="{% url 'quote' %}" class="px-6 py-3 bg-gradient-to-r from-primary to-blue-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/30 transition-all glow">
-                            <i class="fas fa-phone mr-2"></i>Contact Us
-                        </a>
-                        <a href="{% url 'products' %}" class="px-6 py-3 glass text-white font-semibold rounded-lg hover:bg-white/10 transition-all">
-                            <i class="fas fa-search mr-2"></i>Our Products
-                        </a>
+
+                    <!-- Technology Center -->
+                    <div class="mt-6">
+                        <h4 class="text-white font-bold mb-2">
+                            Visit Our Technology Center
+                        </h4>
+                        <p class="text-gray-400 text-sm leading-7">
+                            Join us for educational events and technology-focused
+                            experiences throughout the year. Discover innovative
+                            machinery, learn new techniques, and explore solutions
+                            that can help move your business forward.
+                        </p>
+                    </div>
+
+                    <!-- CTA -->
+                    <a href="{% url 'contact' %}"
+                        class="inline-flex items-center gap-2 mt-8 px-6 py-3 bg-gradient-to-r from-primary to-blue-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/30 transition-all glow">
+                        <i class="fas fa-phone"></i>
+                        Contact Our Team
+                        <i class="fas fa-arrow-right text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- About Image -->
+                <div class="relative reveal">
+                    <div class="relative rounded-2xl overflow-hidden">
+                        <img src="../static/images/baner.jpeg"
+                            alt="AG Equipment Company CNC Machinery and Manufacturing Solutions"
+                            class="w-full h-[500px] object-cover">
+
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent">
+                        </div>
+
+                        <div class="absolute bottom-0 left-0 right-0 p-8">
+                            <div class="text-5xl font-display font-bold text-white mb-2">
+                                AG Equipment
+                            </div>
+                            <div class="text-2xl text-primary font-semibold">
+                                Company, Inc.
+                            </div>
+                            <div class="text-lg text-gray-300 mt-2">
+                                Machinery Solutions Since 1985
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Established Badge -->
+                    <div
+                        class="absolute -bottom-6 -left-6 bg-gradient-to-br from-primary to-blue-700 p-6 rounded-2xl shadow-xl">
+                        <div class="text-4xl font-display font-bold text-white">
+                            1985
+                        </div>
+                        <div class="text-sm text-white/90 font-medium">
+                            Established
+                        </div>
                     </div>
                 </div>
 
-                <div class="relative reveal">
-                    <div class="relative rounded-2xl overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80" alt="DOMBOR Global Factory" class="w-full h-[500px] object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-0 left-0 right-0 p-8">
-                            <div class="text-5xl font-display font-bold text-white mb-2">AG Equipment</div>
-                            <!-- <div class="text-2xl text-primary">CNC</div> -->
-                            <div class="text-lg text-gray-300 mt-2">16th Anniversary Special Work</div>
-                        </div>
-                    </div>
-                    <div class="absolute -top-6 -right-6 w-24 h-24 bg-gradient-to-br from-primary to-blue-600 rounded-2xl flex items-center justify-center glow">
-                        <div class="text-center">
-                            <div class="text-2xl font-bold text-white">16+</div>
-                            <div class="text-xs text-white/80">Years</div>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
+
 
     <!-- Stats Section -->
     <section class="py-24 relative overflow-hidden">
@@ -634,137 +1207,284 @@
         </div>
     </section>
 
-    <!-- Team Section -->
-    <section id="team" class="py-24 relative overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-b from-dark to-darker"></div>
-        <div class="absolute top-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
-        <div class="absolute bottom-0 right-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl"></div>
+       <!-- Leadership & Our Team Section -->
+    <section id="leadership"
+        class="relative py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-950 via-gray-900 to-gray-950 overflow-hidden">
 
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16 reveal">
-                <span class="text-secondary text-sm font-semibold tracking-wider uppercase">Our Team</span>
-                <h2 class="text-4xl md:text-5xl font-display font-bold mt-3 mb-4">
-                    Meet The <span class="text-gradient">Experts</span>
+        <!-- Background Decorations -->
+        <div class="absolute top-0 left-0 w-72 h-72 bg-blue-600/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 w-72 h-72 bg-yellow-500/10 rounded-full blur-3xl"></div>
+
+        <div class="relative max-w-7xl mx-auto">
+
+            <!-- Section Heading -->
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block text-yellow-400 font-semibold tracking-[0.25em] uppercase text-sm mb-4">
+                    The People Behind AG Equipment
+                </span>
+
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-5">
+                    Meet Our <span class="text-yellow-400">Leadership & Team</span>
                 </h2>
-                <p class="text-gray-400 max-w-2xl mx-auto">A dedicated team of engineers, technicians, and support staff committed to your success.</p>
+
+                <p class="text-gray-400 text-base sm:text-lg leading-relaxed">
+                    Our experienced leadership and dedicated professionals are committed
+                    to delivering quality equipment, industry expertise, and outstanding
+                    customer service to businesses throughout the United States.
+                </p>
             </div>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 reveal">
-                <div class="team-card glass-light rounded-2xl overflow-hidden border border-gray-700/30">
-                    <div class="relative h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80" alt="CEO" class="team-img w-full h-full object-cover transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+            <!-- Staff Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- CEO -->
+                <div
+                    class="group bg-gray-800/60 border border-gray-700/70 rounded-2xl p-7 text-center hover:border-yellow-400/70 hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 mx-auto mb-5 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-700 flex items-center justify-center text-gray-950 text-xl font-bold">
+                        <img src="../static/images/Gerald Meinecke.png" alt="">
                     </div>
-                    <div class="p-6 text-center">
-                        <h3 class="text-lg font-bold text-white mb-1">Zhang Wei</h3>
-                        <p class="text-primary text-sm mb-3">Founder & CEO</p>
-                        <p class="text-gray-400 text-xs">20+ years in CNC machinery manufacturing</p>
-                        <div class="mt-4 flex justify-center gap-3">
-                            <a href="#" class="w-8 h-8 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all"><i class="fab fa-linkedin-in text-xs"></i></a>
-                            <a href="#" class="w-8 h-8 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all"><i class="fab fa-twitter text-xs"></i></a>
-                        </div>
-                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Gerald Meinecke</h3>
+                    <p class="text-yellow-400 font-semibold text-sm">Chief Executive Officer & Board Member</p>
                 </div>
 
-                <div class="team-card glass-light rounded-2xl overflow-hidden border border-gray-700/30">
-                    <div class="relative h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="CTO" class="team-img w-full h-full object-cover transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                <!-- President -->
+                <div
+                    class="group bg-gray-800/60 border border-gray-700/70 rounded-2xl p-7 text-center hover:border-yellow-400/70 hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 mx-auto mb-5 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-700 flex items-center justify-center text-gray-950 text-xl font-bold">
+                         <img src="../static/images/Kent Bright.jpg" alt="">
                     </div>
-                    <div class="p-6 text-center">
-                        <h3 class="text-lg font-bold text-white mb-1">Li Na</h3>
-                        <p class="text-primary text-sm mb-3">Chief Technology Officer</p>
-                        <p class="text-gray-400 text-xs">PhD in Mechanical Engineering, 15+ patents</p>
-                        <div class="mt-4 flex justify-center gap-3">
-                            <a href="#" class="w-8 h-8 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all"><i class="fab fa-linkedin-in text-xs"></i></a>
-                            <a href="#" class="w-8 h-8 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all"><i class="fab fa-twitter text-xs"></i></a>
-                        </div>
-                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Kent Bright</h3>
+                    <p class="text-yellow-400 font-semibold text-sm">President</p>
                 </div>
 
-                <div class="team-card glass-light rounded-2xl overflow-hidden border border-gray-700/30">
-                    <div class="relative h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80" alt="Sales Director" class="team-img w-full h-full object-cover transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                <!-- COO -->
+                <div
+                    class="group bg-gray-800/60 border border-gray-700/70 rounded-2xl p-7 text-center hover:border-yellow-400/70 hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 mx-auto mb-5 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-700 flex items-center justify-center text-gray-950 text-xl font-bold">
+                       <img src="../static/images/Timothy Knox.jpg" alt="">
                     </div>
-                    <div class="p-6 text-center">
-                        <h3 class="text-lg font-bold text-white mb-1">Wang Jun</h3>
-                        <p class="text-primary text-sm mb-3">Global Sales Director</p>
-                        <p class="text-gray-400 text-xs">Expert in international markets and relations</p>
-                        <div class="mt-4 flex justify-center gap-3">
-                            <a href="#" class="w-8 h-8 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all"><i class="fab fa-linkedin-in text-xs"></i></a>
-                            <a href="#" class="w-8 h-8 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all"><i class="fab fa-twitter text-xs"></i></a>
-                        </div>
-                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Timothy Knox</h3>
+                    <p class="text-yellow-400 font-semibold text-sm">Chief Operating Officer</p>
                 </div>
 
-                <div class="team-card glass-light rounded-2xl overflow-hidden border border-gray-700/30">
-                    <div class="relative h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80" alt="Support Manager" class="team-img w-full h-full object-cover transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                <!-- CFO -->
+                <div
+                    class="group bg-gray-800/60 border border-gray-700/70 rounded-2xl p-7 text-center hover:border-yellow-400/70 hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 mx-auto mb-5 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-700 flex items-center justify-center text-gray-950 text-xl font-bold">
+                        PO
                     </div>
-                    <div class="p-6 text-center">
-                        <h3 class="text-lg font-bold text-white mb-1">Chen Mei</h3>
-                        <p class="text-primary text-sm mb-3">Customer Success Manager</p>
-                        <p class="text-gray-400 text-xs">Dedicated to ensuring customer satisfaction</p>
-                        <div class="mt-4 flex justify-center gap-3">
-                            <a href="#" class="w-8 h-8 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all"><i class="fab fa-linkedin-in text-xs"></i></a>
-                            <a href="#" class="w-8 h-8 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all"><i class="fab fa-twitter text-xs"></i></a>
-                        </div>
-                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Patrick Ohlson</h3>
+                    <p class="text-yellow-400 font-semibold text-sm">Chief Financial Officer</p>
                 </div>
+
+                <!-- VP Sales -->
+                <div
+                    class="group bg-gray-800/60 border border-gray-700/70 rounded-2xl p-7 text-center hover:border-yellow-400/70 hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 mx-auto mb-5 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-700 flex items-center justify-center text-gray-950 text-xl font-bold">
+                        DH
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Doug Hillin</h3>
+                    <p class="text-yellow-400 font-semibold text-sm">Vice President of Sales</p>
+                </div>
+
+                <!-- HR Director -->
+                <div
+                    class="group bg-gray-800/60 border border-gray-700/70 rounded-2xl p-7 text-center hover:border-yellow-400/70 hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 mx-auto mb-5 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-700 flex items-center justify-center text-gray-950 text-xl font-bold">
+                         <img src="../static/images/Brookee.jpg" alt="">
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Brookee' Dolan</h3>
+                    <p class="text-yellow-400 font-semibold text-sm">Human Resources Director</p>
+                </div>
+
+                <!-- Contracts Administrator -->
+                <div
+                    class="group bg-gray-800/60 border border-gray-700/70 rounded-2xl p-7 text-center hover:border-yellow-400/70 hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 mx-auto mb-5 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-700 flex items-center justify-center text-gray-950 text-xl font-bold">
+                        HH
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Holly Hull</h3>
+                    <p class="text-yellow-400 font-semibold text-sm">Senior Contracts Administrator</p>
+                </div>
+
+                <!-- Engineer -->
+                <div
+                    class="group bg-gray-800/60 border border-gray-700/70 rounded-2xl p-7 text-center hover:border-yellow-400/70 hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 mx-auto mb-5 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-700 flex items-center justify-center text-gray-950 text-xl font-bold">
+                        GM
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Garrett Midgley, P.E.</h3>
+                    <p class="text-yellow-400 font-semibold text-sm">Staff Engineer</p>
+                </div>
+
+                <!-- Staff -->
+                <div
+                    class="group bg-gray-800/60 border border-gray-700/70 rounded-2xl p-7 text-center hover:border-yellow-400/70 hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 mx-auto mb-5 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-700 flex items-center justify-center text-gray-950 text-xl font-bold">
+                        BB
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Brandon Bowers</h3>
+                    <p class="text-yellow-400 font-semibold text-sm">Staff Member</p>
+                </div>
+
             </div>
+
+            <!-- Recognition & Industry Affiliations -->
+            <div class="mt-20">
+
+                <div class="text-center mb-9">
+                    <span class="text-yellow-400 uppercase tracking-[0.2em] text-sm font-semibold">
+                        Industry Recognition
+                    </span>
+                    <h3 class="text-2xl sm:text-3xl font-bold text-white mt-3">
+                        Recognized for Our Industry Commitment
+                    </h3>
+                    <p class="text-gray-400 mt-3 max-w-2xl mx-auto">
+                        Our commitment to the woodworking and furnishings industry
+                        is reflected in our professional affiliations and recognition.
+                    </p>
+                </div>
+
+                <!-- AWFS Award Image -->
+                <div
+                    class="max-w-5xl mx-auto bg-white rounded-2xl overflow-hidden shadow-2xl shadow-black/30 border border-gray-700">
+                    <img src="../static/images/partner1.jpeg"
+                        alt="AG Equipment Company Inc. - AWFS Member of the Month, November 2026"
+                        class="w-full h-auto object-contain" loading="lazy">
+                </div>
+
+                <!-- Industry Association Logos -->
+                <div class="max-w-4xl mx-auto mt-8 bg-white rounded-xl p-5 sm:p-7 shadow-xl">
+                    <img src="../static/images/partner2.jpeg"
+                        alt="AG Equipment Company industry associations: AWFS, AWI and IAPD"
+                        class="w-full h-auto object-contain mx-auto" loading="lazy">
+                </div>
+
+            </div>
+
         </div>
     </section>
 
     <!-- Factory Gallery -->
-    <section id="factory" class="py-24 relative overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-b from-darker via-dark to-darker"></div>
+    <section id="facility" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-dark to-darker"></div>
 
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16 reveal">
-                <span class="text-primary text-sm font-semibold tracking-wider uppercase">Our Facility</span>
+                <span class="text-secondary text-sm font-semibold tracking-wider uppercase">Factory Tour</span>
                 <h2 class="text-4xl md:text-5xl font-display font-bold mt-3 mb-4">
-                    Advanced <span class="text-gradient">Manufacturing</span>
+                    Visit Our <span class="text-gradient">Advanced Manufacturing Facility</span>
                 </h2>
-                <p class="text-gray-400 max-w-2xl mx-auto">Take a look inside our 75,000m&sup2; smart factory where precision meets innovation.</p>
+                <p class="text-gray-400 max-w-2xl mx-auto">Our 75,000m² smart factory combines advanced automation and
+                    strict quality standards to deliver world-class CNC solutions.</p>
             </div>
 
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 reveal">
-                <div class="relative rounded-2xl overflow-hidden group">
-                    <img src="{% static 'images/C1.webp' %}" alt="Factory Exterior" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                        <span class="text-white font-semibold">Factory Exterior</span>
+            <div class="masonry-grid reveal">
+                <div class="masonry-item group">
+                    <div class="relative rounded-2xl overflow-hidden">
+                        <img src="../static/images/img1.jpeg" alt="Factory Exterior"
+                            class="manufacturing-img w-full h-56 object-cover rounded-2xl">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                            <!-- <span class="text-white font-semibold">Factory Exterior</span> -->
+                        </div>
                     </div>
                 </div>
-                <div class="relative rounded-2xl overflow-hidden group">
-                    <img src="{% static 'images/C2.webp' %}" alt="Production Line" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                        <span class="text-white font-semibold">Production Line</span>
+
+                <div class="masonry-item group">
+                    <div class="relative rounded-2xl overflow-hidden">
+                        <img src="../static/images/img2.jpeg" alt="Production Line"
+                            class="manufacturing-img w-full h-48 object-cover rounded-2xl">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                            <!-- <span class="text-white font-semibold">Production Line</span> -->
+                        </div>
                     </div>
                 </div>
-                <div class="relative rounded-2xl overflow-hidden group">
-                    <img src="{% static 'images/C3.webp' %}" alt="Assembly Workshop" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                        <span class="text-white font-semibold">Assembly Workshop</span>
+
+                <div class="masonry-item group">
+                    <div class="relative rounded-2xl overflow-hidden">
+                        <img src="../static/images/img3.jpeg" alt="Assembly Workshop"
+                            class="manufacturing-img w-full h-64 object-cover rounded-2xl">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                            <!-- <span class="text-white font-semibold">Assembly Workshop</span> -->
+                        </div>
                     </div>
                 </div>
-                <div class="relative rounded-2xl overflow-hidden group">
-                    <img src="{% static 'images/C4.webp' %}" alt="Quality Control" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                        <span class="text-white font-semibold">Quality Control</span>
+
+                <div class="masonry-item group">
+                    <div class="relative rounded-2xl overflow-hidden">
+                        <img src="../static/images/img4.jpeg" alt="Quality Control"
+                            class="manufacturing-img w-full h-52 object-cover rounded-2xl">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                            <!-- <span class="text-white font-semibold">Quality Control</span> -->
+                        </div>
                     </div>
                 </div>
-                <div class="relative rounded-2xl overflow-hidden group">
-                    <img src="{% static 'images/C5.webp' %}" alt="R&D Center" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                        <span class="text-white font-semibold">R&D Center</span>
+
+                <div class="masonry-item group">
+                    <div class="relative rounded-2xl overflow-hidden">
+                        <img src="../static/images/img5.jpeg" alt="R&D Center"
+                            class="manufacturing-img w-full h-44 object-cover rounded-2xl">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                            <!-- <span class="text-white font-semibold">R&D Center</span> -->
+                        </div>
                     </div>
                 </div>
-                <div class="relative rounded-2xl overflow-hidden group">
-                    <img src="{% static 'images/C6.jpeg' %}" alt="Warehouse" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                        <span class="text-white font-semibold">Warehouse</span>
+
+                <div class="masonry-item group">
+                    <div class="relative rounded-2xl overflow-hidden">
+                        <img src="../static/images/img6.jpeg" alt="Warehouse"
+                            class="manufacturing-img w-full h-60 object-cover rounded-2xl">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                            <!-- <span class="text-white font-semibold">Warehouse</span> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="masonry-item group">
+                    <div class="relative rounded-2xl overflow-hidden">
+                        <img src="../static/images/img7.jpeg" alt="Testing Area"
+                            class="manufacturing-img w-full h-50 object-cover rounded-2xl">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                            <!-- <span class="text-white font-semibold">Testing Area</span> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="masonry-item group">
+                    <div class="relative rounded-2xl overflow-hidden">
+                        <img src="../static/images/img8.jpeg" alt="Team Photo"
+                            class="manufacturing-img w-full h-60 object-cover rounded-2xl">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                            <!-- <span class="text-white font-semibold">Our Team</span> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="masonry-item group">
+                    <div class="relative rounded-2xl overflow-hidden">
+                        <img src="../static/images/img9.jpeg" alt="Team Photo"
+                            class="manufacturing-img w-full h-60 object-cover rounded-2xl">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                            <!-- <span class="text-white font-semibold">Our Team</span> -->
+                        </div>
                     </div>
                 </div>
             </div>
@@ -835,162 +1555,312 @@
     </section>
 
     <!-- Footer -->
-   <footer class="py-16 bg-black/50 border-t border-gray-800">
+  <footer class="py-16 bg-black/50 border-t border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+
+            <!-- Footer Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8 mb-12">
+
                 <!-- Logo & Social -->
                 <div>
                     <a href="#" class="flex items-center gap-3 mb-6">
-                        <img src="../static/images/logo.png" alt="Saw Logo"
-                            class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-blue-700 flex items-center justify-center glow">
-                        <!-- <div
-                            class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-blue-700 flex items-center justify-center">
-                            <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-                            </svg>
+                        <img src="../static/images/logo2.jpeg" alt="AG Equipment Logo"
+                            class="w-20 h-30 object-contain rounded-full">
+
+                        <!-- <div>
+                            <span class="text-xl font-display font-bold text-white">
+                                AG Equipment
+                            </span>
+                            <span class="text-xs text-primary block -mt-1">
+                                CNC MACHINERY
+                            </span>
                         </div> -->
-                        <div>
-                            <span class="text-xl font-display font-bold text-white">AG Equipment</span>
-                            <span class="text-xs text-primary block -mt-1">CNC MACHINERY</span>
-                        </div>
                     </a>
-                    <div class="flex gap-3">
-                        <a href="#"
+
+                    <!-- Social Media -->
+                    <div class="flex flex-wrap gap-3">
+                        <a href="#" aria-label="LinkedIn"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-linkedin-in"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Facebook"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-facebook-f"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="YouTube"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-youtube"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Twitter"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-twitter"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Pinterest"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-pinterest-p"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="VK"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-vk"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Instagram"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-instagram"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="TikTok"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-tiktok"></i>
                         </a>
                     </div>
+
+                    <div class="mt-6 border-t border-gray-800 pt-5">
+                        <p class="text-gray-400 text-sm leading-relaxed italic">
+                            Business Continuity. Built for the Unexpected.
+                        </p>
+                    </div>
                 </div>
+
 
                 <!-- Products -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">PRODUCTS</h4>
+                    <h4 class="text-white font-bold mb-6">
+                        PRODUCTS
+                    </h4>
+
                     <ul class="space-y-3">
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Furniture CNC
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">CNC
-                                Router</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">CNC Laser
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Stone CNC
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Oscillating
-                                Knife Cutting Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Computer Beam
-                                Saw</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">CNC Nesting
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Edgebander
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">CNC Drilling
-                                Machine</a></li>
-                    </ul>
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Furniture CNC Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Router
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Laser Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Stone CNC Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Oscillating Knife Cutting Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Computer Beam Saw
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Nesting Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Edgebander Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Drilling Machine
+                            </a>
+                        </li>
                     </ul>
                 </div>
+
 
                 <!-- About -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">ABOUT</h4>
+                    <h4 class="text-white font-bold mb-6">
+                        ABOUT
+                    </h4>
+
                     <ul class="space-y-3">
-                        <li><a href="{% url 'about' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">About</a>
+                        <li>
+                            <a href="{% url 'about' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                About
+                            </a>
                         </li>
-                        <li><a href="{% url 'blog' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Blog</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">FAQ</a></li>
+
+                        <li>
+                            <a href="{% url 'blog' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Blog
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                FAQ
+                            </a>
+                        </li>
                     </ul>
                 </div>
 
+
+                <!-- Support -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">SUPPORT</h4>
+                    <h4 class="text-white font-bold mb-6">
+                        SUPPORT
+                    </h4>
+
                     <ul class="space-y-3">
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Technical
-                                Support</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Spare
-                                Parts</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Training</a>
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Technical Support
+                            </a>
                         </li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Warranty</a>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Spare Parts
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Training
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Warranty
+                            </a>
                         </li>
                     </ul>
                 </div>
 
-                <!-- Contact -->
+
+                <!-- Contact & Payment -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">CONTACT</h4>
-                    <ul class="space-y-3">
-                        <li class="text-gray-400 text-sm">agequipmentcompany0@gmail.com</li>
-                        <li class="text-gray-400 text-sm">+15042062277</li>
-                        <li class="text-gray-400 text-sm">3401 W Albany Broken Arrow, OK 74012</li>
+                    <h4 class="text-white font-bold mb-6">
+                        CONTACT
+                    </h4>
+
+                    <ul class="space-y-4">
+                        <li class="text-gray-400 text-sm break-words">
+                            <i class="fas fa-envelope text-primary mr-2"></i>
+                            agequipmentcompany0@gmail.com
+                        </li>
+
+                        <li class="text-gray-400 text-sm">
+                            <i class="fas fa-phone text-primary mr-2"></i>
+                            +15042062277
+                        </li>
+
+                        <li class="text-gray-400 text-sm leading-relaxed">
+                            <i class="fas fa-map-marker-alt text-primary mr-2"></i>
+                            3401 W Albany Broken Arrow, OK 74012
+                        </li>
                     </ul>
 
-                </div>
+                    <!-- Payment Methods Image -->
+                    <div class="mt-8">
+                        <h5 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">
+                            Payment Methods
+                        </h5>
 
-                <div class="mt-6">
-                    <h5 class="text-white font-bold mb-3 text-sm">PAYMENT METHOD:</h5>
-                    <ul class="space-y-2">
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>Letter of
-                            Credit</li>
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>CASH</li>
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>PAYPAL</li>
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>Western
-                            Union MoneyGram</li>
-                    </ul>
+                        <div class="bg-white rounded-xl p-3 shadow-lg border border-gray-200 w-full">
+                            <img src="../static/images/payment.jpeg"
+                                alt="AG Equipment accepted payment methods"
+                                class="w-full h-auto max-h-24 object-contain mx-auto" loading="lazy">
+                        </div>
+
+                        <p class="text-gray-500 text-xs mt-3 leading-relaxed">
+                            Convenient payment options for our customers.
+                        </p>
+                    </div>
                 </div>
 
             </div>
+
 
             <!-- Bottom Bar -->
             <div class="border-t border-gray-800 pt-8">
-                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-                    <div class="flex flex-wrap gap-4 text-sm">
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Payment Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Privacy Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Refund Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Shipping Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Return Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Guarantee and
-                            Warranty</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Terms of Use</a>
-                    </div>
+
+                <!-- Policy Links -->
+                <div class="flex flex-wrap justify-center gap-x-5 gap-y-4 text-sm text-center">
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Payment Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Privacy Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Refund Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Shipping Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Return Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Guarantee and Warranty
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Terms of Use
+                    </a>
+
                 </div>
-                <div class="mt-4 text-center">
-                    <span class="text-gray-500 text-sm">©2026 All Rights Reserved</span>
+
+                <!-- Copyright -->
+                <div class="mt-6 text-center">
+                    <span class="text-gray-500 text-sm">
+                        ©2015 AG Equipment Company, Inc. All Rights Reserved.
+                    </span>
                 </div>
+
             </div>
+
         </div>
     </footer>
 
     <!-- WhatsApp Float Button -->
-    <a href="#" class="fixed bottom-8 right-8 z-50 w-14 h-14 bg-green-500 rounded-full flex items-center justify-center shadow-lg shadow-green-500/30 whatsapp-float hover:scale-110 transition-transform">
+    <!-- <a href="#" class="fixed bottom-8 right-8 z-50 w-14 h-14 bg-green-500 rounded-full flex items-center justify-center shadow-lg shadow-green-500/30 whatsapp-float hover:scale-110 transition-transform">
         <i class="fab fa-whatsapp text-white text-2xl"></i>
-    </a>
+    </a> -->
 
     <!-- JavaScript -->
     <script>

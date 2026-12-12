@@ -4,6 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Website Favicon -->
+    <link rel="icon" type="image/png" href="../static/images/logo1.png">
+    <link rel="shortcut icon" type="image/png" href="../static/images/logo1.png">
+    <link rel="apple-touch-icon" href="../static/images/logo1.png">
     <title>AGequipment</title>
     <meta name="description" content="AG NOVA SI400 by AG Equipment. View machine specifications, features, model number SI400 and manufacturer part number AG-NOVA-SI400.">
     <meta name="robots" content="index, follow">
@@ -199,6 +203,444 @@
         }
     </style>
     <!-- <base target="_blank"> -->
+
+    <style>
+        .testimonial-slider {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+
+            -webkit-mask-image: linear-gradient(to right,
+                    transparent,
+                    black 4%,
+                    black 96%,
+                    transparent);
+
+            mask-image: linear-gradient(to right,
+                    transparent,
+                    black 4%,
+                    black 96%,
+                    transparent);
+        }
+
+        .testimonial-track {
+            width: max-content;
+            display: flex;
+            align-items: stretch;
+            gap: 24px;
+            animation: testimonialScroll 65s linear infinite;
+            will-change: transform;
+        }
+
+        .testimonial-card {
+            white-space: normal;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .testimonial-card>div {
+            height: 100%;
+        }
+
+        .testimonial-slider:hover .testimonial-track {
+            animation-play-state: paused;
+        }
+
+        @keyframes testimonialScroll {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .testimonial-track {
+                gap: 16px;
+                animation-duration: 50s;
+            }
+
+            .testimonial-slider {
+                -webkit-mask-image: linear-gradient(to right,
+                        transparent,
+                        black 2%,
+                        black 98%,
+                        transparent);
+
+                mask-image: linear-gradient(to right,
+                        transparent,
+                        black 2%,
+                        black 98%,
+                        transparent);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .testimonial-track {
+                animation: none;
+                transform: none;
+            }
+        }
+    </style>
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #0ea5e9;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0284c7;
+        }
+
+        .hero-slider {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .hero-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out, transform 8s ease-out;
+            transform: scale(1.1);
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .hero-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .masonry-grid {
+            column-count: 3;
+            column-gap: 1.5rem;
+        }
+
+        @media (max-width: 1024px) {
+            .masonry-grid {
+                column-count: 2;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .masonry-grid {
+                column-count: 1;
+            }
+        }
+
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 1.5rem;
+        }
+
+        /* .infinite-track {
+            display: flex;
+            width: max-content;
+        }
+
+        .infinite-track:hover {
+            animation-play-state: paused;
+        } */
+
+
+        /* INFINITE PRODUCT SLIDER */
+        .infinite-track {
+            display: flex;
+            flex-wrap: nowrap;
+            width: max-content;
+            gap: 0;
+            will-change: transform;
+            animation: product-slide 55s linear infinite;
+        }
+
+        /* Keep every product card at its original width */
+        .infinite-track>* {
+            flex: 0 0 auto;
+        }
+
+        /* Pause when the mouse hovers over the slider */
+        .infinite-track:hover {
+            animation-play-state: paused;
+        }
+
+        /* Continuous scrolling */
+        @keyframes product-slide {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* Slightly faster on mobile */
+        @media (max-width: 768px) {
+            .infinite-track {
+                animation-duration: 40s;
+            }
+        }
+
+        /* Respect users who prefer reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            .infinite-track {
+                animation: none;
+                overflow-x: auto;
+            }
+        }
+
+        .customer-card {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            transform-style: preserve-3d;
+        }
+
+        .customer-card:hover {
+            transform: translateY(-15px) scale(1.05);
+            z-index: 50;
+            box-shadow: 0 25px 50px -12px rgba(14, 165, 233, 0.25);
+        }
+
+        .glass {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glass-light {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glow {
+            box-shadow: 0 0 20px rgba(14, 165, 233, 0.3), 0 0 40px rgba(14, 165, 233, 0.1);
+        }
+
+        .glow-orange {
+            box-shadow: 0 0 20px rgba(249, 115, 22, 0.3), 0 0 40px rgba(249, 115, 22, 0.1);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #0ea5e9, #f97316);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        #particles-canvas {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #0ea5e9, #f97316);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .product-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-card:hover .product-img {
+            transform: scale(1.05);
+        }
+
+        .feature-card {
+            transition: all 0.4s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(14, 165, 233, 0.5);
+        }
+
+        .manufacturing-img {
+            transition: all 0.5s ease;
+            filter: grayscale(30%);
+        }
+
+        .manufacturing-img:hover {
+            filter: grayscale(0%);
+            transform: scale(1.05);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .whatsapp-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .play-btn {
+            transition: all 0.3s ease;
+        }
+
+        .play-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 30px rgba(14, 165, 233, 0.5);
+        }
+
+        .progress-bar {
+            height: 3px;
+            background: linear-gradient(90deg, #0ea5e9, #f97316);
+            width: 0%;
+            transition: width 0.1s linear;
+        }
+
+        .modal-overlay {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            transform: scale(0.9) translateY(20px);
+            transition: all 0.3s ease;
+        }
+
+        .modal-overlay.active .modal-content {
+            transform: scale(1) translateY(0);
+        }
+    </style>
+    <!-- <base target="_blank"> -->
+    <style>
+        .video-card {
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+
+        /* ACTIVE (PLAYING) STATE */
+        .video-card.active-card {
+            transform: scale(1.08) !important;
+            z-index: 50;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        /* OPTIONAL: pause animation container if using marquee/slider */
+        .paused-slider {
+            animation-play-state: paused !important;
+        }
+
+
+        /* HERO SLIDER */
+        #home.hero-slider {
+            position: relative;
+            width: 100%;
+            min-height: 700px;
+            overflow: hidden;
+        }
+
+        /* Individual slides */
+        .hero-slide {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            z-index: 0;
+            transition: opacity 1s ease, visibility 1s ease;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            z-index: 2;
+        }
+
+        /* Background image */
+        .hero-slide>img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Hero text animation */
+        .hero-slide .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition:
+                opacity 0.7s ease,
+                transform 0.7s ease;
+        }
+
+        .hero-slide .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Particle canvas */
+        #particles-canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        /* Responsive height */
+        @media (max-width: 768px) {
+            #home.hero-slider {
+                min-height: 750px;
+            }
+        }
+    </style>
 </head>
 
 <body class="bg-darker text-white font-sans overflow-x-hidden">
@@ -345,7 +787,7 @@
     </section>
 
     <!-- MPN / Model Number Search -->
-    <section class="py-8 relative bg-dark border-b border-gray-800/50">
+    <!-- <section class="py-8 relative bg-dark border-b border-gray-800/50">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-5">
                 <span class="text-primary text-sm font-semibold tracking-wider uppercase">Machine Search</span>
@@ -361,405 +803,479 @@
             </form>
             <p id="mpn-search-message" class="hidden text-sm mt-3 text-center" aria-live="polite"></p>
         </div>
-    </section>
+    </section> -->
 
     <!-- Product Grid -->
-    <section id="products" class="py-16 relative overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-b from-darker via-dark to-darker"></div>
+   <section id="applications" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-dark to-darker"></div>
+
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="product-grid">
+            <div class="text-center mb-16 reveal">
+                <span class="text-primary text-sm font-semibold tracking-wider uppercase">
+                    Complete Industrial Solutions
+                </span>
 
-                <!-- Product 1: Entry Level -->
-                <div class="product-item group" data-category="entry" data-mpn="AG-NOVA-SI400" data-model="SI400">
-                    <div
-                        class="product-card glass-light rounded-2xl overflow-hidden border border-gray-700/50 h-full flex flex-col">
-                        <div class="relative h-64 overflow-hidden bg-gray-800">
-                            <img src="../static/images/G.jpeg" alt="AG NOVA SI400 CNC Machine - AG Equipment"
-                                class="product-img w-full h-full object-cover transition-transform duration-700">
-                            <div
-                                class="absolute top-4 left-4 px-3 py-1 bg-primary/90 text-white text-xs font-bold rounded-full">
-                                BESTSELLER</div>
-                            <div
-                                class="absolute top-4 right-4 px-3 py-1 bg-green-500/90 text-white text-xs font-bold rounded-full">
-                                IN STOCK</div>
-                            <div
-                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-                                <button onclick="openProductModal('entry')"
-                                    class="w-full py-3 bg-gradient-to-r from-secondary to-orange-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all">
-                                    <i class="fas fa-eye mr-2"></i>View Details
-                                </button>
-                            </div>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col">
-                            <div class="flex items-center justify-between mb-2">
-                                <span class="text-xs text-primary font-semibold uppercase tracking-wider">Entry
-                                    Level</span>
-                                <div class="flex items-center gap-1">
-                                    <i class="fas fa-star text-yellow-400 text-xs"></i>
-                                    <span class="text-sm text-gray-300">4.0</span>
-                                </div>
-                            </div>
-                            <h3 class="text-xl font-bold text-white mb-2">AG NOVA SI400</h3>
-                            <p class="text-xs text-primary mb-2">Model: SI400 &nbsp; | &nbsp; MPN: AG-NOVA-SI400</p>
-                            <p class="text-sm text-gray-400 mb-4 flex-1">Perfect for small to medium furniture
-                                factories. Reliable performance with essential cutting features.</p>
+                <h2 class="text-4xl md:text-5xl font-display font-bold mt-3 mb-4">
+                    Advanced <span class="text-gradient">Industrial Machinery Solutions</span><br>
+                    for Construction, Drilling & Manufacturing
+                </h2>
 
-                            <div class="space-y-2 mb-6">
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i class="fas fa-ruler text-primary mr-2"></i>Max
-                                        Length</span>
-                                    <span class="text-white font-medium">3,200 mm</span>
-                                </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i
-                                            class="fas fa-crosshairs text-primary mr-2"></i>Precision</span>
-                                    <span class="text-white font-medium">±0.1mm</span>
-                                </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i
-                                            class="fas fa-tachometer-alt text-primary mr-2"></i>Speed</span>
-                                    <span class="text-white font-medium">3,700 rpm</span>
+                <p class="text-gray-400 max-w-3xl mx-auto mb-8">
+                    Discover our comprehensive range of high-performance drilling rigs,
+                    heavy-duty drilling equipment, and advanced woodworking machinery.
+                    We deliver reliable industrial solutions designed to enhance productivity,
+                    precision, and operational efficiency across multiple industries.
+                </p>
+
+                <!-- <a href="#"
+                    class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-secondary to-orange-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all">
+                    <i class="fas fa-download"></i>
+                    Request Product Catalog
+                </a> -->
+            </div>
+
+            <div class="masonry-grid reveal">
+                <a href="{% url 'product_detail' 'ag-class-tf130' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby1.jpeg" alt="CNC Nesting Machine"
+                                    class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
                                 </div>
                             </div>
-
-                            <div class="flex gap-3">
-                                <button onclick="openQuoteModal('AG NOVA SI400')"
-                                    class="flex-1 py-3 bg-gradient-to-r from-primary to-blue-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/30 transition-all">
-                                    Get Quote
-                                </button>
-                                <button
-                                    class="px-4 py-3 border border-gray-600 rounded-lg text-gray-300 hover:border-primary hover:text-primary transition-all">
-                                    <i class="fas fa-download"></i>
-                                </button>
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-primary/20 flex items-center justify-center">
+                                        <i class="fas fa-layer-group text-primary text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">AG Class TF130 Fixed Spindle Shaper</h3>
+                                </div>
+                                <p class="text-sm text-gray-400">AG CLASS TF130
+                                </p>
                             </div>
                         </div>
                     </div>
-                </div>
+                </a>
 
-                <!-- Product 2: Automatic Loading -->
-                <div class="product-item group" data-category="automatic">
-                    <div
-                        class="product-card glass-light rounded-2xl overflow-hidden border border-gray-700/50 h-full flex flex-col glow">
-                        <div class="relative h-64 overflow-hidden bg-gray-800">
-                            <img src="../static/images/m8.webp" alt="280HG Automatic"
-                                class="product-img w-full h-full object-cover transition-transform duration-700">
-                            <div
-                                class="absolute top-4 left-4 px-3 py-1 bg-green-500/90 text-white text-xs font-bold rounded-full">
-                                AUTOMATED</div>
-                            <div
-                                class="absolute top-4 right-4 px-3 py-1 bg-blue-500/90 text-white text-xs font-bold rounded-full">
-                                POPULAR</div>
-                            <div
-                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-                                <button onclick="openProductModal('280hg')"
-                                    class="w-full py-3 bg-gradient-to-r from-secondary to-orange-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all">
-                                    <i class="fas fa-eye mr-2"></i>View Details
-                                </button>
-                            </div>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col">
-                            <div class="flex items-center justify-between mb-2">
-                                <span class="text-xs text-green-400 font-semibold uppercase tracking-wider">AG Equipment
-                                    Automatic
-                                    Loading</span>
-                                <div class="flex items-center gap-1">
-                                    <i class="fas fa-star text-yellow-400 text-xs"></i>
-                                    <span class="text-sm text-gray-300">5.0</span>
+                <a href="{% url 'product_detail' 'ics32230-tgi321' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby2.jpeg" alt="Edgebander Machine"
+                                    class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
                                 </div>
                             </div>
-                            <h3 class="text-xl font-bold text-white mb-2">AG Automatic Loading</h3>
-                            <p class="text-sm text-gray-400 mb-4 flex-1">Front-loading automatic system reduces labor by
-                                2-3 workers. Ideal for cabinet and wardrobe factories.</p>
-
-                            <div class="space-y-2 mb-6">
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i class="fas fa-ruler text-primary mr-2"></i>Max
-                                        Length</span>
-                                    <span class="text-white font-medium">2800mm</span>
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-secondary/20 flex items-center justify-center">
+                                        <i class="fas fa-border-all text-secondary text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">AGequipment Industrial Cabinet Saw</h3>
                                 </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i
-                                            class="fas fa-robot text-primary mr-2"></i>Loading</span>
-                                    <span class="text-white font-medium">Automatic</span>
-                                </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i
-                                            class="fas fa-tachometer-alt text-primary mr-2"></i>Speed</span>
-                                    <span class="text-white font-medium">100m/min</span>
-                                </div>
-                            </div>
-
-                            <div class="flex gap-3">
-                                <button onclick="openQuoteModal('280HG Automatic Loading')"
-                                    class="flex-1 py-3 bg-gradient-to-r from-primary to-blue-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/30 transition-all">
-                                    Get Quote
-                                </button>
-                                <button
-                                    class="px-4 py-3 border border-gray-600 rounded-lg text-gray-300 hover:border-primary hover:text-primary transition-all">
-                                    <i class="fas fa-download"></i>
-                                </button>
+                                <p class="text-sm text-gray-400">ICS32230-TGI321
+                                </p>
                             </div>
                         </div>
                     </div>
-                </div>
+                </a>
 
-                <!-- Product 3: Industrial -->
-                <div class="product-item group" data-category="industrial">
-                    <div
-                        class="product-card glass-light rounded-2xl overflow-hidden border border-gray-700/50 h-full flex flex-col">
-                        <div class="relative h-64 overflow-hidden bg-gray-800">
-                            <img src="../static/images/mp2.webp" alt="330C Rear Feeding"
-                                class="product-img w-full h-full object-cover transition-transform duration-700">
-                            <div
-                                class="absolute top-4 left-4 px-3 py-1 bg-purple-500/90 text-white text-xs font-bold rounded-full">
-                                INDUSTRIAL</div>
-                            <div
-                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-                                <button onclick="openProductModal('330c')"
-                                    class="w-full py-3 bg-gradient-to-r from-secondary to-orange-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all">
-                                    <i class="fas fa-eye mr-2"></i>View Details
-                                </button>
-                            </div>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col">
-                            <div class="flex items-center justify-between mb-2">
-                                <span class="text-xs text-purple-400 font-semibold uppercase tracking-wider">AG
-                                    Equipment Industrial</span>
-                                <div class="flex items-center gap-1">
-                                    <i class="fas fa-star text-yellow-400 text-xs"></i>
-                                    <span class="text-sm text-gray-300">4.9</span>
+                <a href="{% url 'product_detail' 'ag-scmsi400' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby3.jpeg" alt="Six-Sided CNC Drilling"
+                                    class="w-full h-52 object-cover transition-transform duration-500 group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
                                 </div>
                             </div>
-                            <h3 class="text-xl font-bold text-white mb-2">AG Rear Feeding</h3>
-                            <p class="text-sm text-gray-400 mb-4 flex-1">Rear feeding system for high-speed continuous
-                                production. Line integration ready for smart factories.</p>
-
-                            <div class="space-y-2 mb-6">
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i class="fas fa-ruler text-primary mr-2"></i>Max
-                                        Length</span>
-                                    <span class="text-white font-medium">2800mm</span>
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-purple-500/20 flex items-center justify-center">
+                                        <i class="fas fa-cube text-purple-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">AG Sliding Table Saw</h3>
                                 </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i
-                                            class="fas fa-cogs text-primary mr-2"></i>Feeding</span>
-                                    <span class="text-white font-medium">Rear Auto</span>
-                                </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i
-                                            class="fas fa-tachometer-alt text-primary mr-2"></i>Speed</span>
-                                    <span class="text-white font-medium">120m/min</span>
-                                </div>
-                            </div>
-
-                            <div class="flex gap-3">
-                                <button onclick="openQuoteModal('330C Rear Feeding')"
-                                    class="flex-1 py-3 bg-gradient-to-r from-primary to-blue-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/30 transition-all">
-                                    Get Quote
-                                </button>
-                                <button
-                                    class="px-4 py-3 border border-gray-600 rounded-lg text-gray-300 hover:border-primary hover:text-primary transition-all">
-                                    <i class="fas fa-download"></i>
-                                </button>
+                                <p class="text-sm text-gray-400">AG-SCMSI400</p>
                             </div>
                         </div>
                     </div>
-                </div>
+                </a>
 
-                <!-- Product 4: Premium -->
-                <div class="product-item group" data-category="industrial">
-                    <div
-                        class="product-card glass-light rounded-2xl overflow-hidden border border-gray-700/50 h-full flex flex-col glow">
-                        <div class="relative h-64 overflow-hidden bg-gray-800">
-                            <img src="../static/images/D.png" alt="420 Beam Saw"
-                                class="product-img w-full h-full object-cover transition-transform duration-700">
-                            <div
-                                class="absolute top-4 left-4 px-3 py-1 bg-primary/90 text-white text-xs font-bold rounded-full">
-                                PREMIUM</div>
-                            <div
-                                class="absolute top-4 right-4 px-3 py-1 bg-yellow-500/90 text-white text-xs font-bold rounded-full">
-                                TOP RATED</div>
-                            <div
-                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-                                <button onclick="openProductModal('420')"
-                                    class="w-full py-3 bg-gradient-to-r from-secondary to-orange-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all">
-                                    <i class="fas fa-eye mr-2"></i>View Details
-                                </button>
-                            </div>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col">
-                            <div class="flex items-center justify-between mb-2">
-                                <span class="text-xs text-primary font-semibold uppercase tracking-wider">Premium</span>
-                                <div class="flex items-center gap-1">
-                                    <i class="fas fa-star text-yellow-400 text-xs"></i>
-                                    <span class="text-sm text-gray-300">5.0</span>
+                <a href="{% url 'product_detail' 'agws-18sfx' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby7.jpeg" alt="Sliding Table Saw"
+                                    class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
                                 </div>
                             </div>
-                            <h3 class="text-xl font-bold text-white mb-2">420 Large Format</h3>
-                            <p class="text-sm text-gray-400 mb-4 flex-1">Dual saw blade system with smart optimization
-                                software. Large format cutting up to 4200mm for mass production.</p>
-
-                            <div class="space-y-2 mb-6">
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i class="fas fa-ruler text-primary mr-2"></i>Max
-                                        Length</span>
-                                    <span class="text-white font-medium">4200mm</span>
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-green-500/20 flex items-center justify-center">
+                                        <i class="fas fa-arrows-alt-h text-green-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">AG Equipment 18" Bandsaw</h3>
                                 </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i
-                                            class="fas fa-layer-group text-primary mr-2"></i>Blades</span>
-                                    <span class="text-white font-medium">Dual System</span>
-                                </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i
-                                            class="fas fa-brain text-primary mr-2"></i>Software</span>
-                                    <span class="text-white font-medium">Smart Opti</span>
-                                </div>
-                            </div>
-
-                            <div class="flex gap-3">
-                                <button onclick="openQuoteModal('420 Large Format')"
-                                    class="flex-1 py-3 bg-gradient-to-r from-primary to-blue-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/30 transition-all">
-                                    Get Quote
-                                </button>
-                                <button
-                                    class="px-4 py-3 border border-gray-600 rounded-lg text-gray-300 hover:border-primary hover:text-primary transition-all">
-                                    <i class="fas fa-download"></i>
-                                </button>
+                                <p class="text-sm text-gray-400">AGWS-18SFX</p>
                             </div>
                         </div>
                     </div>
-                </div>
+                </a>
 
-                <!-- Product 5: Heavy Duty -->
-                <div class="product-item group" data-category="heavy">
-                    <div
-                        class="product-card glass-light rounded-2xl overflow-hidden border border-gray-700/50 h-full flex flex-col">
-                        <div class="relative h-64 overflow-hidden bg-gray-800">
-                            <img src="../static/images/T.png" alt="380 Heavy Duty"
-                                class="product-img w-full h-full object-cover transition-transform duration-700">
-                            <div
-                                class="absolute top-4 left-4 px-3 py-1 bg-red-500/90 text-white text-xs font-bold rounded-full">
-                                HEAVY DUTY</div>
-                            <div
-                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-                                <button onclick="openProductModal('380')"
-                                    class="w-full py-3 bg-gradient-to-r from-secondary to-orange-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all">
-                                    <i class="fas fa-eye mr-2"></i>View Details
-                                </button>
-                            </div>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col">
-                            <div class="flex items-center justify-between mb-2">
-                                <span class="text-xs text-red-400 font-semibold uppercase tracking-wider">Heavy
-                                    Duty</span>
-                                <div class="flex items-center gap-1">
-                                    <i class="fas fa-star text-yellow-400 text-xs"></i>
-                                    <span class="text-sm text-gray-300">4.9</span>
+                <a href="{% url 'product_detail' 'ag-nova-f410-xylent-jointer' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby5.jpeg" alt="Door Lock Hole Machine"
+                                    class="w-full h-44 object-cover transition-transform duration-500 group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
                                 </div>
                             </div>
-                            <h3 class="text-xl font-bold text-white mb-2">AG Equipment T-Glide</h3>
-                            <p class="text-sm text-gray-400 mb-4 flex-1">AG sliding table saw with a
-                                380 mm saw blade, engineered for continuous 24/7 production and precision cutting.</p>
-
-                            <div class="space-y-2 mb-6">
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i class="fas fa-ruler text-primary mr-2"></i>Max
-                                        Length</span>
-                                    <span class="text-white font-medium">3800mm</span>
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-yellow-500/20 flex items-center justify-center">
+                                        <i class="fas fa-door-open text-yellow-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">AG Nova F 410 Xylent Jointer</h3>
                                 </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i class="fas fa-circle text-primary mr-2"></i>Blade
-                                        Dia</span>
-                                    <span class="text-white font-medium">380mm</span>
-                                </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i
-                                            class="fas fa-shield-alt text-primary mr-2"></i>Build</span>
-                                    <span class="text-white font-medium">Industrial</span>
-                                </div>
-                            </div>
-
-                            <div class="flex gap-3">
-                                <button onclick="openQuoteModal('380 Heavy Duty')"
-                                    class="flex-1 py-3 bg-gradient-to-r from-primary to-blue-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/30 transition-all">
-                                    Get Quote
-                                </button>
-                                <button
-                                    class="px-4 py-3 border border-gray-600 rounded-lg text-gray-300 hover:border-primary hover:text-primary transition-all">
-                                    <i class="fas fa-download"></i>
-                                </button>
+                                <p class="text-sm text-gray-400">AGSCM-F410TP</p>
                             </div>
                         </div>
                     </div>
-                </div>
+                </a>
 
-                <!-- Product 6: Compact -->
-                <div class="product-item group" data-category="entry">
-                    <div
-                        class="product-card glass-light rounded-2xl overflow-hidden border border-gray-700/50 h-full flex flex-col">
-                        <div class="relative h-64 overflow-hidden bg-gray-800">
-                            <img src="../static/images/compact.jpeg" alt="280 Compact"
-                                class="product-img w-full h-full object-cover transition-transform duration-700">
-                            <div
-                                class="absolute top-4 left-4 px-3 py-1 bg-yellow-500/90 text-white text-xs font-bold rounded-full">
-                                COMPACT</div>
-                            <div
-                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-                                <button onclick="openProductModal('280c')"
-                                    class="w-full py-3 bg-gradient-to-r from-secondary to-orange-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all">
-                                    <i class="fas fa-eye mr-2"></i>View Details
-                                </button>
-                            </div>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col">
-                            <div class="flex items-center justify-between mb-2">
-                                <span
-                                    class="text-xs text-yellow-400 font-semibold uppercase tracking-wider">Compact</span>
-                                <div class="flex items-center gap-1">
-                                    <i class="fas fa-star text-yellow-400 text-xs"></i>
-                                    <span class="text-sm text-gray-300">4.7</span>
+                <a href="{% url 'product_detail' 'ag-balestrini-power' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby6.jpeg" alt="Wood CNC Router"
+                                    class="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
                                 </div>
                             </div>
-                            <h3 class="text-xl font-bold text-white mb-2">AG Equipment Fixed Shaper</h3>
-                            <p class="text-sm text-gray-400 mb-4 flex-1">11 HP, 3-Phase Motor (220 V) | Reverse Spindle
-                                Rotation with Electrical Interlock</p>
-
-                            <div class="space-y-2 mb-6">
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i class="fas fa-ruler text-primary mr-2"></i>Max
-                                        Length</span>
-                                    <span class="text-white font-medium">1200 × 730 mm Precision</span>
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-red-500/20 flex items-center justify-center">
+                                        <i class="fas fa-route text-red-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">AG Balestrini Power Machining Centre</h3>
                                 </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i
-                                            class="fas fa-compress text-primary mr-2"></i>Footprint</span>
-                                    <span class="text-white font-medium">Compact</span>
-                                </div>
-                                <div class="flex items-center justify-between text-sm">
-                                    <span class="text-gray-400"><i class="fas fa-tachometer-alt text-primary mr-2"></i>5
-                                        spindle speed</span>
-                                    <span class="text-white font-medium"> 3000 / 4500 / 6000 / 7000 / 10000 rpm</span>
-                                </div>
-                            </div>
-
-                            <div class="flex gap-3">
-                                <button onclick="openQuoteModal('280C Compact')"
-                                    class="flex-1 py-3 bg-gradient-to-r from-primary to-blue-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/30 transition-all">
-                                    Get Quote
-                                </button>
-                                <button
-                                    class="px-4 py-3 border border-gray-600 rounded-lg text-gray-300 hover:border-primary hover:text-primary transition-all">
-                                    <i class="fas fa-download"></i>
-                                </button>
+                                <p class="text-sm text-gray-400">Balestrini Power</p>
                             </div>
                         </div>
                     </div>
-                </div>
+                </a>
+
+                <a href="{% url 'product_detail' 'ag-115' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby8.jpeg" alt="5 Axis CNC Router"
+                                    class="w-full h-50 object-cover transition-transform duration-500 group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                                </div>
+                            </div>
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-pink-500/20 flex items-center justify-center">
+                                        <i class="fas fa-cubes text-pink-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">AG Industrial Panel Saw AG2</h3>
+                                </div>
+                                <p class="text-sm text-gray-400">AG2 115 / AG2 130</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="{% url 'product_detail' 'ag-ek90' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby9.jpeg" alt="Corrugated Box Maker"
+                                    class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                                </div>
+                            </div>
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+                                        <i class="fas fa-box text-cyan-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">AG-EK90 Multipurpose Drilling Rig
+                                    </h3>
+                                </div>
+                                <p class="text-sm text-gray-400">AG-EK90</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <!-- AG-CR18 Micropile Drilling Rig -->
+                <a href="{% url 'product_detail' 'ag-cr18' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby10.jpeg" alt="AG-CR18 Micropile Drilling Rig"
+                                    class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110">
+
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                                </div>
+
+                                <!-- Product Badge -->
+                                <div class="absolute top-3 left-3">
+                                    <span
+                                        class="px-3 py-1 text-xs font-semibold rounded-full bg-cyan-500/20 text-cyan-400 border border-cyan-500/30">
+                                        ADVANCED DRILLING RIG
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+                                        <i class="fas fa-hard-hat text-cyan-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">
+                                        AG-CR18 Micropile Drilling Rig
+                                    </h3>
+                                </div>
+                                <p class="text-sm text-gray-400">AG-CR18</p>
+                                <p class="text-xs text-gray-500 mt-1">Micropile Drilling Rig</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </a>
+
+                <!-- AG-CR25 Micropile Drilling Rig -->
+                <a href="{% url 'product_detail' 'ag-cr25' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby11.jpeg" alt="AG-CR25 Micropile Drilling Rig"
+                                    class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110">
+
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                                </div>
+
+                                <!-- Product Badge -->
+                                <div class="absolute top-3 left-3">
+                                    <span
+                                        class="px-3 py-1 text-xs font-semibold rounded-full bg-cyan-500/20 text-cyan-400 border border-cyan-500/30">
+                                        ADVANCED DRILLING RIG
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+                                        <i class="fas fa-hard-hat text-cyan-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">
+                                        AG-CR25 Micropile Drilling Rig
+                                    </h3>
+                                </div>
+                                <p class="text-sm text-gray-400">AG-CR25</p>
+                                <p class="text-xs text-gray-500 mt-1">Micropile Drilling Rig</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </a>
+
+                <!-- AGequipment EK200 Drilling Rig -->
+                <a href="{% url 'product_detail' 'ag-ek200' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby12.jpeg" alt="AGequipment EK200 Drilling Rig"
+                                    class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110">
+
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                                </div>
+
+                                <!-- Product Badge -->
+                                <div class="absolute top-3 left-3">
+                                    <span
+                                        class="px-3 py-1 text-xs font-semibold rounded-full bg-cyan-500/20 text-cyan-400 border border-cyan-500/30">
+                                        HEAVY-DUTY DRILLING RIG
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+                                        <i class="fas fa-hard-hat text-cyan-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">
+                                        AGequipment EK200 Drilling Rig
+                                    </h3>
+                                </div>
+                                <p class="text-sm text-gray-400">EK200</p>
+                                <p class="text-xs text-gray-500 mt-1">Heavy-Duty Drilling Rig</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </a>
+
+                <!-- AG-EK160USM Drilling Rig -->
+                <a href="{% url 'product_detail' 'ag-ek160usm' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby13.jpeg" alt="AG-EK160USM Drilling Rig"
+                                    class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110">
+
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                                </div>
+
+                                <!-- Product Badge -->
+                                <div class="absolute top-3 left-3">
+                                    <span
+                                        class="px-3 py-1 text-xs font-semibold rounded-full bg-cyan-500/20 text-cyan-400 border border-cyan-500/30">
+                                        HEAVY-DUTY DRILLING RIG
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+                                        <i class="fas fa-hard-hat text-cyan-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">
+                                        AG-EK160USM Drilling Rig
+                                    </h3>
+                                </div>
+                                <p class="text-sm text-gray-400">AG-EK160USM</p>
+                                <p class="text-xs text-gray-500 mt-1">Heavy-Duty Drilling Rig</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </a>
+
+                <!-- AG-EK90M Drilling Rig -->
+                <a href="{% url 'product_detail' 'ag-ek90m' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby15.jpeg" alt="AG-EK90M Drilling Rig"
+                                    class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110">
+
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                                </div>
+
+                                <!-- Product Badge -->
+                                <div class="absolute top-3 left-3">
+                                    <span
+                                        class="px-3 py-1 text-xs font-semibold rounded-full bg-cyan-500/20 text-cyan-400 border border-cyan-500/30">
+                                        HEAVY-DUTY DRILLING RIG
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+                                        <i class="fas fa-hard-hat text-cyan-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">
+                                        AG-EK90M Drilling Rig
+                                    </h3>
+                                </div>
+                                <p class="text-sm text-gray-400">AG-EK90M</p>
+                                <p class="text-xs text-gray-500 mt-1">Heavy-Duty Drilling Rig</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </a>
+
+                <!-- AG Celaschi P30 Automatic Double-End Tenoner -->
+                <a href="{% url 'product_detail' 'ag-p30' %}" class="block group">
+                    <div class="masonry-item group">
+                        <div
+                            class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-800/50 to-gray-900/50 border border-gray-700/50 hover:border-primary/50 transition-all">
+
+                            <div class="relative overflow-hidden">
+                                <img src="../static/images/baby17.jpeg"
+                                    alt="AG Celaschi P30 Automatic Double-End Tenoner"
+                                    class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110">
+
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                                </div>
+
+                                <!-- Product Badge -->
+                                <div class="absolute top-3 left-3">
+                                    <span
+                                        class="px-3 py-1 text-xs font-semibold rounded-full bg-cyan-500/20 text-cyan-400 border border-cyan-500/30">
+                                        INDUSTRIAL WOODWORKING MACHINE
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="p-5">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <div class="w-8 h-8 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+                                        <i class="fas fa-industry text-cyan-400 text-sm"></i>
+                                    </div>
+                                    <h3 class="text-white font-semibold">
+                                        AG Celaschi P30 Automatic Double-End Tenoner
+                                    </h3>
+                                </div>
+                                <p class="text-sm text-gray-400">AG-P30</p>
+                                <p class="text-xs text-gray-500 mt-1">Industrial Woodworking Machine</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </a>
+
+
 
             </div>
         </div>
     </section>
+
 
     <!-- Comparison Table -->
     <section class="py-24 relative overflow-hidden">
@@ -992,11 +1508,11 @@
                     Get Free Consultation
                     <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
                 </a>
-                <a href="#"
+                <!-- <a href="#"
                     class="px-8 py-4 glass text-white font-semibold rounded-xl hover:bg-white/10 transition-all flex items-center justify-center gap-2">
                     <i class="fas fa-download text-primary"></i>
                     Download Full Catalog
-                </a>
+                </a> -->
             </div>
         </div>
     </section>
@@ -1004,172 +1520,311 @@
     <!-- Footer -->
     <footer class="py-16 bg-black/50 border-t border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+
+            <!-- Footer Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8 mb-12">
+
                 <!-- Logo & Social -->
                 <div>
                     <a href="#" class="flex items-center gap-3 mb-6">
-                        <img src="../static/images/logo.png" alt="Saw Logo"
-                            class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-blue-700 flex items-center justify-center glow">
-                        <!-- <div
-                            class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-blue-700 flex items-center justify-center">
-                            <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-                            </svg>
+                        <img src="../static/images/logo2.jpeg" alt="AG Equipment Logo"
+                            class="w-20 h-30 object-contain rounded-full">
+
+                        <!-- <div>
+                            <span class="text-xl font-display font-bold text-white">
+                                AG Equipment
+                            </span>
+                            <span class="text-xs text-primary block -mt-1">
+                                CNC MACHINERY
+                            </span>
                         </div> -->
-                        <div>
-                            <span class="text-xl font-display font-bold text-white">AG Equipment</span>
-                            <span class="text-xs text-primary block -mt-1">CNC MACHINERY</span>
-                        </div>
                     </a>
-                    <div class="flex gap-3">
-                        <a href="#"
+
+                    <!-- Social Media -->
+                    <div class="flex flex-wrap gap-3">
+                        <a href="#" aria-label="LinkedIn"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-linkedin-in"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Facebook"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-facebook-f"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="YouTube"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-youtube"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Twitter"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-twitter"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Pinterest"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-pinterest-p"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="VK"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-vk"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Instagram"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-instagram"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="TikTok"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-tiktok"></i>
                         </a>
                     </div>
+
+                    <div class="mt-6 border-t border-gray-800 pt-5">
+                        <p class="text-gray-400 text-sm leading-relaxed italic">
+                            Business Continuity. Built for the Unexpected.
+                        </p>
+                    </div>
                 </div>
+
 
                 <!-- Products -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">PRODUCTS</h4>
+                    <h4 class="text-white font-bold mb-6">
+                        PRODUCTS
+                    </h4>
+
                     <ul class="space-y-3">
-                        <li><a href="{% url 'products' %}"
-                                class="text-gray-400 hover:text-primary transition-colors text-sm">Furniture CNC
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}"
-                                class="text-gray-400 hover:text-primary transition-colors text-sm">CNC
-                                Router</a></li>
-                        <li><a href="{% url 'products' %}"
-                                class="text-gray-400 hover:text-primary transition-colors text-sm">CNC Laser
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}"
-                                class="text-gray-400 hover:text-primary transition-colors text-sm">Stone CNC
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}"
-                                class="text-gray-400 hover:text-primary transition-colors text-sm">Oscillating
-                                Knife Cutting Machine</a></li>
-                        <li><a href="{% url 'products' %}"
-                                class="text-gray-400 hover:text-primary transition-colors text-sm">Computer Beam
-                                Saw</a></li>
-                        <li><a href="{% url 'products' %}"
-                                class="text-gray-400 hover:text-primary transition-colors text-sm">CNC Nesting
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}"
-                                class="text-gray-400 hover:text-primary transition-colors text-sm">Edgebander
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}"
-                                class="text-gray-400 hover:text-primary transition-colors text-sm">CNC Drilling
-                                Machine</a></li>
-                    </ul>
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Furniture CNC Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Router
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Laser Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Stone CNC Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Oscillating Knife Cutting Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Computer Beam Saw
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Nesting Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Edgebander Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Drilling Machine
+                            </a>
+                        </li>
                     </ul>
                 </div>
+
 
                 <!-- About -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">ABOUT</h4>
+                    <h4 class="text-white font-bold mb-6">
+                        ABOUT
+                    </h4>
+
                     <ul class="space-y-3">
-                        <li><a href="{% url 'about' %}"
-                                class="text-gray-400 hover:text-primary transition-colors text-sm">About</a>
+                        <li>
+                            <a href="{% url 'about' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                About
+                            </a>
                         </li>
-                        <li><a href="{% url 'blog' %}"
-                                class="text-gray-400 hover:text-primary transition-colors text-sm">Blog</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">FAQ</a></li>
+
+                        <li>
+                            <a href="{% url 'blog' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Blog
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                FAQ
+                            </a>
+                        </li>
                     </ul>
                 </div>
 
+
+                <!-- Support -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">SUPPORT</h4>
+                    <h4 class="text-white font-bold mb-6">
+                        SUPPORT
+                    </h4>
+
                     <ul class="space-y-3">
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Technical
-                                Support</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Spare
-                                Parts</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Training</a>
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Technical Support
+                            </a>
                         </li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Warranty</a>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Spare Parts
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Training
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Warranty
+                            </a>
                         </li>
                     </ul>
                 </div>
 
-                <!-- Contact -->
+
+                <!-- Contact & Payment -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">CONTACT</h4>
-                    <ul class="space-y-3">
-                        <li class="text-gray-400 text-sm">agequipmentcompany0@gmail.com</li>
-                        <li class="text-gray-400 text-sm">+15042062277</li>
-                        <li class="text-gray-400 text-sm">3401 W Albany Broken Arrow, OK 74012</li>
+                    <h4 class="text-white font-bold mb-6">
+                        CONTACT
+                    </h4>
+
+                    <ul class="space-y-4">
+                        <li class="text-gray-400 text-sm break-words">
+                            <i class="fas fa-envelope text-primary mr-2"></i>
+                            agequipmentcompany0@gmail.com
+                        </li>
+
+                        <li class="text-gray-400 text-sm">
+                            <i class="fas fa-phone text-primary mr-2"></i>
+                            +15042062277
+                        </li>
+
+                        <li class="text-gray-400 text-sm leading-relaxed">
+                            <i class="fas fa-map-marker-alt text-primary mr-2"></i>
+                            3401 W Albany Broken Arrow, OK 74012
+                        </li>
                     </ul>
 
-                </div>
+                    <!-- Payment Methods Image -->
+                    <div class="mt-8">
+                        <h5 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">
+                            Payment Methods
+                        </h5>
 
-                <div class="mt-6">
-                    <h5 class="text-white font-bold mb-3 text-sm">PAYMENT METHOD:</h5>
-                    <ul class="space-y-2">
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>Letter of
-                            Credit</li>
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>CASH</li>
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>PAYPAL</li>
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>Western
-                            Union MoneyGram</li>
-                    </ul>
+                        <div class="bg-white rounded-xl p-3 shadow-lg border border-gray-200 w-full">
+                            <img src="../static/images/payment.jpeg"
+                                alt="AG Equipment accepted payment methods"
+                                class="w-full h-auto max-h-24 object-contain mx-auto" loading="lazy">
+                        </div>
+
+                        <p class="text-gray-500 text-xs mt-3 leading-relaxed">
+                            Convenient payment options for our customers.
+                        </p>
+                    </div>
                 </div>
 
             </div>
+
 
             <!-- Bottom Bar -->
             <div class="border-t border-gray-800 pt-8">
-                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-                    <div class="flex flex-wrap gap-4 text-sm">
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Payment Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Privacy Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Refund Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Shipping Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Return Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Guarantee and
-                            Warranty</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Terms of Use</a>
-                    </div>
+
+                <!-- Policy Links -->
+                <div class="flex flex-wrap justify-center gap-x-5 gap-y-4 text-sm text-center">
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Payment Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Privacy Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Refund Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Shipping Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Return Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Guarantee and Warranty
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Terms of Use
+                    </a>
+
                 </div>
-                <div class="mt-4 text-center">
-                    <span class="text-gray-500 text-sm">©2026 All Rights Reserved</span>
+
+                <!-- Copyright -->
+                <div class="mt-6 text-center">
+                    <span class="text-gray-500 text-sm">
+                        ©2015 AG Equipment Company, Inc. All Rights Reserved.
+                    </span>
                 </div>
+
             </div>
+
         </div>
     </footer>
 
     <!-- WhatsApp Float -->
-    <a href="#"
+    <!-- <a href="#"
         class="fixed bottom-8 right-8 z-50 w-14 h-14 bg-green-500 rounded-full flex items-center justify-center shadow-lg shadow-green-500/30 whatsapp-float hover:scale-110 transition-transform">
         <i class="fab fa-whatsapp text-white text-2xl"></i>
-    </a>
+    </a> -->
 
 
     <!-- Quote Request Modal -->

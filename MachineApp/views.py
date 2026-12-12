@@ -2,7 +2,6 @@ import logging
 logger = logging.getLogger(__name__)
 from django.shortcuts import render
 from django.http import HttpResponse, JsonResponse
-
 from MachineApp.services.email_service import QuoteEmailService
 from .models import Quote, Video
 import json
