@@ -5,6 +5,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <!-- Website Favicon -->
+    <link rel="icon" type="image/png" href="../static/images/logo1.png">
+    <link rel="shortcut icon" type="image/png" href="../static/images/logo1.png">
+    <link rel="apple-touch-icon" href="../static/images/logo1.png">
     <title>Stories - AGequipments</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link
@@ -463,7 +467,7 @@
                         </div>
                         <div class="p-5">
                             <p class="text-white font-semibold mb-2">"It Was A Great Amazing Experience"</p>
-                            <p class="text-sm text-gray-400 italic">"It was a great pleasure to visit DomBor Global. DomBor Global has an outstanding team and extensive expertise in machinery. A fantastic experience overall!"</p>
+                            <p class="text-sm text-gray-400 italic">"It was a great pleasure to visit AG equipment. AG equipment has an outstanding team and extensive expertise in machinery. A fantastic experience overall!"</p>
                             <div class="mt-4 flex items-center gap-2">
                                 <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
                                     <i class="fas fa-user text-primary text-xs"></i>
@@ -493,7 +497,7 @@
                             </div>
                         </div>
                         <div class="p-5">
-                            <p class="text-white font-semibold mb-2">"Definitely We Will Be DomBor Global Customers Again"</p>
+                            <p class="text-white font-semibold mb-2">"Definitely We Will Be AG equipment Customers Again"</p>
                             <p class="text-sm text-gray-400 italic">"Actually we are using that machine for two years and we have a very good experience with it. They have very professional salesteam and customer service. Definitely we will be their customers again."</p>
                             <div class="mt-4 flex items-center gap-2">
                                 <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
@@ -679,8 +683,8 @@
                             </div>
                         </div>
                         <div class="p-5">
-                            <p class="text-white font-semibold mb-2">"Growing Our Business with DomBor Global"</p>
-                            <p class="text-sm text-gray-400 italic">"Starting with one machine, we now run three 280HG units for our wardrobe factory. The reliability and 24/7 support from DomBor Global have been crucial to our growth across West Africa."</p>
+                            <p class="text-white font-semibold mb-2">"Growing Our Business with AG equipment"</p>
+                            <p class="text-sm text-gray-400 italic">"Starting with one machine, we now run three 280HG units for our wardrobe factory. The reliability and 24/7 support from AG equipment have been crucial to our growth across West Africa."</p>
                             <div class="mt-4 flex items-center gap-2">
                                 <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
                                     <i class="fas fa-user text-primary text-xs"></i>
@@ -711,7 +715,7 @@
                         </div>
                         <div class="p-5">
                             <p class="text-white font-semibold mb-2">"Best Value for Money in the Market"</p>
-                            <p class="text-sm text-gray-400 italic">"After comparing multiple brands, DomBor Global offered the best combination of price, quality, and support. The 380 Heavy Duty runs 24/7 in our facility without any issues. Highly recommended!"</p>
+                            <p class="text-sm text-gray-400 italic">"After comparing multiple brands, AG equipment offered the best combination of price, quality, and support. The 380 Heavy Duty runs 24/7 in our facility without any issues. Highly recommended!"</p>
                             <div class="mt-4 flex items-center gap-2">
                                 <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
                                     <i class="fas fa-user text-primary text-xs"></i>
@@ -784,7 +788,7 @@
                 Join thousands of satisfied customers worldwide. Let us help you transform your furniture production with precision CNC beam saw technology.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="{% url 'quote' %}"
+                <a href="{% url 'contact' %}"
                     class="group px-8 py-4 bg-gradient-to-r from-secondary to-orange-600 text-white font-bold rounded-xl hover:shadow-xl hover:shadow-secondary/30 transition-all glow-orange flex items-center justify-center gap-2">
                     <i class="fas fa-comments"></i>
                     Get Free Quote
@@ -800,155 +804,305 @@
     </section>
 
     <!-- Footer -->
-    <footer class="py-16 bg-black/50 border-t border-gray-800">
+   <footer class="py-16 bg-black/50 border-t border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+
+            <!-- Footer Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8 mb-12">
+
                 <!-- Logo & Social -->
                 <div>
                     <a href="#" class="flex items-center gap-3 mb-6">
-                        <img src="../static/images/logo.png" alt="Saw Logo"
-                            class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-blue-700 flex items-center justify-center glow">
-                        <!-- <div
-                            class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-blue-700 flex items-center justify-center">
-                            <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-                            </svg>
+                        <img src="../static/images/logo2.jpeg" alt="AG Equipment Logo"
+                            class="w-20 h-30 object-contain rounded-full">
+
+                        <!-- <div>
+                            <span class="text-xl font-display font-bold text-white">
+                                AG Equipment
+                            </span>
+                            <span class="text-xs text-primary block -mt-1">
+                                CNC MACHINERY
+                            </span>
                         </div> -->
-                        <div>
-                            <span class="text-xl font-display font-bold text-white">AG Equipment</span>
-                            <span class="text-xs text-primary block -mt-1">CNC MACHINERY</span>
-                        </div>
                     </a>
-                    <div class="flex gap-3">
-                        <a href="#"
+
+                    <!-- Social Media -->
+                    <div class="flex flex-wrap gap-3">
+                        <a href="#" aria-label="LinkedIn"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-linkedin-in"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Facebook"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-facebook-f"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="YouTube"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-youtube"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Twitter"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-twitter"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Pinterest"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-pinterest-p"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="VK"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-vk"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="Instagram"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-instagram"></i>
                         </a>
-                        <a href="#"
+
+                        <a href="#" aria-label="TikTok"
                             class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all">
                             <i class="fab fa-tiktok"></i>
                         </a>
                     </div>
+
+                    <div class="mt-6 border-t border-gray-800 pt-5">
+                        <p class="text-gray-400 text-sm leading-relaxed italic">
+                            Business Continuity. Built for the Unexpected.
+                        </p>
+                    </div>
                 </div>
+
 
                 <!-- Products -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">PRODUCTS</h4>
+                    <h4 class="text-white font-bold mb-6">
+                        PRODUCTS
+                    </h4>
+
                     <ul class="space-y-3">
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Furniture CNC
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">CNC
-                                Router</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">CNC Laser
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Stone CNC
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Oscillating
-                                Knife Cutting Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Computer Beam
-                                Saw</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">CNC Nesting
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Edgebander
-                                Machine</a></li>
-                        <li><a href="{% url 'products' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">CNC Drilling
-                                Machine</a></li>
-                    </ul>
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Furniture CNC Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Router
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Laser Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Stone CNC Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Oscillating Knife Cutting Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Computer Beam Saw
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Nesting Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Edgebander Machine
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'products' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                CNC Drilling Machine
+                            </a>
+                        </li>
                     </ul>
                 </div>
+
 
                 <!-- About -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">ABOUT</h4>
+                    <h4 class="text-white font-bold mb-6">
+                        ABOUT
+                    </h4>
+
                     <ul class="space-y-3">
-                        <li><a href="{% url 'about' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">About</a>
+                        <li>
+                            <a href="{% url 'about' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                About
+                            </a>
                         </li>
-                        <li><a href="{% url 'blog' %}" class="text-gray-400 hover:text-primary transition-colors text-sm">Blog</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">FAQ</a></li>
+
+                        <li>
+                            <a href="{% url 'blog' %}"
+                                class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Blog
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                FAQ
+                            </a>
+                        </li>
                     </ul>
                 </div>
 
+
+                <!-- Support -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">SUPPORT</h4>
+                    <h4 class="text-white font-bold mb-6">
+                        SUPPORT
+                    </h4>
+
                     <ul class="space-y-3">
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Technical
-                                Support</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Spare
-                                Parts</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Training</a>
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Technical Support
+                            </a>
                         </li>
-                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Warranty</a>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Spare Parts
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Training
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">
+                                Warranty
+                            </a>
                         </li>
                     </ul>
                 </div>
 
-                <!-- Contact -->
+
+                <!-- Contact & Payment -->
                 <div>
-                    <h4 class="text-white font-bold mb-6">CONTACT</h4>
-                    <ul class="space-y-3">
-                        <li class="text-gray-400 text-sm">agequipmentcompany0@gmail.com</li>
-                        <li class="text-gray-400 text-sm">+15042062277</li>
-                        <li class="text-gray-400 text-sm">3401 W Albany Broken Arrow, OK 74012</li>
+                    <h4 class="text-white font-bold mb-6">
+                        CONTACT
+                    </h4>
+
+                    <ul class="space-y-4">
+                        <li class="text-gray-400 text-sm break-words">
+                            <i class="fas fa-envelope text-primary mr-2"></i>
+                            agequipmentcompany0@gmail.com
+                        </li>
+
+                        <li class="text-gray-400 text-sm">
+                            <i class="fas fa-phone text-primary mr-2"></i>
+                            +15042062277
+                        </li>
+
+                        <li class="text-gray-400 text-sm leading-relaxed">
+                            <i class="fas fa-map-marker-alt text-primary mr-2"></i>
+                            3401 W Albany Broken Arrow, OK 74012
+                        </li>
                     </ul>
 
-                </div>
+                    <!-- Payment Methods Image -->
+                    <div class="mt-8">
+                        <h5 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">
+                            Payment Methods
+                        </h5>
 
-                <div class="mt-6">
-                    <h5 class="text-white font-bold mb-3 text-sm">PAYMENT METHOD:</h5>
-                    <ul class="space-y-2">
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>Letter of
-                            Credit</li>
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>CASH</li>
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>PAYPAL</li>
-                        <li class="text-gray-400 text-sm"><i class="fas fa-check text-primary mr-2"></i>Western
-                            Union MoneyGram</li>
-                    </ul>
+                        <div class="bg-white rounded-xl p-3 shadow-lg border border-gray-200 w-full">
+                            <img src="../static/images/payment.jpeg"
+                                alt="AG Equipment accepted payment methods"
+                                class="w-full h-auto max-h-24 object-contain mx-auto" loading="lazy">
+                        </div>
+
+                        <p class="text-gray-500 text-xs mt-3 leading-relaxed">
+                            Convenient payment options for our customers.
+                        </p>
+                    </div>
                 </div>
 
             </div>
+
 
             <!-- Bottom Bar -->
             <div class="border-t border-gray-800 pt-8">
-                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-                    <div class="flex flex-wrap gap-4 text-sm">
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Payment Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Privacy Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Refund Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Shipping Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Return Policy</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Guarantee and
-                            Warranty</a>
-                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Terms of Use</a>
-                    </div>
+
+                <!-- Policy Links -->
+                <div class="flex flex-wrap justify-center gap-x-5 gap-y-4 text-sm text-center">
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Payment Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Privacy Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Refund Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Shipping Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Return Policy
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Guarantee and Warranty
+                    </a>
+
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        Terms of Use
+                    </a>
+
                 </div>
-                <div class="mt-4 text-center">
-                    <span class="text-gray-500 text-sm">©2026 All Rights Reserved</span>
+
+                <!-- Copyright -->
+                <div class="mt-6 text-center">
+                    <span class="text-gray-500 text-sm">
+                        ©2015 AG Equipment Company, Inc. All Rights Reserved.
+                    </span>
                 </div>
+
             </div>
+
         </div>
     </footer>
 
@@ -1064,7 +1218,7 @@
                 flag: 'https://flagcdn.com/w80/it.png',
                 country: 'Italian Customer',
                 title: 'It Was A Great Amazing Experience',
-                quote: '"It was a great pleasure to visit DomBor Global. DomBor Global has an outstanding team and extensive expertise in machinery. A fantastic experience overall!"',
+                quote: '"It was a great pleasure to visit AG equipment. AG equipment has an outstanding team and extensive expertise in machinery. A fantastic experience overall!"',
                 rating: 5,
                 industry: 'Custom Furniture',
                 machine: 'ELECNC-280 Standard',
@@ -1073,7 +1227,7 @@
             us: {
                 flag: 'https://flagcdn.com/w80/us.png',
                 country: 'US Customer',
-                title: 'Definitely We Will Be DomBor Global Customers Again',
+                title: 'Definitely We Will Be AG equipment Customers Again',
                 quote: '"Actually we are using that machine for two years and we have a very good experience with it. They have very professional salesteam and customer service. Definitely we will be their customers again."',
                 rating: 5,
                 industry: 'Mass Production',
@@ -1133,8 +1287,8 @@
             nigeria: {
                 flag: 'https://flagcdn.com/w80/ng.png',
                 country: 'Nigerian Customer',
-                title: 'Growing Our Business with DomBor Global',
-                quote: '"Starting with one machine, we now run three 280HG units for our wardrobe factory. The reliability and 24/7 support from DomBor Global have been crucial to our growth across West Africa."',
+                title: 'Growing Our Business with AG equipment',
+                quote: '"Starting with one machine, we now run three 280HG units for our wardrobe factory. The reliability and 24/7 support from AG equipment have been crucial to our growth across West Africa."',
                 rating: 5,
                 industry: 'Wardrobe Production',
                 machine: '280HG Automatic Loading',
@@ -1144,7 +1298,7 @@
                 flag: 'https://flagcdn.com/w80/in.png',
                 country: 'Indian Customer',
                 title: 'Best Value for Money in the Market',
-                quote: '"After comparing multiple brands, DomBor Global offered the best combination of price, quality, and support. The 380 Heavy Duty runs 24/7 in our facility without any issues. Highly recommended!"',
+                quote: '"After comparing multiple brands, AG equipment offered the best combination of price, quality, and support. The 380 Heavy Duty runs 24/7 in our facility without any issues. Highly recommended!"',
                 rating: 5,
                 industry: 'Mass Production',
                 machine: '380 Heavy Duty',
