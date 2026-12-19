@@ -2270,6 +2270,546 @@ PRODUCTS = {
 },
 
 
+
+'agm-x100408': {
+    'name': 'AGM Machinery Trade-In Program',
+    'model': 'AGM-X100408',
+    'category': 'Machinery Trade-In Services',
+    'badge': 'MACHINERY TRADE-IN PROGRAM',
+    'image': 'images/p1.jpeg',
+
+    'description': (
+        'AG Equipment is your one-source machinery partner, dedicated '
+        'to keeping your shop and production operations running smoothly. '
+        'Our Machinery Trade-In Program provides an affordable and '
+        'convenient way to upgrade your existing equipment. Whether you '
+        'need newer machinery, greater functionality, increased capacity, '
+        'or faster production, we accept trade-ins on your existing '
+        'equipment. We evaluate and appraise your current machinery and '
+        'provide credit towards the purchase of another machine. You '
+        'simply pay the difference between the approved trade-in credit '
+        'and the price of your selected equipment. You can also trade '
+        'your existing machinery for newer, higher-quality used equipment. '
+        'Contact our team today to have your equipment evaluated and '
+        'discover your upgrade opportunities.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {'label': 'Product name', 'value': 'AGM Machinery Trade-In Program'},
+                {'label': 'Model number', 'value': 'AGM-X100408'},
+                {'label': 'Service type', 'value': 'Machinery Trade-In and Upgrade'},
+                {'label': 'Provider', 'value': 'AG Equipment Company'},
+                {'label': 'Equipment condition accepted', 'value': 'Subject to Evaluation and Appraisal'},
+            ],
+        },
+        {
+            'title': 'Trade-In Benefits',
+            'items': [
+                {'label': 'Equipment upgrade', 'value': 'Trade old machinery for newer equipment'},
+                {'label': 'Improved functionality', 'value': 'Upgrade to equipment with additional capabilities'},
+                {'label': 'Production improvement', 'value': 'Access bigger, better, or faster machinery'},
+                {'label': 'Used equipment option', 'value': 'Trade for newer, better-quality used equipment'},
+                {'label': 'Trade-in valuation', 'value': 'Equipment evaluation and appraisal'},
+            ],
+        },
+        {
+            'title': 'Trade-In Process',
+            'items': [
+                {'label': 'Step 1', 'value': 'Contact AG Equipment to discuss your trade-in'},
+                {'label': 'Step 2', 'value': 'Submit your existing equipment for evaluation'},
+                {'label': 'Step 3', 'value': 'Receive an appraisal and trade-in credit'},
+                {'label': 'Step 4', 'value': 'Select your replacement equipment'},
+                {'label': 'Step 5', 'value': 'Pay the difference after applying your trade-in credit'},
+                {'label': 'Step 6', 'value': 'Complete your equipment upgrade'},
+            ],
+        },
+        {
+            'title': 'Available Upgrade Options',
+            'items': [
+                {'label': 'New machinery', 'value': 'Trade existing equipment towards new machinery'},
+                {'label': 'Used machinery', 'value': 'Trade existing equipment towards newer used machinery'},
+                {'label': 'Larger equipment', 'value': 'Upgrade to bigger machinery'},
+                {'label': 'Advanced equipment', 'value': 'Upgrade to machinery with greater functionality'},
+                {'label': 'Faster equipment', 'value': 'Upgrade to machinery with improved production capabilities'},
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'Professional Machinery Evaluation',
+        'Equipment Appraisal',
+        'Trade-In Credit Towards Replacement Machinery',
+        'New Equipment Upgrade Options',
+        'Newer and Better Used Equipment Options',
+    ],
+
+    'tooling_included': [],
+
+    'safety_protections': [],
+
+    'electrical_note': (
+        'This listing represents a machinery trade-in service rather '
+        'than a physical machine. Electrical requirements depend on '
+        'the replacement equipment selected. Confirm machine-specific '
+        'electrical requirements with AG Equipment.'
+    ),
+
+    'accessory_note': (
+        'Trade-in value is determined following equipment evaluation '
+        'and appraisal. The approved credit is applied towards the '
+        'purchase of selected replacement machinery. The customer '
+        'pays the difference between the approved trade-in credit '
+        'and the replacement equipment price. Contact AG Equipment '
+        'for evaluation, appraisal and available upgrade options.'
+    ),
+},
+
+
+
+'ag-morbidelli-105': {
+    'name': 'Morbidelli X100 Nesting CNC Machining Center',
+    'model': 'AG-Morbidelli-105',
+    'category': 'Nesting CNC Machining Center',
+    'badge': 'ADVANCED NESTING CNC MACHINE',
+    'image': 'images/p2.jpeg',
+
+    'description': (
+        'The Morbidelli X100 is a next-generation nesting CNC machining '
+        'center designed to meet the growing demand for flexible '
+        'manufacturing and batch-one production. Engineered to deliver '
+        'an excellent price-performance ratio, high productivity and '
+        'versatile machining capabilities, the machine is suitable for '
+        'modern woodworking and panel processing operations. It features '
+        'a 5x12 working table, ProSpace technology, a powerful routing '
+        'unit, advanced drilling capabilities and flexible tool storage. '
+        'Available in multiple configurations, including Stand Alone, '
+        'Rake & Belt, Full Cell, and Full Cell with Auto Labeling. '
+        'Installation is included, with FOB delivery options available '
+        'from Duluth, Georgia or Carson, California.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {'label': 'Product name', 'value': 'Morbidelli X100 Nesting CNC Machining Center'},
+                {'label': 'Model number', 'value': 'AG-Morbidelli-105'},
+                {'label': 'Machine type', 'value': 'Nesting CNC Machining Center'},
+                {'label': 'Manufacturer series', 'value': 'Morbidelli X100'},
+                {'label': 'Application', 'value': 'Flexible and Batch-One Production'},
+                {'label': 'Installation', 'value': 'Included'},
+                {'label': 'FOB locations', 'value': 'Duluth, GA or Carson, CA'},
+                {'label': 'Table configuration', 'value': '5x12 Table'},
+            ],
+        },
+        {
+            'title': 'Available Machine Configurations',
+            'items': [
+                {
+                    'label': 'Stand Alone',
+                    'value': '5x12 Table, ProSpace, 13 HP Router, F16VLL Drill, R12 Tool Storage, 8 Vacuum Zones, Two 300 m³/h Pumps and Rake',
+                },
+                {
+                    'label': 'Rake & Belt',
+                    'value': '5x12 Table, ProSpace, 13 HP Router, F16VLL Drill, R12 Tool Storage, 8 Vacuum Zones, Two 300 m³/h Pumps, Rake and Belt',
+                },
+                {
+                    'label': 'Full Cell',
+                    'value': '5x12 Table, ProSpace, 13 HP Router, F16VLL Drill, R12 Tool Storage, 8 Vacuum Zones, Two 300 m³/h Pumps and Full Cell',
+                },
+                {
+                    'label': 'Full Cell & Auto Labeling',
+                    'value': '5x12 Table, ProSpace, 13 HP Router, F16VLL Drill, R12 Tool Storage, 8 Vacuum Zones, Two 300 m³/h Pumps, Full Cell and Auto-Labeling',
+                },
+            ],
+        },
+        {
+            'title': 'Working Areas',
+            'items': [
+                {'label': 'X-Y axes dimensions 1', 'value': '2556 x 1296 mm (100 x 51 inches)'},
+                {'label': 'X-Y axes dimensions 2', 'value': '3756 x 1596 mm (147 x 62.8 inches)'},
+                {'label': 'X-Y axes dimensions 3', 'value': '3756 x 1896 mm (147 x 74.6 inches)'},
+                {'label': 'X-Y axes dimensions 4', 'value': '3156 x 2216 mm (124 x 87 inches)'},
+                {'label': 'X-Y axes dimensions 5', 'value': '4356 x 2216 mm (171 x 87 inches)'},
+                {'label': 'Z-axis panel passage', 'value': '150 mm (5.9 inches)'},
+            ],
+        },
+        {
+            'title': 'Axis Performance',
+            'items': [
+                {'label': 'Vectorial speed X-Y axes', 'value': '70 m/min (230 ft/min)'},
+                {'label': 'Technology', 'value': 'ProSpace Version'},
+            ],
+        },
+        {
+            'title': 'Routing Unit',
+            'items': [
+                {'label': 'Routing motor power', 'value': 'Up to 15 kW (20.5 HP)'},
+                {'label': 'Maximum rotation speed', 'value': '24,000 rpm'},
+                {'label': 'Tool changer capacity', 'value': 'Up to 31 positions'},
+                {'label': 'Router configuration', 'value': '3-4 Axis'},
+            ],
+        },
+        {
+            'title': 'Drilling Unit',
+            'items': [
+                {'label': 'Independent vertical spindles', 'value': 'Up to 16'},
+                {'label': 'Independent horizontal spindles', 'value': 'Up to 8'},
+                {'label': 'Maximum rotation speed', 'value': '8,000 rpm'},
+                {'label': 'Integrated blades', 'value': 'Up to 2'},
+            ],
+        },
+        {
+            'title': 'Vacuum and Tooling System',
+            'items': [
+                {'label': 'Vacuum zones', 'value': '8'},
+                {'label': 'Vacuum pumps', 'value': 'Two pumps'},
+                {'label': 'Pump capacity', 'value': '300 m³/h each'},
+                {'label': 'Tool storage', 'value': 'R12 Tool Storage'},
+                {'label': 'Drilling system', 'value': 'F16VLL Drill'},
+            ],
+        },
+        {
+            'title': 'Installation and Delivery',
+            'items': [
+                {'label': 'Installation', 'value': 'Included'},
+                {'label': 'FOB location 1', 'value': 'Duluth, Georgia, USA'},
+                {'label': 'FOB location 2', 'value': 'Carson, California, USA'},
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        '5x12 Working Table',
+        'ProSpace Technology',
+        '13 HP Router',
+        'F16VLL Drilling Unit',
+        'R12 Tool Storage',
+        '8 Vacuum Zones',
+        'Two 300 m³/h Vacuum Pumps',
+        'Rake System',
+        'Up to 31 Tool Changer Positions',
+        'Up to 16 Independent Vertical Spindles',
+        'Up to 8 Independent Horizontal Spindles',
+        'Installation Included',
+    ],
+
+    'tooling_included': [
+        'R12 Tool Storage System',
+        'F16VLL Drilling Unit',
+        'Up to 31 Tool Changer Positions',
+        'Integrated Blades (Up to 2)',
+    ],
+
+    'safety_protections': [],
+
+    'electrical_note': (
+        'The routing unit is rated at up to 15 kW (20.5 HP), while '
+        'the supplied configuration information specifies a 13 HP '
+        'router. These figures are retained as provided and may '
+        'represent different routing configurations. Confirm the '
+        'exact installed motor rating, voltage, frequency, phase '
+        'and electrical requirements with AG Equipment before ordering.'
+    ),
+
+    'accessory_note': (
+        'The Morbidelli X100 is available in four configurations: '
+        'Stand Alone, Rake & Belt, Full Cell, and Full Cell & Auto '
+        'Labeling. Equipment and accessories vary by configuration. '
+        'Installation is included. FOB delivery is available from '
+        'Duluth, GA or Carson, CA. Contact AG Equipment to confirm '
+        'the selected configuration, pricing, availability and '
+        'installation arrangements.'
+    ),
+},
+
+
+
+'agm-dmc-sd-60': {
+    'name': 'AGM DMC SD 60 Wide Belt Sander',
+    'model': 'AGM DMC SD 60',
+    'category': 'Heavy-Duty Wide Belt Sander',
+    'badge': 'INDUSTRIAL WIDE BELT SANDER',
+    'image': 'images/p4.jpeg',
+
+    'description': (
+        'The AGM DMC SD 60 is a versatile, heavy-duty wide belt sander '
+        'engineered for precision calibration and high-quality finishing '
+        'of solid timber, veneered panels and painted materials. Available '
+        'in working widths of 1100 mm and 1350 mm, the machine offers '
+        'single-head, twin-head (M2) and triple-head (M3) configurations. '
+        'Its flexible roller and combination roller/pad head sequences '
+        'allow operators to achieve two or three different grit finishes '
+        'in a single pass. With rubber-coated and grooved steel contact '
+        'rollers, the SD 60 delivers excellent versatility for demanding '
+        'industrial sanding applications. For heavy-duty calibration, '
+        'an optional HPL planning head featuring a spiral knife block '
+        'is available.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {'label': 'Product name', 'value': 'AGM DMC SD 60 Wide Belt Sander'},
+                {'label': 'Model', 'value': 'AGM DMC SD 60'},
+                {'label': 'Machine type', 'value': 'Heavy-Duty Wide Belt Sander'},
+                {'label': 'Manufacturer series', 'value': 'DMC SD 60'},
+                {'label': 'Applications', 'value': 'Calibration and Surface Finishing'},
+                {'label': 'Power supply', 'value': '3 Phase'},
+                {'label': 'Motor', 'value': 'Various Motor Configurations'},
+            ],
+        },
+        {
+            'title': 'Machine Configurations',
+            'items': [
+                {'label': 'Single-head configuration', 'value': 'Single Sanding Head'},
+                {'label': 'M2 configuration', 'value': 'Twin-Head Sanding Configuration'},
+                {'label': 'M3 configuration', 'value': 'Triple-Head Sanding Configuration'},
+                {'label': 'Head type', 'value': 'Roller / Combination (Roller & Pad)'},
+                {'label': 'Sanding sequences', 'value': 'Two or Three Grit Sizes in a Single Pass'},
+            ],
+        },
+        {
+            'title': 'Working Capacity',
+            'items': [
+                {'label': 'Working width option 1', 'value': '1100 mm'},
+                {'label': 'Working width option 2', 'value': '1350 mm'},
+                {'label': 'Minimum working thickness', 'value': '4 mm'},
+                {'label': 'Maximum working thickness', 'value': '170 mm'},
+                {'label': 'Working thickness range', 'value': '4 - 170 mm'},
+            ],
+        },
+        {
+            'title': 'Contact Roller Specifications',
+            'items': [
+                {'label': 'Contact roller diameter', 'value': '120 - 320 mm'},
+                {'label': 'Roller material option 1', 'value': 'Rubber-Coated'},
+                {'label': 'Roller material option 2', 'value': 'Grooved Steel'},
+                {'label': 'Roller types', 'value': 'Rubber or Steel'},
+            ],
+        },
+        {
+            'title': 'Sanding System',
+            'items': [
+                {'label': 'Sanding belt length', 'value': '2150 mm'},
+                {'label': 'Feed belt speed option 1', 'value': '4.5 m/min'},
+                {'label': 'Feed belt speed option 2', 'value': '9 m/min'},
+                {'label': 'Finishing capability', 'value': 'Two or Three Grit Sizes in One Pass'},
+                {'label': 'Head sequences', 'value': 'Roller and Combination Roller/Pad'},
+            ],
+        },
+        {
+            'title': 'Special Features and Options',
+            'items': [
+                {'label': 'HPL planning head', 'value': 'Available as an Option'},
+                {'label': 'Planning head technology', 'value': 'Spiral Knife Block'},
+                {'label': 'Post-planning finishing', 'value': 'One or Two Additional Grits'},
+                {'label': 'Finishing option packs', 'value': 'Three Pre-Configured Option Packs'},
+                {'label': 'Calibration capability', 'value': 'Heavy-Duty Calibration Operations'},
+            ],
+        },
+        {
+            'title': 'Supported Materials',
+            'items': [
+                {'label': 'Material 1', 'value': 'Solid Timber'},
+                {'label': 'Material 2', 'value': 'Veneered Panels'},
+                {'label': 'Material 3', 'value': 'Painted Materials'},
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'Heavy-Duty Wide Belt Sanding System',
+        'Roller / Combination Roller and Pad Head Options',
+        '1100 mm or 1350 mm Working Width Options',
+        'Single, Twin-Head (M2) or Triple-Head (M3) Configurations',
+        'Rubber-Coated or Grooved Steel Contact Rollers',
+        '2150 mm Sanding Belt Length',
+        'Variable Feed Belt Speed Options',
+        'Three Pre-Configured Finishing Option Packs',
+        '3-Phase Power System',
+    ],
+
+    'tooling_included': [
+        'Roller Sanding Heads',
+        'Combination Roller and Pad Heads',
+        'Rubber-Coated Contact Roller Options',
+        'Grooved Steel Contact Roller Options',
+    ],
+
+    'safety_protections': [],
+
+    'electrical_note': (
+        'The AGM DMC SD 60 operates on a three-phase power supply. '
+        'Specific motor ratings, voltage, frequency, current and '
+        'connected load depend on the selected machine configuration. '
+        'Contact AG Equipment to confirm the exact electrical '
+        'requirements before installation.'
+    ),
+
+    'accessory_note': (
+        'The AGM DMC SD 60 offers multiple head configurations, '
+        'contact roller options and finishing arrangements. An optional '
+        'HPL planning head with a spiral knife block is available for '
+        'heavy-duty calibration operations. Three pre-configured '
+        'finishing option packs are available for solid timber, '
+        'veneered panels and painted materials. Contact AG Equipment '
+        'for detailed configuration options, pricing or to arrange '
+        'a working demonstration.'
+    ),
+},
+
+
+'agm-area-5-axis-cnc': {
+    'name': 'AGM AREA 5-Axis CNC Timber Construction Machine',
+    'model': 'AGM AREA',
+    'category': '5-Axis CNC Timber Machining Center',
+    'badge': 'ADVANCED 5-AXIS CNC TIMBER MACHINING',
+    'image': 'images/p7.jpeg',
+
+    'description': (
+        'The AGM AREA is an advanced 5-axis CNC machining center '
+        'specifically designed for the production of cross-laminated '
+        'timber (CLT) housing panels and large structural timber '
+        'elements. Featuring a mobile gantry structure and modular '
+        'machine configuration, it processes walls, floors, straight '
+        'and curved structural beams, insulating panels and caravan '
+        'wall panels. The machine accommodates exceptionally large '
+        'timber elements up to 4.5 metres wide and 50 metres long. '
+        'Its 5-axis routing head supports complex machining operations, '
+        'including the processing of thick structural elements. '
+        'Combined with Maestro Beam & Wall software, automatic BTL '
+        'program generation and 3D production simulation, the AGM AREA '
+        'delivers flexible machining, precise production planning and '
+        'efficient timber construction manufacturing.'
+    ),
+
+    'specification_groups': [
+        {
+            'title': 'General Information',
+            'items': [
+                {'label': 'Product name', 'value': 'AGM AREA 5-Axis CNC Machine'},
+                {'label': 'Model', 'value': 'AGM AREA'},
+                {'label': 'Machine type', 'value': '5-Axis CNC Timber Machining Center'},
+                {'label': 'Primary application', 'value': 'CLT Housing Panel Production'},
+                {'label': 'Machine structure', 'value': 'Mobile Gantry Structure'},
+                {'label': 'Machine configuration', 'value': 'Modular Composition'},
+                {'label': 'Routing system', 'value': '5-Axis Routing Head'},
+            ],
+        },
+        {
+            'title': 'Machining Capacity',
+            'items': [
+                {'label': 'Maximum working width', 'value': '4.5 metres'},
+                {'label': 'Maximum working length', 'value': '50 metres'},
+                {'label': 'Maximum element dimensions', 'value': '4.5 m Wide x 50 m Long'},
+                {'label': 'Machining capability', 'value': 'Large Timber Construction Elements'},
+                {'label': 'Processing technology', 'value': '5-Axis CNC Routing'},
+            ],
+        },
+        {
+            'title': 'Supported Applications',
+            'items': [
+                {'label': 'Application 1', 'value': 'Cross-Laminated Timber (CLT) Walls'},
+                {'label': 'Application 2', 'value': 'CLT Floors'},
+                {'label': 'Application 3', 'value': 'Curved Structural Beams'},
+                {'label': 'Application 4', 'value': 'Straight Structural Beams'},
+                {'label': 'Application 5', 'value': 'Insulating Panels'},
+                {'label': 'Application 6', 'value': 'Caravan Wall Panels'},
+                {'label': 'Additional capability', 'value': 'Machining of Thick Structural Elements'},
+            ],
+        },
+        {
+            'title': 'Worktable and Loading System',
+            'items': [
+                {'label': 'Worktable access', 'value': 'Easy Access Design'},
+                {'label': 'Loading system', 'value': 'Sliding Tracks'},
+                {'label': 'Track design', 'value': 'Low Vertical Profile'},
+                {'label': 'Machine footprint', 'value': 'Reduced Footprint'},
+                {'label': 'Loading advantage', 'value': 'Effortless Loading of Large Timber Elements'},
+            ],
+        },
+        {
+            'title': 'Maestro Beam & Wall Software',
+            'items': [
+                {'label': 'Software', 'value': 'Maestro Beam & Wall'},
+                {'label': 'Primary function', 'value': 'Timber Construction Programming'},
+                {'label': 'Automatic programming', 'value': 'Automatic Machine Program Generation'},
+                {'label': 'Supported standard', 'value': 'BTL Format'},
+                {'label': 'File compatibility', 'value': 'Import of Other File Formats'},
+                {'label': 'Production planning', 'value': 'Automated CNC Program Generation'},
+            ],
+        },
+        {
+            'title': 'Simulation and Production Control',
+            'items': [
+                {'label': 'Simulation system', 'value': '3D Simulation Station'},
+                {'label': 'Collision management', 'value': 'Collision Risk Prevention'},
+                {'label': 'Production time calculation', 'value': 'Precise Production Time Estimation'},
+                {'label': 'Simulation capability', 'value': '3D Machining Simulation'},
+                {'label': 'Production planning', 'value': 'Improved Production Planning and Efficiency'},
+            ],
+        },
+        {
+            'title': 'Key Advantages',
+            'items': [
+                {'label': 'Flexible machining', 'value': 'Multiple Timber Construction Applications'},
+                {'label': 'Large-format processing', 'value': 'Up to 4.5 m Wide and 50 m Long'},
+                {'label': 'Advanced machining', 'value': '5-Axis Routing Operations'},
+                {'label': 'Easy material handling', 'value': 'Accessible Worktable and Sliding Tracks'},
+                {'label': 'Automated programming', 'value': 'BTL-Based CNC Program Generation'},
+                {'label': 'Collision prevention', 'value': '3D Simulation-Based Collision Management'},
+                {'label': 'Production accuracy', 'value': 'Precise Production Time Calculation'},
+            ],
+        },
+    ],
+
+    'standard_equipment': [
+        'Mobile Gantry Machine Structure',
+        'Modular Machine Composition',
+        '5-Axis Routing Head',
+        'Large-Format Timber Processing Capability',
+        'Sliding Track Loading System',
+        'Low-Profile Worktable Access',
+        'Maestro Beam & Wall Software',
+        'BTL-Based Automatic CNC Programming',
+        '3D Production Simulation Station',
+    ],
+
+    'tooling_included': [
+        '5-Axis CNC Routing Head',
+        'Advanced Timber Machining System',
+    ],
+
+    'safety_protections': [
+        '3D Simulation-Based Collision Risk Prevention',
+    ],
+
+    'electrical_note': (
+        'Detailed electrical specifications, including installed '
+        'motor power, voltage, frequency, current and phase, were '
+        'not included in the supplied product information. Contact '
+        'AG Equipment to confirm the electrical requirements for '
+        'the selected machine configuration.'
+    ),
+
+    'accessory_note': (
+        'The AGM AREA supports large-format timber construction '
+        'machining and is equipped with Maestro Beam & Wall software '
+        'for automated programming from BTL files and other supported '
+        'formats. Its 3D simulation station assists with collision '
+        'prevention and production time estimation. Contact AG Equipment '
+        'for detailed machine configurations, available accessories, '
+        'pricing and a technical demonstration.'
+    ),
+},
+
+
+
 'ag-p30': {
     'name': 'AG Celaschi P30 Automatic Double-End Tenoner',
     'model': 'AG-P30',
