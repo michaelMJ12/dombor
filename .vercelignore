@@ -1,0 +1,6 @@
+
+.venv/
+.git/
+__pycache__/
+*.py[cod]
+database_backups/
