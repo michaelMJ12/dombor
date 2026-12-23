@@ -1814,7 +1814,7 @@ PRODUCTS = {
 
 'ag-ek200': {
     'name': 'AGequipment EK200 Drilling Rig',
-    'model': 'AG EK200',
+    'model': 'AG-EK200',
     'category': 'Heavy-Duty Drilling Rig',
     'badge': 'HEAVY-DUTY DRILLING RIG',
     'image': 'images/baby12.jpeg',
@@ -2092,7 +2092,7 @@ PRODUCTS = {
 
 'ag-ek90m': {
     'name': 'AG-EK90M Drilling Rig',
-    'model': 'AG EK90M',
+    'model': 'AG-EK90M',
     'category': 'Heavy-Duty Drilling Rig',
     'badge': 'HEAVY-DUTY DRILLING RIG',
     'image': 'images/baby15.jpeg',
@@ -2180,7 +2180,7 @@ PRODUCTS = {
 
 'ag-ek240': {
     'name': 'AG-EK240 Drilling Rig',
-    'model': 'AG EK240',
+    'model': 'AG-EK240',
     'category': 'Heavy-Duty Drilling Rig',
     'badge': 'HEAVY-DUTY DRILLING RIG',
     'image': 'images/baby16.jpeg',
@@ -2530,7 +2530,7 @@ PRODUCTS = {
 
 'agm-dmc-sd-60': {
     'name': 'AGM DMC SD 60 Wide Belt Sander',
-    'model': 'AGM DMC SD 60',
+    'model': 'AGM-DMC-SD-60',
     'category': 'Heavy-Duty Wide Belt Sander',
     'badge': 'INDUSTRIAL WIDE BELT SANDER',
     'image': 'images/p4.jpeg',
@@ -2666,7 +2666,7 @@ PRODUCTS = {
 
 'agm-area-5-axis-cnc': {
     'name': 'AGM AREA 5-Axis CNC Timber Construction Machine',
-    'model': 'AGM AREA',
+    'model': 'AGM-AREA-5-AXIS-CNC',
     'category': '5-Axis CNC Timber Machining Center',
     'badge': 'ADVANCED 5-AXIS CNC TIMBER MACHINING',
     'image': 'images/p7.jpeg',
