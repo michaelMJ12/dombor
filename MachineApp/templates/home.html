@@ -833,7 +833,8 @@
             <div class="overflow-hidden">
                 <div class="infinite-track " id="product-track">
 
-                    <a href="{% url 'product_detail' 'agm-area-5-axis-cnc' %}" class="block flex-shrink-0 w-80 mx-4 group"
+                    <a href="{% url 'product_detail' 'agm-area-5-axis-cnc' %}"
+                        class="block flex-shrink-0 w-80 mx-4 group"
                         aria-label="View AGM AREA 5-Axis CNC Machine specifications">
 
                         <div
@@ -2283,7 +2284,7 @@
                             <!-- VIDEO -->
                             <video id="video-{{ item.id }}"
                                 class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110"
-                                preload="metadata">
+                                preload="auto">
 
                                 <source src="{{ item.video.url }}" type="video/mp4">
                             </video>
@@ -4474,41 +4475,78 @@
     </div>
 
     <script>
-        function toggleVideo(id) {
-            const video = document.getElementById("video-" + id);
-            const icon = document.getElementById("icon-" + id);
+
+        async function toggleVideo(id) {
+            const video = document.getElementById(`video-${id}`);
+            const icon = document.getElementById(`icon-${id}`);
+
+            if (!video || !icon) {
+                console.error("Video or play icon not found:", id);
+                return;
+            }
+
             const card = video.closest(".video-card");
 
-            // pause all other videos
+            // Pause all other videos and reset their controls
             document.querySelectorAll("video").forEach(v => {
-                if (v.id !== "video-" + id) {
+                if (v !== video) {
                     v.pause();
-                    v.closest(".video-card").classList.remove("active-card");
+
+                    const otherIcon = document.getElementById(
+                        v.id.replace("video-", "icon-")
+                    );
+
+                    if (otherIcon) {
+                        otherIcon.classList.remove("fa-pause");
+                        otherIcon.classList.add("fa-play");
+                    }
+
+                    v.closest(".video-card")?.classList.remove("active-card");
                 }
             });
 
             if (video.paused) {
-                video.play();
-                icon.classList.remove("fa-play");
-                icon.classList.add("fa-pause");
+                try {
+                    // Load video metadata if necessary
+                    if (video.readyState === 0) {
+                        video.load();
+                    }
 
-                // STOP SLIDING (freeze card)
-                card.classList.add("active-card");
+                    await video.play();
+
+                    icon.classList.remove("fa-play");
+                    icon.classList.add("fa-pause");
+
+                    card?.classList.add("active-card");
+
+                } catch (error) {
+                    console.error("Video playback failed:", error);
+
+                    icon.classList.remove("fa-pause");
+                    icon.classList.add("fa-play");
+
+                    card?.classList.remove("active-card");
+
+                    alert("Unable to play this video. Please try again.");
+                }
 
             } else {
                 video.pause();
+
                 icon.classList.remove("fa-pause");
                 icon.classList.add("fa-play");
 
-                card.classList.remove("active-card");
+                card?.classList.remove("active-card");
             }
 
             video.onended = () => {
                 icon.classList.remove("fa-pause");
                 icon.classList.add("fa-play");
-                card.classList.remove("active-card");
+
+                card?.classList.remove("active-card");
             };
         }
+
     </script>
 
     <!-- JavaScript -->
