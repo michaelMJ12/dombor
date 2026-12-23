@@ -1,6 +1,36 @@
-
 .venv/
-.git/
+venv/
 __pycache__/
-*.py[cod]
-database_backups/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.git/
+.vscode/
+.idea/
+tests/
+docs/
+*.log
+.coverage
+# Local Python environment
+.venv/
+venv/
+
+# Git history
+.git/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+.coverage
+
