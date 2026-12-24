@@ -410,7 +410,7 @@
                             <video id="video-{{ item.id }}"
                                 class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110"
                                 preload="auto">
-                                <source src="{{ item.video.url }}" type="video/mp4">
+                                <source src="{{ item.cloudinary_video_url }}" type="video/mp4">
                             </video>
                             <div class="absolute inset-0 bg-black/30 pointer-events-none"></div>
                             <button onclick="toggleVideo('{{ item.id }}')"
