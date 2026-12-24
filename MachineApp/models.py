@@ -1,18 +1,20 @@
+
 from django.db import models
+from django.conf import settings
 from cloudinary_storage.storage import VideoMediaCloudinaryStorage
-from functools import lru_cache
-from cloudinary import api
 
-# Create your models here.
 
-@lru_cache(maxsize=256)
 def get_cloudinary_video_url(public_id):
-    asset = api.resource(
-        public_id,
-        resource_type="video",
-        type="upload"
+    cloud_name = settings.CLOUDINARY_STORAGE["CLOUD_NAME"]
+
+    # Avoid adding .mp4 twice
+    if public_id.endswith(".mp4"):
+        public_id = public_id[:-4]
+
+    return (
+        f"https://res.cloudinary.com/{cloud_name}"
+        f"/video/upload/{public_id}.mp4"
     )
-    return asset["secure_url"]
 
 
 class Video(models.Model):
@@ -20,7 +22,7 @@ class Video(models.Model):
     title = models.CharField(max_length=255)
     description = models.CharField(max_length=500)
     video = models.FileField(
-        upload_to='videos/',
+        upload_to="videos/",
         storage=VideoMediaCloudinaryStorage()
     )
     created_at = models.DateTimeField(auto_now_add=True)
@@ -31,7 +33,6 @@ class Video(models.Model):
 
     def __str__(self):
         return self.title
-    
 
 
 class Quote(models.Model):
@@ -44,6 +45,3 @@ class Quote(models.Model):
 
     def __str__(self):
         return f"{self.name} {self.email}"
-
-    
-
