@@ -63,9 +63,9 @@ INSTALLED_APPS = [
 ]
 
 CLOUDINARY_STORAGE = {
-    'CLOUD_NAME': os.environ.get('CLOUDINARY_CLOUD_NAME' , 'djovn7g8q'),
-    'API_KEY': os.environ.get('CLOUDINARY_API_KEY', '793158267527214'),
-    'API_SECRET': os.environ.get('CLOUDINARY_API_SECRET', '-1lW34khvqYRImNxxo4wmeRNYzM'),
+    'CLOUD_NAME': os.environ['CLOUDINARY_CLOUD_NAME'],
+    'API_KEY': os.environ['CLOUDINARY_API_KEY'],
+    'API_SECRET': os.environ['CLOUDINARY_API_SECRET'],
 }
 
 MIDDLEWARE = [
